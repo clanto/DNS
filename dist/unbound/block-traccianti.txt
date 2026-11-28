@@ -8917,6 +8917,7 @@
 *.ssc.amerikaovozi.com
 *.ssc.amerikayidzayn.com
 *.ssc.amerikiskhma.com
+*.ocs.ameriprise.com
 *.s.ameriprisestats.com
 *.communications.ameritrustgroup.com
 *.metrics.amersports.com
@@ -31068,6 +31069,7 @@
 *.contact.no18.com
 *.noblecables.com
 *.noblefellow.com
+*.nobleflash.com
 *.nobleitaly.com
 *.nocodelytics.com
 *.nocturnalloom.com
@@ -33009,6 +33011,7 @@
 *.bbk.pnc.com
 *.app.cb.pnc.com
 *.cbc.pnc.com
+*.u44.pnc.com
 *.u46.pnc.com
 *.u47.pnc.com
 *.pnckmx.com
@@ -42930,6 +42933,7 @@
 *.youcandrawanything.com
 *.rlogs.youdao.com
 *.traces.youdo.com
+*.yougamma.com
 *.yougetsignal.com
 *.ems.youku.com
 *.invite.youmail.com

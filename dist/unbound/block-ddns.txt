@@ -1485,6 +1485,7 @@
 *.olavsen.net
 *.omicronceti3.net
 *.onmypc.net
+*.opik.net
 *.oraydns.net
 *.orayer.net
 *.orayvpn.net

@@ -1141,6 +1141,7 @@
 *.ys4.de
 *.adguard-kartoffel.zernico.de
 *.adguard01.zitronen-server.de
+*.mabuktogel.degree
 *.0ms.dev
 *.a1i3nx.dev
 *.dns.applewebkit.dev
@@ -2925,7 +2926,6 @@
 *.dns.fxdc.ru
 *.ad.gaukova.ru
 *.dns.geohide.ru
-*.geshido.vpn.geshido.ru
 *.roma.vpn.geshido.ru
 *.dns.graybox-dev.ru
 *.adg.grinavto.ru

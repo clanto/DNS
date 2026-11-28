@@ -7657,6 +7657,7 @@
 ||ssc.amerikaovozi.com^
 ||ssc.amerikayidzayn.com^
 ||ssc.amerikiskhma.com^
+||ocs.ameriprise.com^
 ||s.ameriprisestats.com^
 ||communications.ameritrustgroup.com^
 ||metrics.amersports.com^
@@ -20958,6 +20959,7 @@
 ||contact.no18.com^
 ||noblecables.com^
 ||noblefellow.com^
+||nobleflash.com^
 ||tracker.nocodelytics.com^
 ||track.noddus.com^
 ||secure.node7seat.com^
@@ -22427,6 +22429,7 @@
 ||bbk.pnc.com^
 ||app.cb.pnc.com^
 ||cbc.pnc.com^
+||u44.pnc.com^
 ||u46.pnc.com^
 ||u47.pnc.com^
 ||administrator.pnclassaction.com^
@@ -29566,6 +29569,7 @@
 ||youcandrawanything.com^
 ||rlogs.youdao.com^
 ||traces.youdo.com^
+||yougamma.com^
 ||ems.youku.com^
 ||invite.youmail.com^
 ||ea.youmaker.com^
@@ -31442,6 +31446,7 @@
 ||plausible.ejs.dev^
 ||pa-stats.encore.dev^
 ||floors.dev^
+||formalytics.dev^
 ||stats.hackershare.dev^
 ||analytics.hatech.dev^
 ||link.hiccup.dev^
