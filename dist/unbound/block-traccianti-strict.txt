@@ -26533,6 +26533,7 @@
 *.p.tencentmind.com
 *.adstats.tencentmusic.com
 *.tendertest.com
+*.tenfashions.com
 *.marketing.tengointernet.com
 *.tenhourweek.com
 *.tr.marketing.tennaxia.com

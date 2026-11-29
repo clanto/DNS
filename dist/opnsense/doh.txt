@@ -141,6 +141,7 @@ adguard.bonsirven.eu
 adguard.boykevanvugt.nl
 adguard.camn.uk
 adguard.cedoman.com
+adguard.cell.co.id
 adguard.chanhome.xyz
 adguard.clawsucht.eu
 adguard.cloudycloudface.online
@@ -186,6 +187,7 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
+adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -760,7 +762,6 @@ dns.bermeitinger.eu
 dns.beta.gandi.net
 dns.bezmezhau.com
 dns.bgeneto.com
-dns.bibica.net
 dns.bitdefender.net
 dns.bitgeek.in
 dns.bitservices.io
@@ -1732,8 +1733,6 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2213,6 +2212,8 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
+mastergad.me
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2436,7 +2437,6 @@ pdns.faelix.net
 pdns.itxe.net
 pdns.vseti.top
 pdns1.n00b.fr
-pdnssrvagh.online
 pdx01.dnscry.pt
 pebdbvi58gbc.absq.ch
 ped01.dnscry.pt
