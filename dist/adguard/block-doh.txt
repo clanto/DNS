@@ -1823,7 +1823,6 @@
 ||dns.kosan.moe^
 ||dns.kusoneko.moe^
 ||dns.kuuhaku.moe^
-||naganohara-yoimiya.momokko.moe^
 ||1.dns.noridev.moe^
 ||2.dns.noridev.moe^
 ||3.local-dns.noridev.moe^
@@ -3211,7 +3210,6 @@
 ||dns.damlayayinevi.com.tr^
 ||adguard.doranpierst.com.tr^
 ||dns.polatarasan.com.tr^
-||dns.sktr.com.tr^
 ||dns-one.lins.co.tt^
 ||dns-three.lins.co.tt^
 ||doh.funtopia.tv^

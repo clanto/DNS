@@ -1040,7 +1040,6 @@
 *.queerline.de
 *.root64.de
 *.route64.de
-*.schrottspiele.de
 *.spdns.de
 *.spdyn.de
 *.srv64.de

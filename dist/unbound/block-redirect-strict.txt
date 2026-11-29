@@ -16936,6 +16936,7 @@
 *.fleesurf.com
 *.fleuristeenligne.com
 *.flexjetcareers.com
+*.flextrig.com
 *.fleyo.com
 *.flickerlink.com
 *.flipbro.com
@@ -17883,6 +17884,7 @@
 *.hacktivismo.com
 *.loan.hacriculum.com
 *.hadquellseventeen.com
+*.hadsucma.com
 *.haganapuestas.com
 *.haizifu.com
 *.halfduplexmedia.com
@@ -27299,7 +27301,6 @@
 *.whyblocks.com
 *.whyihateaol.com
 *.whyismysitedown.com
-*.whyiwu.com
 *.whysogreen.com
 *.wicked-proxy.com
 *.wickedproxy.com
@@ -62709,6 +62710,7 @@
 *.easycut.io
 *.edl.io
 *.exe.io
+*.fliplink.io
 *.flomuz.io
 *.gesit.io
 *.ggle.io
@@ -63428,6 +63430,7 @@
 *.5k.lol
 *.am.lol
 *.cml.lol
+*.diato.lol
 *.idfk.lol
 *.indahnyaberbagi.lol
 *.luto.lol
@@ -69517,6 +69520,7 @@
 *.bouncehome.online
 *.click-online.online
 *.dkb-de.online
+*.dn303.online
 *.freewebproxy.online
 *.high-general.online
 *.internet-view.online
@@ -72221,6 +72225,7 @@
 *.bgproxy.site
 *.biturl.site
 *.blocklist.site
+*.bprl.site
 *.chocobo.site
 *.easyurl.site
 *.elx.site
@@ -109696,6 +109701,7 @@
 *.teleport.to
 *.temu.to
 *.poxi.theo.to
+*.theurl.to
 *.proxy.thx.to
 *.trimmer.to
 *.tyny.to
