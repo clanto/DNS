@@ -10411,6 +10411,7 @@
 *.beamvolcano.com
 *.beancontrol.com
 *.beandelight.com
+*.beapiportal.com
 *.beardsanalytics.com
 *.sswmetrics.bearskinairlines.com
 *.bearsmyip.com
@@ -13648,6 +13649,7 @@
 *.plausible.corbettbarr.com
 *.kzhesi.corcoran.com
 *.cordcopper.com
+*.cordial.com
 *.cordlogue.com
 *.www.core-cen-54.com
 *.solutions.coreandmain.com
@@ -20890,6 +20892,7 @@
 *.marketing.influitive.com
 *.br.potato1.influitive.com
 *.marketing.influxdb.com
+*.infmmtag.com
 *.ayc0zsm69431gfebd.info.com
 *.tr.info-btob-leaders.com
 *.infoancre-vie.com
@@ -38240,6 +38243,7 @@
 *.www1.symmons.com
 *.symphonyam.com
 *.symphonyretailai.com
+*.synametrics.com
 *.synapticdigital.com
 *.synccache.com
 *.analytics.synchrony.com
@@ -39758,6 +39762,7 @@
 *.trackrc.com
 *.trackresults.com
 *.trackrevenue.com
+*.trackright.com
 *.trackset.com
 *.tracksmall.com
 *.cqsecshf4rd9.www.tracktheta.com
@@ -43212,6 +43217,7 @@
 *.ziwuz.com
 *.zjnewss.com
 *.zjptg.com
+*.zk2cqb0r.com
 *.zkds923.com
 *.zl2j1pbe.com
 *.a.zleep.com
@@ -48795,7 +48801,7 @@
 *.convead.io
 *.conversion.io
 *.pixel.convertize.io
-*.track.cordial.io
+*.cordial.io
 *.rum.corewebvitals.io
 *.browser.covatic.io
 *.crall.io
@@ -48947,6 +48953,7 @@
 *.getamigo.io
 *.app.getbamboo.io
 *.getblue.io
+*.getcontextual.io
 *.branch.getcredible.io
 *.getgong.io
 *.getjan.io
@@ -57437,6 +57444,7 @@
 *.stat.stars.ru
 *.statad.ru
 *.statcloud.ru
+*.statmedia.ru
 *.dc.stenaline.ru
 *.ewfrnd.stockmann.ru
 *.ateveq.street-beat.ru

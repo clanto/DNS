@@ -484,7 +484,6 @@
 ||dnspod.com^
 ||dnswarden.com^
 ||dnswebvsn.com^
-||family.dns.doubleangels.com^
 ||douglaster.com^
 ||de-adguard.dr3ff1c13nt.com^
 ||dns.dr3ff1c13nt.com^
@@ -867,7 +866,7 @@
 ||sterlingharris.com^
 ||dns.stirringphoto.com^
 ||dns.streamsmoke.com^
-||www.vpn.stroialliance.com^
+||vpn.stroialliance.com^
 ||la-doh.stuptech.com^
 ||sunnygyl.com^
 ||ams01-n.surf-p.com^
@@ -1379,7 +1378,6 @@
 ||jcdns.fun^
 ||x.laoban.fun^
 ||adhome.maige.fun^
-||pcgo.fun^
 ||dns.syang.fun^
 ||dns.zky666.fun^
 ||dns.zyxienn.fun^
@@ -2515,10 +2513,7 @@
 ||v2rich.eu.org^
 ||dns.wantfreedom.eu.org^
 ||yanggan.eu.org^
-||pan.yuhui.eu.org^
-||t.yuhui.eu.org^
-||v.yuhui.eu.org^
-||www.yuhui.eu.org^
+||yuhui.eu.org^
 ||extratv.org^
 ||dns.faked.org^
 ||dns.falkenthal.org^
@@ -3256,6 +3251,7 @@
 ||teamspeak.adriason.co.uk^
 ||dns.chaosen3.co.uk^
 ||adguard.discounthost.co.uk^
+||dnsadguard.co.uk^
 ||dns.gayanalysing.co.uk^
 ||guard.lumusimc.co.uk^
 ||dns.neilzone.co.uk^
@@ -3299,7 +3295,6 @@
 ||vps-1f675aa1.vps.ovh.us^
 ||dns-privacy.puregeni.us^
 ||dns-uk.puregeni.us^
-||jpser.ra3.us^
 ||adguard.ro0t.us^
 ||dns.scott-smith.us^
 ||adguard.senthil.us^
@@ -3499,7 +3494,6 @@
 ||azure.razor1911.xyz^
 ||dns.sainternet.xyz^
 ||adguard.servernation.xyz^
-||adguard.spankula.xyz^
 ||ag.ssrahul96.xyz^
 ||doh.sublime9.xyz^
 ||thakkali.teej.xyz^
