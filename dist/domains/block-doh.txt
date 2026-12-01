@@ -318,7 +318,6 @@ adguard.theil.dev
 adguard.tiags.fr
 adguard.timoz.fr
 adguard.titov.es
-adguard.tmdproject.nl
 adguard.treexhd.me
 adguard.trevorpease.me
 adguard.tver-tech.ru
@@ -1677,7 +1676,6 @@ dns.stevenz.net
 dns.stirringphoto.com
 dns.stormycloud.org
 dns.strassmair.org
-dns.streamsmoke.com
 dns.streamvine.app
 dns.struchkov.dev
 dns.stud.cloud
@@ -1936,7 +1934,6 @@ dns64.dns.google
 dns64.dns.yunzheng.space
 dns8.org
 dns9.quad9.net
-dnsadguard.co.uk
 dnsadguard.destaafif.my.id
 dnsbk.wns.watch
 dnsblock.grisumedia.de

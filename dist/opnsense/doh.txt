@@ -185,7 +185,6 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
-adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -298,7 +297,6 @@ ads-doh.securedns.eu
 ads.hunga1k47.com
 ads.hunga1k47.win
 ads.wordlez.com
-ads.x88.in
 adsl.viettel.vn
 adult-filter-dns.cleanbrowsing.org
 ae-agh1.dns.cryptroute.net
@@ -557,6 +555,7 @@ cubedns.com
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.gametechnet.com
@@ -602,6 +601,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1275,7 +1275,6 @@ dns.ronc.ru
 dns.rubyfish.cn
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1388,6 +1387,7 @@ dns.velyn.my.id
 dns.venclous.org
 dns.vietdns.vn
 dns.vinnyp.xyz
+dns.vip-kingstore.xyz
 dns.virelonix.com
 dns.virtual-qr.ir
 dns.vk09.ru
@@ -1957,7 +1957,6 @@ hkg01.dnscry.pt
 hkg02.dnscry.pt
 hkg03.dnscry.pt
 hkg2.edge.access.zznet.fun
-hkname.freecdn.one
 hknat.ooguy.com
 hkns.gzelvis.com
 hkt.kozow.com
@@ -2149,7 +2148,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2203,8 +2201,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
-mastergad.me
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2259,6 +2255,7 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
+myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2413,7 +2410,6 @@ panel.abolisub.ir
 panel.joosh.ru
 par01.dnscry.pt
 paradise-human.shop
-pashagame456.com
 pates.services.sfr.fr.casepp.sfr.fr
 path1.28bafa6d.top
 patrique.duckdns.org
@@ -2426,6 +2422,7 @@ pdns.faelix.net
 pdns.itxe.net
 pdns.vseti.top
 pdns1.n00b.fr
+pdnssrvagh.online
 pdx01.dnscry.pt
 pebdbvi58gbc.absq.ch
 ped01.dnscry.pt
@@ -2735,7 +2732,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr

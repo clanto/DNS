@@ -865,7 +865,6 @@
 *.sg2.stelledge.com
 *.sterlingharris.com
 *.dns.stirringphoto.com
-*.dns.streamsmoke.com
 *.vpn.stroialliance.com
 *.la-doh.stuptech.com
 *.sunnygyl.com
@@ -2283,7 +2282,6 @@
 *.dns.sstomp.nl
 *.timmes.nl
 *.dns.tkhome.nl
-*.adguard.tmdproject.nl
 *.nat64.tuxis.nl
 *.server01.vboekel.nl
 *.dns.anon.no
@@ -3251,7 +3249,6 @@
 *.teamspeak.adriason.co.uk
 *.dns.chaosen3.co.uk
 *.adguard.discounthost.co.uk
-*.dnsadguard.co.uk
 *.dns.gayanalysing.co.uk
 *.guard.lumusimc.co.uk
 *.dns.neilzone.co.uk

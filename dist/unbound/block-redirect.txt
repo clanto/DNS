@@ -582,7 +582,6 @@
 *.way.step3.net.au
 *.new.superguide.net.au
 *.weflex.net.au
-*.newquote.au
 *.npath.au
 *.usa.alive.org.au
 *.gracepoint.org.au
@@ -20319,6 +20318,7 @@
 *.inconfi.com
 *.incproxy.com
 *.incredible-proxy.com
+*.inddrive.com
 *.unblock.independentsmovie.com
 *.proxy.independientesporcenes.com
 *.unblock.independientesporcenes.com
@@ -25947,6 +25947,7 @@
 *.realtours360.com
 *.rebeccasdecor.com
 *.rebelproxy.com
+*.rebioo.com
 *.rebrandly.com
 *.loan.recenziya.com
 *.recipesbypass.com
@@ -30488,6 +30489,7 @@
 *.xr.com
 *.xratedpornotgp.com
 *.xreplicashop.com
+*.xronia.com
 *.xroxee.com
 *.xroxy.com
 *.unblock.xrpics.com
@@ -36253,6 +36255,7 @@
 *.poxi.bhtv.in
 *.biolnk.in
 *.bisadimasuk.in
+*.bitley.in
 *.bitsyurl.in
 *.biturl.in
 *.bitw.in
@@ -69263,6 +69266,7 @@
 *.kla.me
 *.klck.me
 *.kliksaja.me
+*.klykn.me
 *.knnt.me
 *.kootah.me
 *.koxy.me
@@ -69370,6 +69374,7 @@
 *.go.pedido.me
 *.peerwith.me
 *.phproxy.me
+*.picklink.me
 *.pikr.me
 *.pixelfy.me
 *.pixly.me
@@ -69564,7 +69569,6 @@
 *.untiny.me
 *.uoft.me
 *.updating.me
-*.url-short.me
 *.url-shortener.me
 *.urle.me
 *.urlinkz.me
@@ -78941,7 +78945,6 @@
 *.0wned.wiab-service.se
 *.x.se
 *.zhongguo.se
-*.baidam.services
 *.usf.services
 *.chem.sg
 *.url.deep.sg
