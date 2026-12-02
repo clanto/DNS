@@ -239,6 +239,7 @@
 *.autumnhillsapts.com
 *.avandns.com
 *.avrupa-koru.com
+*.avrupaatakoy.com
 *.b0ne.com
 *.b0tnet.com
 *.baikabibai.com
@@ -1084,6 +1085,7 @@
 *.radiogirl.fm
 *.no-ip.fr
 *.venez.fr
+*.is-very.fun
 *.nat123.fun
 *.uicp.fun
 *.yicp.fun

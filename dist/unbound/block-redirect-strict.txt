@@ -285,6 +285,7 @@
 *.rem.ax
 *.azx.az
 *.rdv.az
+*.berde.bar
 *.vypij.bar
 *.233.be
 *.a-itc.be
@@ -63302,7 +63303,6 @@
 *.mampir.link
 *.minify.link
 *.modash.link
-*.mt77.link
 *.mybranded.link
 *.myshorturl.link
 *.natsbee.link
