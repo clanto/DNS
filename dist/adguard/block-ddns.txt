@@ -1268,6 +1268,7 @@
 ||no-ip.me^
 ||noip.me^
 ||oray.me^
+||remoteaccess.me^
 ||serveto.me^
 ||skipurl.me^
 ||soundcast.me^
@@ -1407,7 +1408,6 @@
 ||from-co.net^
 ||from-la.net^
 ||from-ny.net^
-||ftp21.net^
 ||gb.net^
 ||gets-it.net^
 ||gicp.net^

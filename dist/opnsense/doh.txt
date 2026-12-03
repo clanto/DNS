@@ -134,6 +134,7 @@ adguard.aminetwork.biz
 adguard.amscenter.net
 adguard.app.sabino.pro
 adguard.arafel.duckdns.org
+adguard.beliefanx.cn
 adguard.bitteeinbyte.de
 adguard.bonis.de
 adguard.bonsirven.eu
@@ -186,6 +187,7 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
+adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -299,6 +301,7 @@ adrubik.duckdns.org
 ads-doh.securedns.eu
 ads.hunga1k47.com
 ads.hunga1k47.win
+ads.therman.eu
 ads.wordlez.com
 adsl.viettel.vn
 adult-filter-dns.cleanbrowsing.org
@@ -415,7 +418,6 @@ arches-srv1.8ws.net
 arches-srv2.8ws.net
 area51.mywire.org
 argus1.jcconnell.com
-aridia.ru
 arm.adblocker.eu.org
 armjp.chungyu.com
 armm.duckdns.org
@@ -559,7 +561,6 @@ crm.techsphere.ru
 crusnik80.co.za
 cryptostorm.is
 cube.neubsi.at
-cubedns.com
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
@@ -608,6 +609,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1591,6 +1593,7 @@ dnsupstream02.familieberfelo.nl
 dnsvps.familiamv.net
 dnswebvsn.com
 dnx.niko-sem.com
+do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 docker-hub.ir
@@ -2174,7 +2177,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2191,6 +2193,7 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
+lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2277,13 +2280,11 @@ muli.stusta.mhn.de
 multeng.ydns.eu
 multi.dns.marbledfennec.net
 muppy.pnamae.com
-murzmdns.duckdns.org
 muxyuji.ru
 mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
-myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2473,6 +2474,7 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
+pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -2740,6 +2742,7 @@ ssytnik.de
 standard.mask.ad
 steering.nextdns.io
 stella.clae.net
+sterlingharris.com
 sto01.dnscry.pt
 sto02.dnscry.pt
 stratus.bugz.fr
@@ -3009,6 +3012,7 @@ xbcpb668.com
 xbox-dns.ru
 xenergy.cc
 xfer.au
+xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

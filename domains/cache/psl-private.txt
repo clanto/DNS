@@ -29,6 +29,7 @@
 180r.com
 1cooldns.com
 1kapp.com
+1sol.pk
 2-d.jp
 2.azurestaticapps.net
 2038.io
@@ -55,6 +56,7 @@ a.ssl.fastly.net
 a2hosted.com
 aa.crm.dev
 ab.crm.dev
+abasthan.app
 aberdeen.wa.us
 abkhazia.su
 abrdns.com
@@ -215,6 +217,7 @@ ap.leg.br
 ap.ngrok.io
 api.gov.uk
 api.lp.dev
+api.myxclade.com
 apigee.io
 app-ionos.space
 app.amba.host
@@ -224,8 +227,11 @@ app.render.com
 appchizi.com
 appengine.flow.ch
 applinzi.com
+applippli.site
 apps-1and1.com
 apps-1and1.net
+apps.aos.qa.quanticxusercontent.com
+apps.aos.quanticxusercontent.com
 apps.devs.ai
 apps.fbsbx.com
 apps.grok.bot
@@ -240,6 +246,7 @@ appwrite.run
 arkhangelsk.su
 armenia.su
 art.pl
+artifen.site
 arvanedge.ir
 arvo.network
 as.sh.cn
@@ -439,6 +446,7 @@ bplaced.com
 bplaced.de
 bplaced.net
 br.com
+brainerce.app
 brasilia.me
 brave.app
 brave.dev
@@ -828,6 +836,8 @@ doomdns.com
 doomdns.org
 dopaas.com
 dpdns.org
+draftbit.dev
+draftbit.page
 drayddns.com
 dreamhosters.com
 drive-platform.com
@@ -855,6 +865,7 @@ dyn.addr.tools
 dyn.cosidns.de
 dyn.ddnss.de
 dyn.home-webserver.de
+dyn.ninja
 dyn.now
 dynalias.com
 dynalias.net
@@ -931,6 +942,7 @@ elb.amazonaws.com
 elb.amazonaws.com.cn
 elementor.cloud
 elementor.cool
+elf.site
 eliv-api.kr
 eliv-cdn.kr
 eliv-dns.kr
@@ -1165,6 +1177,7 @@ fedorapeople.org
 feedback.ac
 fem.jp
 fentiger.mythic-beasts.com
+ferrite.run
 feste-ip.net
 fh-muenster.io
 fi.cloudplatform.fi
@@ -1191,6 +1204,7 @@ floppy.jp
 flt.cloud.muni.cz
 flutterflow.app
 fly.dev
+flypod.page
 fn.amba.host
 fnc.fr-par.scw.cloud
 fool.jp
@@ -1412,6 +1426,7 @@ heyflow.page
 heyflow.site
 hf.space
 hicam.net
+hidns.cc
 hidns.co
 hidns.vip
 hiho.jp
@@ -1824,6 +1839,7 @@ lenug.su
 lg.biz.ng
 liara.run
 libp2p.direct
+lifedb.host
 likes-pie.com
 likescandy.com
 lima-city.at
@@ -1859,6 +1875,7 @@ lolitapunk.jp
 lomo.jp
 lon-1.paas.massivegrid.net
 lon-2.paas.massivegrid.net
+loop32.app
 loseyourip.com
 lovable.app
 lovable.run
@@ -2073,6 +2090,7 @@ mytis.ru
 mytuleap.com
 myvnc.com
 mywire.org
+myxclade.com
 na4u.ru
 nalchik.ru
 nalchik.su
@@ -2302,6 +2320,7 @@ pb.crm.dev
 pb.leg.br
 pc.crm.dev
 pd.crm.dev
+pdaspace.cz
 pdns.page
 pe.crm.dev
 pe.leg.br
@@ -3349,6 +3368,7 @@ vipsinaapp.com
 virtual-user.de
 virtualserver.io
 virtualuser.de
+visordeploy.com
 vistablog.ir
 vivenushop.com
 vivenushop.dev
@@ -3533,6 +3553,7 @@ xport.host
 xport.sh
 xs4all.space
 xtooldevice.com
+xver.run
 xwx.me
 xx.kg
 xyz.ci
@@ -3556,6 +3577,8 @@ zerops.app
 zerops.zone
 zgierz.pl
 zicp.fun
+zite.so
 zombie.jp
 zone.id
 ztna-dingtalk.com
+zzo.kr

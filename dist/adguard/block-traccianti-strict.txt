@@ -7465,6 +7465,7 @@
 ||metrics.ally.com^
 ||smetrics.ally.com^
 ||link.allyapp.com^
+||allycode.com^
 ||allycoop.com^
 ||app.allyos.com^
 ||snalytics.allyz.com^
@@ -8974,6 +8975,7 @@
 ||eakwza.bipicar.com^
 ||t.birchlane.com^
 ||xwpoxv.birdies.com^
+||birdskeeper.com^
 ||birthdaybelief.com^
 ||mapp.biryanibykilo.com^
 ||www.bis-dic15.com^
@@ -9272,6 +9274,7 @@
 ||go.bookmate.com^
 ||adtech-events.bookmyshow.com^
 ||link.booknet.com^
+||bookroadtest.com^
 ||sub.booksdream-mypage.com^
 ||links.bookshipapp.com^
 ||content.booksplusapp.com^
@@ -10725,6 +10728,7 @@
 ||smetrics.coach.com^
 ||metrics.coachfactory.com^
 ||smetrics.coachfactory.com^
+||coachingalerts.com^
 ||stats.coachinghive.com^
 ||metrics.coalesse.com^
 ||coalkitchen.com^
@@ -15103,6 +15107,7 @@
 ||grainmass.com^
 ||gramcaptain.com^
 ||marketing.gramener.com^
+||grammarbaby.com^
 ||gnar.grammarly.com^
 ||treatment.grammarly.com^
 ||sadbmetrics.granadablogs.com^
@@ -19308,6 +19313,7 @@
 ||www.mediaedge-info.com^
 ||mediamathrdrt.com^
 ||beacons.mediamelon.com^
+||beacons-wbd.mediamelon.com^
 ||moa.mediaoutcast.com^
 ||event-tracker-library.mediaownerscloud.com^
 ||mediatescarf.com^
@@ -39287,6 +39293,7 @@
 ||chgwwj.klimate.nl^
 ||16i6nuuc2ej.koelewijn.nl^
 ||mh9qqwotr890.koelewijn.nl^
+||sst.koelewijn.nl^
 ||smetrics.kone.nl^
 ||awfzfs.kwantum.nl^
 ||ed.large.nl^

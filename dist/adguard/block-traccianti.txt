@@ -8676,6 +8676,7 @@
 ||metrics.ally.com^
 ||smetrics.ally.com^
 ||link.allyapp.com^
+||allycode.com^
 ||allycoop.com^
 ||app.allyos.com^
 ||snalytics.allyz.com^
@@ -10752,6 +10753,7 @@
 ||t.birchlane.com^
 ||birdeatsbug.com^
 ||xwpoxv.birdies.com^
+||birdskeeper.com^
 ||biron-analytics.com^
 ||birondata.com^
 ||birst.com^
@@ -11143,6 +11145,7 @@
 ||adtech-events.bookmyshow.com^
 ||link.booknet.com^
 ||bookofserverman.com^
+||bookroadtest.com^
 ||sub.booksdream-mypage.com^
 ||links.bookshipapp.com^
 ||content.booksplusapp.com^
@@ -13110,6 +13113,7 @@
 ||smetrics.coach.com^
 ||metrics.coachfactory.com^
 ||smetrics.coachfactory.com^
+||coachingalerts.com^
 ||stats.coachinghive.com^
 ||coachquartz.com^
 ||metrics.coalesse.com^
@@ -18970,6 +18974,7 @@
 ||grainmass.com^
 ||gramcaptain.com^
 ||marketing.gramener.com^
+||grammarbaby.com^
 ||gnar.grammarly.com^
 ||treatment.grammarly.com^
 ||sadbmetrics.granadablogs.com^
@@ -23825,6 +23830,7 @@
 ||tr.payment.lvmh.com^
 ||tr.mailing.lvmhappening.com^
 ||tr.communication.lvmhdare.com^
+||lvsptrack.com^
 ||lw94trk.com^
 ||a8.lwa-coating.com^
 ||lwpntrkng.com^
@@ -53848,6 +53854,7 @@
 ||mensnet.net^
 ||smetrics.mercy.net^
 ||metrics.net^
+||metrics-bunny.net^
 ||images.engage.mettel.net^
 ||mezereon.net^
 ||mgrace.net^
@@ -54777,6 +54784,7 @@
 ||kluwermemo.nl^
 ||16i6nuuc2ej.koelewijn.nl^
 ||mh9qqwotr890.koelewijn.nl^
+||sst.koelewijn.nl^
 ||smetrics.kone.nl^
 ||awfzfs.kwantum.nl^
 ||ed.large.nl^

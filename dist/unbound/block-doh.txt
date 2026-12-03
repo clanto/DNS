@@ -248,6 +248,7 @@
 *.my.8484848.cn
 *.dns.baishiyuan.cn
 *.dns.beardic.cn
+*.adguard.beliefanx.cn
 *.dns.weixin.qq.com.cn
 *.gc.cyberbeta.cn
 *.httpdns.platform.dbankcloud.cn
@@ -686,9 +687,7 @@
 *.mendozasdelivery.com
 *.ss.microbaidu.com
 *.mikewaddick.com
-*.dns.mipauns.com
 *.httpdns.browser.miui.com
-*.dns.miyun1.com
 *.doh.mmmalia.com
 *.dnstls.mobik.com
 *.query.mobyds.com
@@ -780,7 +779,6 @@
 *.dns.p55k.com
 *.dns.pacificmonster.com
 *.pashagame456.com
-*.doh.gcp.pathofgrace.com
 *.dns.paxavemedia.com
 *.dns.periactes.com
 *.dns0.permafrostmiami.com
@@ -1283,7 +1281,6 @@
 *.dns.mihalcea.eu
 *.prg.miskos.eu
 *.mydevpn.eu
-*.n0.eu
 *.personal-proj-by-me.eu
 *.dns.rhscz.eu
 *.dns1.rhscz.eu
@@ -3487,7 +3484,6 @@
 *.echooff.xyz
 *.hole.elbschloss.xyz
 *.adguard.eximpius.xyz
-*.fra1.eyecay.xyz
 *.dns.f97.xyz
 *.agent.frankutils.xyz
 *.dns.gord1402.xyz
