@@ -15445,7 +15445,6 @@
 *.billingham-angling-club.com
 *.biltiy.com
 *.bimhost.com
-*.s.bimoweb.com
 *.binaryillusion.com
 *.website.binaryroad.com
 *.binbucks.com
@@ -16357,6 +16356,7 @@
 *.free.centralog.com
 *.surfme.centralpto.com
 *.c.centralretail.com
+*.centratag.com
 *.proxy.centreslinks.com
 *.wwv.centreslinks.com
 *.century21listing.com
@@ -25674,6 +25674,7 @@
 *.qcdffa.com
 *.qclickbio.com
 *.qe-p.com
+*.qeejx.com
 *.qeoz.com
 *.qgdw.com
 *.qgfo.com
@@ -25705,7 +25706,6 @@
 *.qr-url.com
 *.qr4pro.com
 *.qraus.com
-*.qrbiolink.com
 *.qrcaard.com
 *.qrcin.com
 *.qrcodedynamic.com
@@ -26777,6 +26777,7 @@
 *.shorticx.com
 *.shortifylinks.com
 *.shortifyme.com
+*.shortingo.com
 *.shortiny.com
 *.shortlia.com
 *.shortlinc.com
@@ -36297,6 +36298,7 @@
 *.cutts.in
 *.cyberbook.in
 *.cybercall.in
+*.cyte.in
 *.dainik-b.in
 *.miniurl.dayanandgawade.in
 *.dayproxy.in
@@ -36690,7 +36692,6 @@
 *.sinyi.in
 *.sitefoo.in
 *.skro.in
-*.skru.in
 *.slas.in
 *.slimu.in
 *.slynk.in
@@ -71567,7 +71568,6 @@
 *.uni.ms
 *.wkf.ms
 *.yc.ms
-*.zt.ms
 *.in.mt
 *.proxy1.lga.org.mt
 *.slice.24.mu
@@ -75682,7 +75682,6 @@
 *.vibegaming.online
 *.videoproxy.online
 *.vpnproxy.online
-*.witly.online
 *.wplinks.online
 *.xboys.online
 *.sah.ooo

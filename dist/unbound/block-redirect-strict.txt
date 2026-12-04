@@ -70091,7 +70091,6 @@
 *.proxyss.funpic.org
 *.fyve.org
 *.g0tr00t.org
-*.gacortexas.org
 *.proxy.gamesis.org
 *.proxy.gampang.org
 *.proxy.garbett.org
@@ -70256,7 +70255,6 @@
 *.inharmonious.org
 *.unblock.insystech.org
 *.internoise2007.org
-*.intrescom.org
 *.ip-hide.org
 *.ipcloak.org
 *.ipgrab.org

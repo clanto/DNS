@@ -137,10 +137,14 @@
 *.japan.dnsovertor.cc
 *.seoul.dnsovertor.cc
 *.epdns.cc
+*.2178164b.vpn.obed.eu.cc
+*.8e4668e9.vpn.obed.eu.cc
+*.pl2.vpn.obed.eu.cc
 *.dns.flymc.cc
 *.funti.cc
 *.futurearts.cc
 *.d.hansj.cc
+*.connectdns.hardon.cc
 *.dns.huanmave.cc
 *.d.hxhd.cc
 *.irrelevant.cc
@@ -386,6 +390,7 @@
 *.dns.bezmezhau.com
 *.dns.bgeneto.com
 *.httpdns.bilivideo.com
+*.sgp1.dns.biuwk.com
 *.nick.bladeforge.com
 *.blahdns.com
 *.doh.blitarian.com
@@ -513,6 +518,7 @@
 *.dnssec.dns.enginyring.com
 *.dns01.enginyring.com
 *.dns02.enginyring.com
+*.dns.enzonix.com
 *.adguard.eoghan-net.com
 *.adguard2.eoghan-net.com
 *.agh.ero-sayhi.com
@@ -705,9 +711,11 @@
 *.ns.mtsoln.com
 *.as6604t-04.myasustor.com
 *.che.myasustor.com
+*.danidesign.myasustor.com
 *.justfor.myasustor.com
 *.nas-scheiben34.myasustor.com
 *.zanty123456.myasustor.com
+*.cdn31.myfnet.com
 *.dns.myhomezoo.com
 *.agh-ovh.mynetgear.com
 *.walker.mynetgear.com
@@ -902,6 +910,7 @@
 *.yuno.truckbel.com
 *.swe.try-dns.com
 *.dns.tuankhaiit.com
+*.adg.twilightparadox.com
 *.typaza.com
 *.ublockdns.com
 *.doh.ultradns.com
@@ -961,6 +970,7 @@
 *.xyz2.zmjflow.com
 *.xyz3.zmjflow.com
 *.dns.zmobiletech.com
+*.cdn.zovcor.com
 *.httpdns.zybang.com
 *.dns.unitech.company
 *.dns1.luan.contact
@@ -1061,6 +1071,7 @@
 *.dns2.in-berlin.de
 *.jabber-germany.de
 *.jabber-server.de
+*.dns.office.jabs-cloudarchitekt.de
 *.dmjp.joeyl.de
 *.kallemarc.de
 *.dns.kastner-online.de
@@ -1450,6 +1461,7 @@
 *.dns.gnb09.id
 *.gw1.dns.haynetwork.id
 *.ad.innet.id
+*.d.kisnet.id
 *.dns.kisnet.id
 *.dns.marasov.id
 *.doh.moorecloud.id
@@ -1536,6 +1548,7 @@
 *.dns.nic.in
 *.h.ra3.in
 *.dns.skrep.in
+*.swagatosikdar.in
 *.a-bld.sys-adm.in
 *.bld.sys-adm.in
 *.doh.technochat.in
@@ -1594,7 +1607,6 @@
 *.k03.dedyn.io
 *.dns.skous.dedyn.io
 *.unraid.dedyn.io
-*.furrytech.io
 *.dns.guard.io
 *.cn-dns.hashtable.io
 *.query.hdns.io
@@ -1725,6 +1737,7 @@
 *.adguard.ygd.lol
 *.dns.zui.lol
 *.beacon.fengli.love
+*.dns.labirint.love
 *.doh.domreg.lt
 *.o1.lt
 *.dns.ourvau.lt
@@ -1959,6 +1972,7 @@
 *.aveekay.ddns.net
 *.batshitcrazy.ddns.net
 *.cloudflares.ddns.net
+*.d-personal.ddns.net
 *.djtesok.ddns.net
 *.dnsresolver02.ddns.net
 *.dnsvs.ddns.net
@@ -1974,6 +1988,7 @@
 *.kilo.ddns.net
 *.kwas24izynek74.ddns.net
 *.leochen-dns.ddns.net
+*.magalfu.ddns.net
 *.mipelinusa.ddns.net
 *.mzs1.ddns.net
 *.nicknarayong.ddns.net
@@ -2395,6 +2410,7 @@
 *.dns35.allone.dpdns.org
 *.adguard.llf520.dpdns.org
 *.timmyadguard.dpdns.org
+*.dns.yalun.dpdns.org
 *.2plus2equal80-dns.duckdns.org
 *.adfreemb.duckdns.org
 *.adg-home.duckdns.org
@@ -2414,16 +2430,19 @@
 *.armm.duckdns.org
 *.aslamovnl.duckdns.org
 *.blamb.duckdns.org
+*.bobrikdobrik.duckdns.org
 *.cdzopi.duckdns.org
 *.chynik.duckdns.org
 *.dabeeyow.duckdns.org
 *.derekcastle.duckdns.org
 *.dirrectumrx.duckdns.org
+*.djen250.duckdns.org
 *.dorkanddoodle.duckdns.org
 *.e5v4.duckdns.org
 *.eccotestt.duckdns.org
 *.echoisles20.duckdns.org
 *.eweyo.duckdns.org
+*.fauran-dns.duckdns.org
 *.gailhermes.duckdns.org
 *.gamdns.duckdns.org
 *.gatepro.duckdns.org
@@ -2473,6 +2492,7 @@
 *.pablo-smartdns.duckdns.org
 *.patrique.duckdns.org
 *.pitchforkwaydns.duckdns.org
+*.private-personal.duckdns.org
 *.punono.duckdns.org
 *.rcpc2.duckdns.org
 *.rexdns.duckdns.org
@@ -2924,6 +2944,7 @@
 *.dns.avtomatika35.ru
 *.baxtri.ru
 *.ns.beerun.ru
+*.nl.berov.ru
 *.resolver.blackaeros.ru
 *.dns1.blackrandcrf.ru
 *.service.broe.ru
@@ -3024,6 +3045,7 @@
 *.dns.radiofisik.ru
 *.1.rdnls.ru
 *.dns.reolinks.ru
+*.dns.reshaemvit.ru
 *.1.rock-review.ru
 *.dns.ronc.ru
 *.sc2build.ru
@@ -3094,6 +3116,9 @@
 *.hk2.1833015459.site
 *.callies-online.site
 *.cats.charlesaibyvirtuals.site
+*.adg.delton.site
+*.adg-s2.delton.site
+*.adg-s3.delton.site
 *.khome.site
 *.dns.l337.site
 *.dns.labnekotest.site
@@ -3188,6 +3213,7 @@
 *.ychk.ft1991.top
 *.gigatapbot.top
 *.cloud.gqwyq.top
+*.dns.henriquemartins.top
 *.dns-us.ibmcloud.top
 *.ai.in3377.top
 *.adguardhome.ittoolman.top
@@ -3208,6 +3234,7 @@
 *.ningyan.top
 *.cattery.noddos.top
 *.cattery2.noddos.top
+*.adguard.ppppparas.top
 *.quiethaven.top
 *.dns.rusmila.top
 *.dns.seekfor.top
@@ -3402,6 +3429,7 @@
 *.003153.xyz
 *.dns.010812.xyz
 *.adg.041312.xyz
+*.cc.075555.xyz
 *.dns.080590.xyz
 *.adguardhome.0x4min.xyz
 *.hk.100992.xyz
@@ -3410,6 +3438,7 @@
 *.dns.12032002.xyz
 *.123000123.xyz
 *.d1.12342345.xyz
+*.dmitusv6.13142233.xyz
 *.hkali.13142233.xyz
 *.usxui.13142233.xyz
 *.zhk.13142233.xyz
@@ -3422,6 +3451,7 @@
 *.vski.172896.xyz
 *.adguard.19151120.xyz
 *.vps.19790307.xyz
+*.home.19981108.xyz
 *.20010114.xyz
 *.adhome.2011101.xyz
 *.vps.202316.xyz
@@ -3444,6 +3474,7 @@
 *.tokyo.559299366.xyz
 *.vps.559299366.xyz
 *.dns.565349.xyz
+*.652476.xyz
 *.agh.710523.xyz
 *.noad.800216.xyz
 *.ad.800801.xyz
@@ -3455,6 +3486,7 @@
 *.dns.886886886.xyz
 *.dns.888654.xyz
 *.dns.920313.xyz
+*.951890422.xyz
 *.959818.xyz
 *.966956.xyz
 *.api.97531246.xyz
@@ -3539,6 +3571,7 @@
 *.dns.vod11.xyz
 *.zhang.wenru.xyz
 *.adguard.x88x.xyz
+*.ag.xuispx.xyz
 *.dns.xwdmw.xyz
 *.dns.y2f.xyz
 *.adguard.yuki2th.xyz
