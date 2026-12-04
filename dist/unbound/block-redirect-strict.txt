@@ -30726,7 +30726,6 @@
 *.half.eu.gl
 *.goo.gl
 *.han.gl
-*.in.gl
 *.ko.gl
 *.oxelt.gl
 *.forms.gle
@@ -32986,7 +32985,6 @@
 *.royalchallengers.in
 *.royaltyfreeimagesstock.in
 *.rubysolar.in
-*.rusd.in
 *.s4w.in
 *.saikesavabooks.in
 *.sanajay.in
@@ -62769,6 +62767,7 @@
 *.1ea.ir
 *.1o2.ir
 *.4eq.ir
+*.7g7.ir
 *.900r.ir
 *.agbr.ir
 *.b2n.ir
@@ -62969,7 +62968,6 @@
 *.hubs.la
 *.share.ipv6.la
 *.surfme.keren.la
-*.krazy.la
 *.poxi.laaa.la
 *.surfunlocked.lamer.la
 *.college.leet.la
@@ -63109,6 +63107,7 @@
 *.yayin.la
 *.thelegends.land
 *.add.lat
+*.tik.lat
 *.whcs.law
 *.local.18.lc
 *.phoenix.1a.lc
@@ -63309,6 +63308,7 @@
 *.tokopedia.link
 *.tr.link
 *.trackurl.link
+*.tweetable.link
 *.ubnt.link
 *.ucblib.link
 *.ufcqc.link
@@ -69495,7 +69495,6 @@
 *.shortpals.online
 *.speedproxy.online
 *.storeman.online
-*.sulejalan.online
 *.theinternetgroup.online
 *.themb.online
 *.tosurf.online
@@ -70815,7 +70814,6 @@
 *.0blocked.savethecomputers.org
 *.proxy.sawyerdems.org
 *.sc.org
-*.scbetgacorr.org
 *.sceneblog.org
 *.school-proxy.org
 *.school-unblocker.org
@@ -70965,7 +70963,6 @@
 *.tech-faq.org
 *.tellmenot.org
 *.proxy.terissawilliams.org
-*.texasbisa.org
 *.car.thai-lao.org
 *.zzzz.thaidark.org
 *.thatpug.org

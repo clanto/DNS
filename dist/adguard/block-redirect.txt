@@ -8881,6 +8881,7 @@
 ||unblock-browser.ibiz.cc^
 ||ifnews.cc^
 ||ijg.cc^
+||imgo.cc^
 ||imgus.cc^
 ||instalinks.cc^
 ||filters.invalid.cc^
@@ -14275,6 +14276,7 @@
 ||adlvy.com^
 ||adlyshort.com^
 ||admediacenter.com^
+||admediacore.com^
 ||adminbypass.com^
 ||admindeals.com^
 ||adminfilter.com^
@@ -16004,7 +16006,6 @@
 ||bulletproxy.com^
 ||bulleye.com^
 ||bullpop.com^
-||bumpnt.com^
 ||bunchofproxies.com^
 ||ship.bunnycart.com^
 ||buoydeparturediscontent.com^
@@ -18702,7 +18703,6 @@
 ||freeschoolproxies.com^
 ||freeschoolproxy.com^
 ||freeseoboard.com^
-||freeshorten.com^
 ||freeshorturl.com^
 ||freeshorturls.com^
 ||freeshyt.com^
@@ -31255,7 +31255,6 @@
 ||unblock.de^
 ||unblock24.de^
 ||unblockproxy.de^
-||underswo.de^
 ||go.unibw.de^
 ||urlenco.de^
 ||urls-short.de^
@@ -35987,7 +35986,6 @@
 ||url.nafi.biz.id^
 ||bpk.id^
 ||clickurl.id^
-||shorturl.co.id^
 ||go.thamrin.co.id^
 ||datalisa.id^
 ||fileku.id^
@@ -67013,7 +67011,6 @@
 ||mskb.ir^
 ||goldway.mybloc.ir^
 ||goldway.myblog.ir^
-||n3y.ir^
 ||ntbx.ir^
 ||onebio.ir^
 ||otgk.ir^
@@ -68395,7 +68392,6 @@
 ||blouse.live^
 ||bowfest.live^
 ||builthow.live^
-||cabletv.live^
 ||carters-the-best-2012.live^
 ||cartersthebest2012.live^
 ||casashort.live^
@@ -69557,6 +69553,7 @@
 ||yamantap.me^
 ||yogh.me^
 ||yoiz.me^
+||youfap.me^
 ||youngster.me^
 ||youproxy.me^
 ||youshouldhide.me^
@@ -77985,6 +77982,7 @@
 ||surl.pro^
 ||t111.pro^
 ||tinurl.pro^
+||tinygo.pro^
 ||titly.pro^
 ||tnyurl.pro^
 ||url2go.pro^

@@ -26,33 +26,33 @@ solo su istanze dedicate ai clienti che le richiedono.
 | `allow-streaming.txt` | Host specifici delle piattaforme streaming | 13 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/allow-streaming.txt) | — |
 | `block-tld.txt` | TLD interi bloccati | 6 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-tld.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-tld.txt) |
 | `block-malevoli.txt` | Domini malevoli e truffe segnalati da noi | 18 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-malevoli.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-malevoli.txt) |
-| `block-pubblicita.txt` | Pubblicità: reti pubblicitarie e ad server (EasyList, ShadowWhisperer Ads + voci nostre) | 64878 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-pubblicita.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-pubblicita.txt) |
+| `block-pubblicita.txt` | Pubblicità: reti pubblicitarie e ad server (EasyList, ShadowWhisperer Ads + voci nostre) | 65263 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-pubblicita.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-pubblicita.txt) |
 | `block-accesso-remoto.txt` | Strumenti di accesso remoto (abusati in truffe e ransomware): escludere il proprio RMM | 18 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-accesso-remoto.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-accesso-remoto.txt) |
 | `block-ai-generativa.txt` | Chatbot di AI generativa (policy di prevenzione fuga dati) | 17 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-ai-generativa.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-ai-generativa.txt) |
 | `block-file-sharing.txt` | File sharing puro: trasferimento e hosting di file anonimi (policy di prevenzione fuga dati) | 930 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-file-sharing.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-file-sharing.txt) |
 | `block-cloud-storage.txt` | Archiviazione cloud usata per lavoro (Dropbox, Box, OneDrive personale, pCloud...): solo dove la policy lo chiede | 21 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-cloud-storage.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-cloud-storage.txt) |
 | `block-social.txt` | Social network e piattaforme community (scuole) | 8639 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-social.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-social.txt) |
 | `block-gaming.txt` | Giochi online e piattaforme di gaming (scuole) | 23 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-gaming.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-gaming.txt) |
-| `block-doh.txt` | Resolver DNS-over-HTTPS/TLS/QUIC: impediscono il bypass del DNS aziendale | 3562 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-doh.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-doh.txt) |
-| `block-vpn.txt` | VPN, proxy e servizi di bypass (scuole) | 13276 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-vpn.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-vpn.txt) |
-| `block-porno.txt` | Contenuti per adulti (HaGeZi NSFW + siti che superavano i filtri) | 128978 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-porno.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-porno.txt) |
+| `block-doh.txt` | Resolver DNS-over-HTTPS/TLS/QUIC: impediscono il bypass del DNS aziendale | 3558 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-doh.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-doh.txt) |
+| `block-vpn.txt` | VPN, proxy e servizi di bypass (scuole) | 13272 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-vpn.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-vpn.txt) |
+| `block-porno.txt` | Contenuti per adulti (HaGeZi NSFW + siti che superavano i filtri) | 128247 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-porno.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-porno.txt) |
 | `block-tunnel.txt` | Tunnel, esfiltrazione e canali di controllo: ngrok, trycloudflare, webhook, out-of-band, paste (aziende) | 40 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-tunnel.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-tunnel.txt) |
 | `block-compiti.txt` | Risolutori e tutor per i compiti: da attivare durante verifiche ed esami (scuole) | 18 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-compiti.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-compiti.txt) |
-| `block-malware.txt` | Malware e minacce confermate (HaGeZi Threat Intelligence mini, TweetFeed, ShadowWhisperer Malware, spmedia Crypto-Scam, uBlock Badware) | 191178 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-malware.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-malware.txt) |
+| `block-malware.txt` | Malware e minacce confermate (HaGeZi Threat Intelligence mini, TweetFeed, ShadowWhisperer Malware, spmedia Crypto-Scam, uBlock Badware) | 191176 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-malware.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-malware.txt) |
 | `block-phishing.txt` | Phishing attivo (Phishing.Database, Validin) | 451175 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-phishing.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-phishing.txt) |
-| `block-traccianti.txt` | Telemetria e tracciamento (EasyPrivacy, ShadowWhisperer Tracking, Perflyst Smart TV) | 60215 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-traccianti.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-traccianti.txt) |
-| `block-ddns.txt` | DNS dinamici (DuckDNS, No-IP, Dynu…): usati da malware e C2, non necessari in azienda e a scuola | 2031 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-ddns.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-ddns.txt) |
+| `block-traccianti.txt` | Telemetria e tracciamento (EasyPrivacy, ShadowWhisperer Tracking, Perflyst Smart TV) | 60226 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-traccianti.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-traccianti.txt) |
+| `block-ddns.txt` | DNS dinamici (DuckDNS, No-IP, Dynu…): usati da malware e C2, non necessari in azienda e a scuola | 2033 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-ddns.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-ddns.txt) |
 | `block-spyware.txt` | Stalkerware e app spia | 529 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-spyware.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-spyware.txt) |
 | `block-cryptojacking.txt` | Mining di criptovalute nel browser | 296 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-cryptojacking.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-cryptojacking.txt) |
-| `block-redirect.txt` | Redirect e URL shortener (BlocklistProject) | 120105 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-redirect.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-redirect.txt) |
-| `block-pirateria.txt` | Pirateria, warez e streaming illegale | 63525 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-pirateria.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-pirateria.txt) |
-| `block-malware-strict.txt` | Livello strict di block-malware: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 152508 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-malware-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-malware-strict.txt) |
+| `block-redirect.txt` | Redirect e URL shortener (BlocklistProject) | 120103 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-redirect.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-redirect.txt) |
+| `block-pirateria.txt` | Pirateria, warez e streaming illegale | 63740 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-pirateria.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-pirateria.txt) |
+| `block-malware-strict.txt` | Livello strict di block-malware: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 150946 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-malware-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-malware-strict.txt) |
 | `block-phishing-strict.txt` | Livello strict di block-phishing: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 451171 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-phishing-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-phishing-strict.txt) |
 | `block-spyware-strict.txt` | Livello strict di block-spyware: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 529 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-spyware-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-spyware-strict.txt) |
 | `block-cryptojacking-strict.txt` | Livello strict di block-cryptojacking: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 296 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-cryptojacking-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-cryptojacking-strict.txt) |
-| `block-redirect-strict.txt` | Livello strict di block-redirect: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 112558 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-redirect-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-redirect-strict.txt) |
-| `block-pubblicita-strict.txt` | Livello strict di block-pubblicita: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 46008 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-pubblicita-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-pubblicita-strict.txt) |
-| `block-traccianti-strict.txt` | Livello strict di block-traccianti: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 43559 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-traccianti-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-traccianti-strict.txt) |
+| `block-redirect-strict.txt` | Livello strict di block-redirect: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 112555 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-redirect-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-redirect-strict.txt) |
+| `block-pubblicita-strict.txt` | Livello strict di block-pubblicita: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 46374 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-pubblicita-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-pubblicita-strict.txt) |
+| `block-traccianti-strict.txt` | Livello strict di block-traccianti: solo voci con errore stimato ≤ 0.0200% (fonti affidabili e persistenti, voci manuali), per aziende e scuole | 43563 | [adguard](https://raw.githubusercontent.com/clanto/DNS/main/dist/adguard/block-traccianti-strict.txt) | [domini](https://raw.githubusercontent.com/clanto/DNS/main/dist/domains/block-traccianti-strict.txt) |
 
 ## Liste upstream consigliate (abbonamento diretto su AdGuard)
 
@@ -83,36 +83,36 @@ Voci pubblicate che arrivano **solo** da una fonte: misura quanto una lista dipe
 | Lista | Fonte | Voci esclusive | Quota |
 |---|---|---|---|
 | block-cryptojacking | nocoin | 312 | 100.0% |
-| block-ddns | hagezi-dyndns | 580 | 28.5% |
+| block-ddns | hagezi-dyndns | 582 | 28.6% |
 | block-ddns | shadowwhisperer-dynamic | 98 | 4.8% |
 | block-doh | dibdot-doh | 160 | 4.2% |
-| block-doh | hagezi-doh | 2340 | 61.1% |
+| block-doh | hagezi-doh | 2337 | 61.1% |
 | block-doh | manuale | 4 | 0.1% |
 | block-doh | shadowwhisperer-dns-domains | 68 | 1.8% |
 | block-file-sharing | manuale | 7 | 0.8% |
 | block-file-sharing | ut1-filehosting | 916 | 98.4% |
 | block-gaming | blocklistproject-fortnite | 5 | 18.5% |
 | block-gaming | manuale | 22 | 81.5% |
-| block-malware | hagezi-tif-mini | 154959 | 81.0% |
-| block-malware | shadowwhisperer-malware-domains | 20677 | 10.8% |
-| block-malware | spmedia-crypto-scam | 1013 | 0.5% |
-| block-malware | tweetfeed-domains | 2041 | 1.1% |
-| block-malware | ublock-badware | 514 | 0.3% |
+| block-malware | hagezi-tif-mini | 154738 | 80.8% |
+| block-malware | shadowwhisperer-malware-domains | 20680 | 10.8% |
+| block-malware | spmedia-crypto-scam | 1017 | 0.5% |
+| block-malware | tweetfeed-domains | 2253 | 1.2% |
+| block-malware | ublock-badware | 518 | 0.3% |
 | block-phishing | phishing-database-active | 382987 | 81.4% |
 | block-phishing | validin-phish | 83771 | 17.8% |
-| block-pirateria | blocklistproject-piracy | 1563 | 2.4% |
-| block-pirateria | hagezi-anti-piracy | 61683 | 95.4% |
-| block-pirateria | manuale | 50 | 0.1% |
-| block-porno | hagezi-nsfw | 88685 | 59.2% |
+| block-pirateria | blocklistproject-piracy | 1564 | 2.4% |
+| block-pirateria | hagezi-anti-piracy | 61899 | 95.4% |
+| block-pirateria | manuale | 52 | 0.1% |
+| block-porno | hagezi-nsfw | 87949 | 59.0% |
 | block-porno | manuale | 13 | 0.0% |
-| block-porno | sinfonietta-pornography | 46584 | 31.1% |
-| block-pubblicita | easylist | 43725 | 67.3% |
+| block-porno | sinfonietta-pornography | 46583 | 31.3% |
+| block-pubblicita | easylist | 44080 | 67.4% |
 | block-pubblicita | manuale | 3 | 0.0% |
-| block-pubblicita | shadowwhisperer-ads | 18952 | 29.2% |
+| block-pubblicita | shadowwhisperer-ads | 18971 | 29.0% |
 | block-redirect | blocklistproject-redirect | 108672 | 90.4% |
-| block-redirect | hagezi-urlshortener | 5665 | 4.7% |
-| block-redirect | peterdavehello-url-shorteners | 48 | 0.0% |
-| block-redirect | ut1-shortener | 1866 | 1.6% |
+| block-redirect | hagezi-urlshortener | 5663 | 4.7% |
+| block-redirect | peterdavehello-url-shorteners | 49 | 0.0% |
+| block-redirect | ut1-shortener | 1868 | 1.6% |
 | block-social | blocklistproject-facebook | 22343 | 62.8% |
 | block-social | blocklistproject-tiktok | 3710 | 10.4% |
 | block-social | blocklistproject-twitter | 1191 | 3.3% |
@@ -120,11 +120,11 @@ Voci pubblicate che arrivano **solo** da una fonte: misura quanto una lista dipe
 | block-social | manuale | 4 | 0.0% |
 | block-spyware | manuale | 7 | 0.7% |
 | block-spyware | stalkerware-indicators | 918 | 98.1% |
-| block-traccianti | easyprivacy | 42292 | 69.1% |
+| block-traccianti | easyprivacy | 42296 | 69.1% |
 | block-traccianti | perflyst-smarttv | 494 | 0.8% |
-| block-traccianti | shadowwhisperer-tracking | 17169 | 28.0% |
-| block-vpn | hagezi-bypass | 12263 | 92.4% |
-| block-vpn | shadowwhisperer-tunnels-domains | 244 | 1.8% |
+| block-traccianti | shadowwhisperer-tracking | 17176 | 28.0% |
+| block-vpn | hagezi-bypass | 12259 | 92.4% |
+| block-vpn | shadowwhisperer-tunnels-domains | 243 | 1.8% |
 
 ## Precisione delle fonti
 
@@ -133,28 +133,28 @@ Misurata a ogni build: quota di voci della fonte che colpiscono un falso positiv
 | Fonte | Lista | Voci | Falsi positivi | Precisione | Errore stimato | Esempi |
 |---|---|---|---|---|---|---|
 | nocoin | block-cryptojacking | 312 | 0 | 100.000% | 0.0381% |  |
-| hagezi-dyndns | block-ddns | 1943 | 492 | 74.678% | 16.7346% | 16-b.it, 1cooldns.com, 32-b.it |
+| hagezi-dyndns | block-ddns | 1945 | 492 | 74.704% | 16.7233% | 16-b.it, 1cooldns.com, 32-b.it |
 | shadowwhisperer-dynamic | block-ddns | 1463 | 437 | 70.130% | 17.7629% | 16-b.it, 1cooldns.com, 32-b.it |
-| dibdot-doh | block-doh | 1410 | 5 | 99.645% | 0.2282% | dns.clanto.cloud, dns.scuola.org, eth.link |
-| hagezi-doh | block-doh | 3598 | 5 | 99.861% | 0.1196% | dns.clanto.cloud, dns.scuola.org, eth.link |
+| dibdot-doh | block-doh | 1409 | 5 | 99.645% | 0.2283% | dns.clanto.cloud, dns.scuola.org, eth.link |
+| hagezi-doh | block-doh | 3594 | 5 | 99.861% | 0.1197% | dns.clanto.cloud, dns.scuola.org, eth.link |
 | shadowwhisperer-dns-domains | block-doh | 146 | 7 | 95.205% | 0.6544% | adguard.com, adguard.io, digitale-gesellschaft.ch |
 | ut1-filehosting | block-file-sharing | 940 | 12 | 98.723% | 0.6443% | 1und1.de, alamy.com, behance.net |
 | blocklistproject-fortnite | block-gaming | 5 | 0 | 100.000% | 0.0498% |  |
-| hagezi-tif-mini | block-malware | 167244 | 74 | 99.956% | 0.0443% | abrdns.com, at-band-camp.net, awsdns-531.com |
-| shadowwhisperer-malware-domains | block-malware | 29581 | 43 | 99.855% | 0.1422% | 17173.com, akamaized.ca, amplifyapp.com |
-| spmedia-crypto-scam | block-malware | 1531 | 0 | 100.000% | 0.0198% |  |
-| tweetfeed-domains | block-malware | 2142 | 0 | 100.000% | 0.0159% |  |
+| hagezi-tif-mini | block-malware | 167021 | 74 | 99.956% | 0.0443% | abrdns.com, at-band-camp.net, awsdns-531.com |
+| shadowwhisperer-malware-domains | block-malware | 29587 | 43 | 99.855% | 0.1422% | 17173.com, akamaized.ca, amplifyapp.com |
+| spmedia-crypto-scam | block-malware | 1532 | 0 | 100.000% | 0.0197% |  |
+| tweetfeed-domains | block-malware | 2356 | 0 | 100.000% | 0.0149% |  |
 | ublock-badware | block-malware | 3329 | 3 | 99.910% | 0.0808% | 3utilities.com, ludashisafe.com, rustdesk.io |
 | phishing-database-active | block-phishing | 386593 | 56 | 99.986% | 0.0146% | amazon.ie, amazonlogistics.eu, angelfire.com |
 | validin-phish | block-phishing | 87325 | 2 | 99.998% | 0.0028% | jp-bank.japanpost.jp, on-fleek.app |
 | blocklistproject-piracy | block-pirateria | 2154 | 2 | 99.907% | 0.0793% | kinguin.net, www.kinguin.net |
-| hagezi-anti-piracy | block-pirateria | 63020 | 1 | 99.998% | 0.0023% | fandango.com |
-| hagezi-nsfw | block-porno | 103218 | 25 | 99.976% | 0.0245% | 3sktv.beauty, allmanga.to, anime-sharing.com |
+| hagezi-anti-piracy | block-pirateria | 63233 | 1 | 99.998% | 0.0023% | fandango.com |
+| hagezi-nsfw | block-porno | 102483 | 25 | 99.976% | 0.0246% | 3sktv.beauty, allmanga.to, anime-sharing.com |
 | sinfonietta-pornography | block-porno | 61158 | 66 | 99.892% | 0.1070% | 1337x.to, aletorrenty.pl, anidex.info |
-| easylist | block-pubblicita | 46017 | 4 | 99.991% | 0.0096% | agenteimmobiliare.info, gvt2.com, imasdk.googleapis.com |
-| shadowwhisperer-ads | block-pubblicita | 21280 | 40 | 99.812% | 0.1818% | aboutads.info, ad.nl, adage.com |
+| easylist | block-pubblicita | 46383 | 4 | 99.991% | 0.0095% | agenteimmobiliare.info, gvt2.com, imasdk.googleapis.com |
+| shadowwhisperer-ads | block-pubblicita | 21310 | 40 | 99.812% | 0.1815% | aboutads.info, ad.nl, adage.com |
 | blocklistproject-redirect | block-redirect | 108685 | 6 | 99.994% | 0.0059% | kicks-ass.net, name.com, operaprima.info |
-| hagezi-urlshortener | block-redirect | 9576 | 13 | 99.864% | 0.1276% | bit.ly, cdl.booksy.com, dy.fi |
+| hagezi-urlshortener | block-redirect | 9571 | 13 | 99.864% | 0.1277% | bit.ly, cdl.booksy.com, dy.fi |
 | peterdavehello-url-shorteners | block-redirect | 1454 | 7 | 99.519% | 0.3056% | bit.ly, cdl.booksy.com, dy.fi |
 | ut1-shortener | block-redirect | 4562 | 7 | 99.847% | 0.1348% | bit.ly, dy.fi, eepurl.com |
 | blocklistproject-facebook | block-social | 22362 | 1 | 99.996% | 0.0064% | apps.fbsbx.com |
@@ -162,10 +162,10 @@ Misurata a ogni build: quota di voci della fonte che colpiscono un falso positiv
 | blocklistproject-twitter | block-social | 1193 | 0 | 100.000% | 0.0228% |  |
 | hagezi-social | block-social | 8327 | 3 | 99.964% | 0.0375% | discordsays.com, mail.ru, nog.community |
 | stalkerware-indicators | block-spyware | 929 | 0 | 100.000% | 0.0259% |  |
-| easyprivacy | block-traccianti | 43566 | 8 | 99.982% | 0.0191% | data.diagnostics.office.com, fp.measure.office.com, go.tinder.com |
+| easyprivacy | block-traccianti | 43570 | 8 | 99.982% | 0.0191% | data.diagnostics.office.com, fp.measure.office.com, go.tinder.com |
 | perflyst-smarttv | block-traccianti | 498 | 4 | 99.197% | 0.3004% | osb-apps-v2.samsungqbe.com, samsungcloudsolution.com, samsungelectronics.com |
-| shadowwhisperer-tracking | block-traccianti | 18544 | 110 | 99.407% | 0.5654% | adobedtm.com, agora.io, ahrefs.com |
-| hagezi-bypass | block-vpn | 16422 | 25 | 99.848% | 0.1464% | adguard.io, dns.clanto.cloud, dns.scuola.org |
+| shadowwhisperer-tracking | block-traccianti | 18551 | 110 | 99.407% | 0.5652% | adobedtm.com, agora.io, ahrefs.com |
+| hagezi-bypass | block-vpn | 16415 | 25 | 99.848% | 0.1464% | adguard.io, dns.clanto.cloud, dns.scuola.org |
 | shadowwhisperer-tunnels-domains | block-vpn | 1028 | 16 | 98.444% | 0.8136% | checkpoint.com, fortinet.net, fortiwebcloud.net |
 
 ## Livello strict
@@ -174,12 +174,12 @@ Stesse liste con le sole voci a errore stimato basso. Errore di una voce = prodo
 
 | Lista | Soglia | Voci complete | Voci strict | Quota |
 |---|---|---|---|---|
-| block-malware | 0.0200% | 191178 | 152508 | 79.8% |
+| block-malware | 0.0200% | 191176 | 150946 | 79.0% |
 | block-phishing | 0.0200% | 451175 | 451171 | 100.0% |
 | block-spyware | 0.0200% | 529 | 529 | 100.0% |
 | block-cryptojacking | 0.0200% | 296 | 296 | 100.0% |
-| block-redirect | 0.0200% | 120105 | 112558 | 93.7% |
-| block-pubblicita | 0.0200% | 64878 | 46008 | 70.9% |
-| block-traccianti | 0.0200% | 60215 | 43559 | 72.3% |
+| block-redirect | 0.0200% | 120103 | 112555 | 93.7% |
+| block-pubblicita | 0.0200% | 65263 | 46374 | 71.1% |
+| block-traccianti | 0.0200% | 60226 | 43563 | 72.3% |
 
 Pubblicato sotto GPL-3.0.

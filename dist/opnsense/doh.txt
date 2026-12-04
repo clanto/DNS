@@ -129,6 +129,7 @@ adguard.abd.ong
 adguard.acrobyte.org
 adguard.adrianofrongillo.ovh
 adguard.aenth.com
+adguard.ajinga.net
 adguard.alu.dog
 adguard.aminetwork.biz
 adguard.amscenter.net
@@ -151,7 +152,6 @@ adguard.dantynes.cyou
 adguard.depieri.net
 adguard.dervart.ru
 adguard.devel.win
-adguard.discounthost.co.uk
 adguard.diylab.in
 adguard.doranpierst.com.tr
 adguard.dragonlab.work
@@ -187,7 +187,6 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
-adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -233,7 +232,6 @@ adguard.taufner.net
 adguard.tetnet.net
 adguard.theil.dev
 adguard.tiags.fr
-adguard.timoz.fr
 adguard.titov.es
 adguard.treexhd.me
 adguard.trevorpease.me
@@ -564,6 +562,7 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.gametechnet.com
@@ -609,7 +608,6 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
-deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -880,6 +878,7 @@ dns.dualhosting.eu
 dns.dugi.io.vn
 dns.dumk.in
 dns.duvy.me
+dns.dyn1.de
 dns.dynx.pro
 dns.dzkji.cn
 dns.easyhns.com
@@ -1748,8 +1747,6 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -1958,6 +1955,7 @@ helios.plan9-dns.com
 helsh0ru5.mooo.com
 herkes.online
 hexxitcompany.com
+hfgx.shop
 hgrps.eu
 hieutrang-99.duckdns.org
 himedns.com
@@ -2159,7 +2157,6 @@ kiv01.dnscry.pt
 kjmserwis.pl
 knight1.de
 kokesh.se
-kolobok2.duckdns.org
 kombaina.com
 kondrcloud.ru
 kopcm.ru
@@ -2177,6 +2174,7 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -3012,7 +3010,6 @@ xbcpb668.com
 xbox-dns.ru
 xenergy.cc
 xfer.au
-xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

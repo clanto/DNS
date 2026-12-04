@@ -684,7 +684,6 @@
 ||httpdnsmultiapi.meituan.com^
 ||httpdnsmultiapivip.meituan.com^
 ||httpdnsvip.meituan.com^
-||mendozasdelivery.com^
 ||ss.microbaidu.com^
 ||mikewaddick.com^
 ||httpdns.browser.miui.com^
@@ -2164,7 +2163,6 @@
 ||padermail.net^
 ||dns.paliska.net^
 ||rpz-public-resolver1.rrdns.pch.net^
-||dns.pernika.net^
 ||darya.persiannit.net^
 ||phantom3c.net^
 ||dns.phillipjberry.net^
@@ -3197,7 +3195,6 @@
 ||jimmyshjj.top^
 ||ad.kccsl.top^
 ||blog.kimiblock.top^
-||2024.laijy.top^
 ||lesuo.top^
 ||10.ln7371.top^
 ||xm.ln7371.top^
@@ -3509,7 +3506,6 @@
 ||dns.libost.xyz^
 ||us.libost.xyz^
 ||adg.lintasjrg.xyz^
-||lukscasino-479-tr.xyz^
 ||lukscasino-542-tr.xyz^
 ||lukscasino-929-tr.xyz^
 ||dns.maolaohei.xyz^
