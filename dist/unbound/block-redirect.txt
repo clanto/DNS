@@ -17127,7 +17127,6 @@
 *.deadbypass.com
 *.deadirony.com
 *.hosted.dealjee.com
-*.dealsfindersgroup.com
 *.dealsswiss.com
 *.tech.deants.com
 *.deasdesign.com
@@ -32050,7 +32049,6 @@
 *.ur.fish
 *.5e.fit
 *.5w.fit
-*.buds.fit
 *.gosmart.fit
 *.proxy.fit
 *.twentyonepilots.fit
@@ -66799,6 +66797,7 @@
 *.qrcc.io
 *.qrcodes.io
 *.qrfy.io
+*.qrly.io
 *.qrsu.io
 *.quickchart.io
 *.radaar.io
@@ -68993,6 +68992,7 @@
 *.biourl.me
 *.bisakale.me
 *.bitfly.me
+*.blinkbio.me
 *.blinko.me
 *.bloat.me
 *.blocked.me

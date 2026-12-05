@@ -916,6 +916,7 @@
 *.doh.ultradns.com
 *.dns.umbrella.com
 *.doh.umbrella.com
+*.xyz01-srv.unrulycitizen.com
 *.doh.unveildns.com
 *.dns.uplenk.com
 *.usascoot.com
@@ -1222,6 +1223,7 @@
 *.beacon.dog
 *.dns.tesem.dog
 *.ns.solutics.ec
+*.imaal.byu.edu
 *.cluster-0.gac.edu
 *.cluster-1.gac.edu
 *.dns.cert.ee
@@ -1425,6 +1427,7 @@
 *.polisitogel.hair
 *.mail.data.haus
 *.ns.data.haus
+*.doh.haus
 *.adguard.yare.hk
 *.adguard01.colocity.host
 *.commons.host
@@ -2101,7 +2104,6 @@
 *.ns1.level3.net
 *.ns2.level3.net
 *.dns.liberador.net
-*.adgaurd.lingmont.net
 *.africadns1.liquidtelecom.net
 *.africadns2.liquidtelecom.net
 *.pidoh.mapledns.net
@@ -2526,6 +2528,7 @@
 *.yurabezzblr-dns.duckdns.org
 *.akhilkalwakurthy.dyndns.org
 *.ueni.dyndns.org
+*.dyne.org
 *.dns.electrotm.org
 *.ad-blocking.eu.org
 *.arm.adblocker.eu.org
@@ -3173,6 +3176,7 @@
 *.crypto.sx
 *.ib.systems
 *.3jjxxl.tech
+*.dns.conversoempire.tech
 *.dns.cybertonic.tech
 *.dns.daarrk.tech
 *.hanniel.tech
@@ -3539,7 +3543,6 @@
 *.us.libost.xyz
 *.adg.lintasjrg.xyz
 *.lukscasino-542-tr.xyz
-*.lukscasino-929-tr.xyz
 *.dns.maolaohei.xyz
 *.maqgie.xyz
 *.dns.mh4ckt3mh4ckt1c4s.xyz

@@ -13749,6 +13749,7 @@
 *.counter12.com
 *.counterapi.com
 *.countercentral.com
+*.countercommon.com
 *.countergeo.com
 *.counters4u.com
 *.counterseven.com
@@ -15264,6 +15265,7 @@
 *.dr9sjs2.com
 *.drabsize.com
 *.draconiancurve.com
+*.dragcal.com
 *.dragonbats.com
 *.branch.dragonslayertravel.com
 *.dragzebra.com
@@ -53203,6 +53205,7 @@
 *.cybergateway.net
 *.www1.cynergysolutions.net
 *.analytics.daasrv.net
+*.darklinear.net
 *.datadogsux.net
 *.stats.datahjaelp.net
 *.datamark.net

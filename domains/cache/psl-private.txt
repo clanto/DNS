@@ -497,6 +497,7 @@ can.re
 canadacentral-01.azurewebsites.net
 canadaeast-01.azurewebsites.net
 candypop.jp
+cans.page
 canva-apps.cn
 canva-apps.com
 canva-code.cn
@@ -930,6 +931,8 @@ edgekey.net
 edgestack.me
 edgesuite-staging.net
 edgesuite.net
+editor-canvas-dev.weweb.app
+editor-canvas.weweb.app
 editorx.io
 edu.eu.org
 edu.krd
@@ -1223,6 +1226,7 @@ forgot.his.name
 forks.wa.us
 forms.ac
 forumz.info
+foundable.app
 fr-1.paas.massivegrid.net
 fr-par-1.baremetal.scw.cloud
 fr-par-2.baremetal.scw.cloud
@@ -1859,6 +1863,7 @@ linkyard-cloud.ch
 linkyard.cloud
 linkyhost.page
 linodeobjects.com
+litng.ai
 littlestar.jp
 live-on.net
 live-website.com
@@ -2105,6 +2110,7 @@ nalchik.ru
 nalchik.su
 namaste.jp
 name.pm
+nanou.page
 navoi.su
 neat-url.com
 needle.run
@@ -2391,6 +2397,7 @@ prequalifyme.today
 preview.csb.app
 preview.emergentagent.com
 preview.site
+preview.vekrunapp.com
 prg1-zerops.zone
 primetel.cloud
 priv.at
@@ -2401,6 +2408,7 @@ privatizehealthinsurance.net
 pro.typeform.com
 prod.enter.pro
 prod.page
+production.weweb.app
 project.space
 prvcy.page
 prvw.eu
@@ -2992,6 +3000,7 @@ sites.reliantlabs.dev
 sk.eu.org
 skierniewice.pl
 skr.jp
+skyscribe.site
 sliplane.app
 sm.run
 small-web.org
@@ -3048,6 +3057,7 @@ stackit.run
 stackit.zone
 stage.nodeart.io
 staging.expo.app
+staging.weweb.app
 staging.wordsmithmcpcontent.com
 static-access.net
 static.hf.space
@@ -3111,6 +3121,7 @@ sub.jp
 subsc-pay.com
 subsc-pay.net
 subscribepage.io
+suddn.page
 sumomo.ne.jp
 sunnyday.jp
 supabase.co

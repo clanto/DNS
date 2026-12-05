@@ -28144,7 +28144,6 @@
 *.unblock.de
 *.unblock24.de
 *.unblockproxy.de
-*.urlenco.de
 *.usbm.de
 *.userbeam.de
 *.ux5.de
@@ -63773,7 +63772,6 @@
 *.shink.me
 *.shln.me
 *.short-link.me
-*.short-me.me
 *.shortenedurl.me
 *.shortenfor.me
 *.shortenme.me
@@ -111784,7 +111782,6 @@
 *.bypassproxy.win
 *.cashurl.win
 *.dacd.win
-*.dogelexus.win
 *.fastproxy.win
 *.fastrow.win
 *.free-proxysites.win
