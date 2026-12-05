@@ -194,6 +194,7 @@
 ||leadsy.ai^
 ||analytics.lexion.ai^
 ||lifemind.ai^
+||tag.lifmo.ai^
 ||lily.ai^
 ||lilystyle.ai^
 ||a.linkz.ai^
@@ -11008,6 +11009,7 @@
 ||bluevinebooks.com^
 ||beyond.bluewolf.com^
 ||image.success.bluewolf.com^
+||bluntscalpel.com^
 ||blushingbeast.com^
 ||blushingboundary.com^
 ||blushingbread.com^
@@ -31885,8 +31887,8 @@
 ||optimallimit.com^
 ||optimimu.com^
 ||optimizeanalytics.com^
-||optimizely.com^
-||optimizely-edge.com^
+||logx.optimizely.com^
+||rum.optimizely.com^
 ||cv.optimo-slb.com^
 ||jfapiprod.optimonk.com^
 ||optimost.com^
@@ -34626,7 +34628,6 @@
 ||a.replaytheseries.com^
 ||replica-analytics.com^
 ||report-machine.com^
-||report-uri.com^
 ||reportmyads.com^
 ||reppublika.com^
 ||stats.reprage.com^
@@ -35188,11 +35189,13 @@
 ||pixel.roymorgan.com^
 ||metrics.rozlytrek.com^
 ||smetrics.rozlytrek.com^
+||rpctrk.com^
 ||mdws.rpcul.com^
 ||rpf00trk.com^
 ||rpjh8fm.com^
 ||rpxnow.com^
 ||rqd4trk.com^
+||rr-tracksvr.com^
 ||tr.email.rs-fr.com^
 ||stats.rs-online.com^
 ||powerup.rsaworks.com^
@@ -40052,6 +40055,7 @@
 ||trk2dkt.com^
 ||trkbc.com^
 ||trkcliq.com^
+||trkclks.com^
 ||trkdml.com^
 ||trkdml4.com^
 ||trkdml5.com^
@@ -45298,6 +45302,7 @@
 ||weblytics.dev^
 ||westats.dev^
 ||gcp.fasthorse.workers.dev^
+||index-exchange-staging.workers.dev^
 ||rum-collector.leaderint.workers.dev^
 ||web-vitals-script.leaderint.workers.dev^
 ||removeads.workers.dev^
@@ -49376,7 +49381,6 @@
 ||replai.io^
 ||replayapp.io^
 ||replug.io^
-||report-uri.io^
 ||resu.io^
 ||revlifter.io^
 ||rightmessage.io^
@@ -52242,7 +52246,6 @@
 ||minute.ly^
 ||get.mndbdy.ly^
 ||app.nursef.ly^
-||optimize.ly^
 ||parse.ly^
 ||persona.ly^
 ||lnk.raceful.ly^
@@ -52971,9 +52974,7 @@
 ||40caidaylimpia.catzolab.net^
 ||app.insider.cavs.net^
 ||ccgateway.net^
-||data.cdnbasket.net^
-||page.cdnbasket.net^
-||view.cdnbasket.net^
+||cdnbasket.net^
 ||fpkph.cdnpk.net^
 ||cedexis-radar.net^
 ||a8cv.celav.net^
@@ -53677,6 +53678,7 @@
 ||hscollectedforms.net^
 ||hsleadflows.net^
 ||hubcapcafe.net^
+||hubspoteventtracking-na2.net^
 ||a8cv.hugkumiplus.net^
 ||humbleroots.net^
 ||1rer.hummel.net^
@@ -59448,7 +59450,6 @@
 ||ophan.co.uk^
 ||gtzpic.opodo.co.uk^
 ||optilead.co.uk^
-||optimizely.co.uk^
 ||response.optimummedical.co.uk^
 ||info.osiriseducational.co.uk^
 ||nhnazx.outdoorlook.co.uk^

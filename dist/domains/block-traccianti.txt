@@ -9728,6 +9728,7 @@ blueshift.com
 bluesummit.de
 bluevenn.com
 bluevinebooks.com
+bluntscalpel.com
 blushingbeast.com
 blushingboundary.com
 blushingbread.com
@@ -10993,6 +10994,7 @@ cdn.usefathom.com
 cdn.visits.dqapis.com
 cdn1.skrill.com
 cdn7.baunetz.de
+cdnbasket.net
 cdnflow.co
 cdnhst.xyz
 cdnlogs.org
@@ -21329,6 +21331,7 @@ hubert.branch.rocks
 hubmetric.samsclub.com
 hubmetrics.samsclub.com
 hubspotanalytics.com
+hubspoteventtracking-na2.net
 huckabuy.com
 hudb.pl
 hudhno.jdsports.es
@@ -22374,6 +22377,7 @@ increasingly.co
 incs.get-go.com
 incs.marketdistrict.com
 independence.americanportfolios.com
+index-exchange-staging.workers.dev
 indexplorer.fr
 indexstats.com
 indflow.com
@@ -38138,12 +38142,8 @@ optimisation.coop.co.uk
 optimisation.data.lloydsbankinggroup.com
 optimise.net
 optimix.cn
-optimize.ly
 optimize.mcafee.com
 optimizeanalytics.com
-optimizely-edge.com
-optimizely.co.uk
-optimizely.com
 optimizely.techtarget.com
 optimost.com
 optimove.com
@@ -41249,8 +41249,6 @@ replica-analytics.com
 replug.io
 reply.osv.com
 report-machine.com
-report-uri.com
-report-uri.io
 report.23video.com
 report.appmetrica.yandex.net.iberostar.com
 report.meituan.com
@@ -41791,6 +41789,7 @@ royalsweeper.com
 royapp.com
 royzgi.giftishow.com
 rp.mustreadnew.com
+rpctrk.com
 rpf00trk.com
 rpfkgf.rp-online.de
 rpfkgf.saarbruecker-zeitung.de
@@ -41814,6 +41813,7 @@ rqkmnr.ifemme.co.kr
 rqtrk.eu
 rqyxdk.myanimelist.net
 rqz4.supdigital.fr
+rr-tracksvr.com
 rr.groc.press
 rrbaib.tsutsumishop.jp
 rrgiuy.jackroad.co.jp
@@ -51930,6 +51930,7 @@ tag.goldenbees.fr
 tag.imagino.com
 tag.leadplace.fr
 tag.lexer.io
+tag.lifmo.ai
 tag.minimaid.co.jp
 tag.mtrcs.samba.tv
 tag.myplay.com
@@ -56449,6 +56450,7 @@ trk2dkt.com
 trkapi.impact.com
 trkbc.com
 trkcliq.com
+trkclks.com
 trkcmi.informaconnect.com
 trkdml.com
 trkdml4.com

@@ -37128,12 +37128,8 @@ optimisation.coop.co.uk
 optimisation.data.lloydsbankinggroup.com
 optimise.net
 optimix.cn
-optimize.ly
 optimize.mcafee.com
 optimizeanalytics.com
-optimizely-edge.com
-optimizely.co.uk
-optimizely.com
 optimizely.techtarget.com
 optimost.com
 optimove.com
@@ -40124,8 +40120,6 @@ replica-analytics.com
 replug.io
 reply.osv.com
 report-machine.com
-report-uri.com
-report-uri.io
 report.23video.com
 report.appmetrica.yandex.net.iberostar.com
 report.meituan.com
@@ -61428,3 +61422,12 @@ trackwbamedia.com
 almostunited.com
 bisontanks.com
 cantpass.com
+@499015
+bluntscalpel.com
+cdnbasket.net
+hubspoteventtracking-na2.net
+index-exchange-staging.workers.dev
+rpctrk.com
+rr-tracksvr.com
+tag.lifmo.ai
+trkclks.com

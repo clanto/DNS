@@ -191,7 +191,6 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
-adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -506,7 +505,6 @@ callbackping.net
 callies-online.site
 cape.ncic.kz
 carolinareaper.heeremans.net
-catchen121299.top
 cats.charlesaibyvirtuals.site
 cats.envell.space
 cattery.noddos.top
@@ -572,6 +570,7 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
+cynntex.fun
 d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
@@ -620,6 +619,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1644,7 +1644,6 @@ doh.2kil.com
 doh.30x.me
 doh.360.cn
 doh.42l.fr
-doh.aaaab3n.moe
 doh.abraservice.xyz
 doh.achmadbagoes.my.id
 doh.aipps.vip
@@ -1768,8 +1767,6 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -1977,6 +1974,7 @@ helios.plan9-dns.com
 helsh0ru5.mooo.com
 herkes.online
 hexxitcompany.com
+hfgx.shop
 hgrps.eu
 hieutrang-99.duckdns.org
 himedns.com
@@ -2213,7 +2211,6 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
-lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2236,7 +2233,6 @@ lslnyjq.uk
 luba.vpn.i81.ru
 lunar-dns.de
 luxembourg.privacy-dns.pw
-mabuktogel.builders
 mabuktogel.degree
 mabuktogel.enterprises
 mabuktogel.immobilien
@@ -2253,6 +2249,7 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2497,7 +2494,6 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
-pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -2796,7 +2792,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
@@ -3037,7 +3032,6 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
-xfer.au
 xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
