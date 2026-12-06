@@ -8400,7 +8400,6 @@
 *.unblockmyspace.cc
 *.digital.unet.cc
 *.uni.cc
-*.urlbox.cc
 *.urlday.cc
 *.urlf.cc
 *.urlme.cc
@@ -63386,6 +63385,7 @@
 *.am.lol
 *.cml.lol
 *.diato.lol
+*.ice.lol
 *.idfk.lol
 *.indahnyaberbagi.lol
 *.luto.lol

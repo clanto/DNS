@@ -13291,6 +13291,7 @@
 *.catalio.co
 *.cbj.co
 *.cden.co
+*.choply.co
 *.cisn.co
 *.clarobr.co
 *.cliks.co
@@ -28694,7 +28695,6 @@
 *.tryproxy.com
 *.proxy.trytobreak.com
 *.trytux.com
-*.sc.ts460.com
 *.tsaclan.com
 *.proxy.tsgglobal.com
 *.tshake.com
@@ -79015,7 +79015,6 @@
 *.rajamahjong.site
 *.reive.site
 *.rj99.site
-*.rsurl.site
 *.rtfo.site
 *.sbwiki.site
 *.sdr168.site

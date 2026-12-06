@@ -1657,6 +1657,7 @@
 *.dns.shecan.ir
 *.free.shecan.ir
 *.pro.shecan.ir
+*.dns.theazizi.ir
 *.dns.virtual-qr.ir
 *.cryptostorm.is
 *.dns.flatuslifir.is
@@ -2340,6 +2341,7 @@
 *.dns2.thylacine.co.nz
 *.dns.dhemant.observer
 *.comss.one
+*.dns.cooldns.one
 *.dns.hakim.one
 *.ag.iyn.one
 *.dns.karl.one
@@ -2474,7 +2476,6 @@
 *.maximroot.duckdns.org
 *.mipelinusa.duckdns.org
 *.morgenegg.duckdns.org
-*.murzmdns.duckdns.org
 *.mycactus.duckdns.org
 *.mycloud-dns.duckdns.org
 *.mynikdns.duckdns.org

@@ -15562,6 +15562,7 @@
 *.huaxiang.eastmoney.com
 *.eastpalms.com
 *.seniorliving.eastridgeatcutlerbay.com
+*.eaststanders.com
 *.marketing.eastviewpress.com
 *.smetrics.eastwestbank.com
 *.ttarget.eastwestbank.com
@@ -15922,6 +15923,7 @@
 *.smetrics.eliquis.com
 *.smetrics.eliquisdataportal.com
 *.www.elite-s001.com
+*.elitealb.com
 *.stats.eliteclng.com
 *.ref.elitehrv.com
 *.elitrack.com
@@ -19167,6 +19169,7 @@
 *.app.gseagles.com
 *.t.gseagles.com
 *.smetrics.gsfresh.com
+*.gsght.com
 *.smetrics.gsghukuk.com
 *.target.gsghukuk.com
 *.smetrics.gshock.com
@@ -54522,6 +54525,7 @@
 *.xtlo.net
 *.xtracloud.net
 *.a8clk.y-station.net
+*.collector.yahoo.net
 *.sombrero.yahoo.net
 *.wc.yahoodns.net
 *.a8cv.yamato-gp.net
@@ -58380,6 +58384,7 @@
 *.info.verifund.tech
 *.qa-events-schema.viacom.tech
 *.volvelle.tech
+*.wake.tech
 *.a8cv.withcode.tech
 *.go.dxc.technology
 *.omni.dxc.technology

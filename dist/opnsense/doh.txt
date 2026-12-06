@@ -134,6 +134,7 @@ adguard.abd.ong
 adguard.acrobyte.org
 adguard.adrianofrongillo.ovh
 adguard.aenth.com
+adguard.ajinga.net
 adguard.alu.dog
 adguard.aminetwork.biz
 adguard.amscenter.net
@@ -191,6 +192,7 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
+adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -571,6 +573,7 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
+cynntex.fun
 d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
@@ -667,7 +670,6 @@ dns-free.link
 dns-idx1.itsec.my.id
 dns-idx2.itsec.my.id
 dns-malwaresec.nordthreatprotection.com
-dns-mum.daryllswer.net
 dns-nosec.quad9.net
 dns-privacy.puregeni.us
 dns-revers.1-au.net
@@ -838,6 +840,7 @@ dns.consoro.eu
 dns.containerpi.com
 dns.controld.com
 dns.conversoempire.tech
+dns.cooldns.one
 dns.corefusion.xyz
 dns.crystalyx.net
 dns.csa-rz.de
@@ -1133,7 +1136,6 @@ dns.luismm2311.com
 dns.luma-medien.com
 dns.lvl-network.de
 dns.lvolland.fr
-dns.lvqing.eu.org
 dns.maciozo.com
 dns.mahiro.online
 dns.maitrekuc.fr
@@ -1270,7 +1272,6 @@ dns.powerbs.net
 dns.practicallyunhackable.com
 dns.prajwolbikramadhikari.com.np
 dns.privateservices.pro
-dns.propheci.xyz
 dns.proprietarypenguin.com
 dns.prosto-helper.ru
 dns.psociety.de
@@ -1719,7 +1720,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -2274,7 +2274,6 @@ micro.alloxr.info
 midgard.asguardian.de
 mijoregner.de
 mikatos.de
-mikezhang.xyz
 mikrobill.dns-cloud.net
 mil01.dnscry.pt
 mimir.magicaobscura.de
@@ -2305,6 +2304,7 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
+myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2765,6 +2765,7 @@ ssytnik.de
 standard.mask.ad
 steering.nextdns.io
 stella.clae.net
+sterlingharris.com
 sto01.dnscry.pt
 sto02.dnscry.pt
 stratus.bugz.fr
@@ -2776,6 +2777,7 @@ surfbelow.com
 surt.ovh
 surviil.duckdns.org
 svg33.eu
+sw1.cloud-test.ru
 swe.try-dns.com
 sweethome.in.eu.org
 switzerland.privacy-dns.pw
@@ -2987,6 +2989,7 @@ walker.mynetgear.com
 wallpap.eu
 wanam.ddns.net
 wandana.franklinfamily.au
+wankey.top
 wanttolearndns3.duckdns.org
 waw01.dnscry.pt
 waw02.dnscry.pt
