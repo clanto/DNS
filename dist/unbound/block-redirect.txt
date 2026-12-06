@@ -10678,6 +10678,7 @@
 *.kstry.cfd
 *.masuk.cfd
 *.minggu.cfd
+*.rapidsend.cfd
 *.rmfsr.cfd
 *.sgeiruehou.cfd
 *.tapthelink.cfd
@@ -13572,6 +13573,7 @@
 *.smallurl.co
 *.smsb.co
 *.snar.co
+*.snipio.co
 *.sniplink.co
 *.snipy.co
 *.snyk.co
@@ -67936,6 +67938,7 @@
 *.tinyreview20.life
 *.tinyreview9.life
 *.tlgs.life
+*.topsubcvelens.life
 *.trieuview.life
 *.troy-a-112255.life
 *.tvonlineappitv.life

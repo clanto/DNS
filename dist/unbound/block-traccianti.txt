@@ -14345,6 +14345,7 @@
 *.app.learn.datafoundry.com
 *.datafuelx.com
 *.datafyhq.com
+*.datagrapes.com
 *.dataintheraw.com
 *.datakili.com
 *.datalicious.com

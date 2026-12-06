@@ -785,7 +785,6 @@
 *.dns.ounane.com
 *.dns.p55k.com
 *.dns.pacificmonster.com
-*.pashagame456.com
 *.dns.paxavemedia.com
 *.dns.periactes.com
 *.dns0.permafrostmiami.com
@@ -2602,6 +2601,7 @@
 *.doh.kooman.org
 *.dart.kpsn.org
 *.pips.kpsn.org
+*.doh.libredns.org
 *.doh.dns1.lonet.org
 *.doh.phdns1.lonet.org
 *.doh.phdns2.lonet.org
@@ -3126,7 +3126,6 @@
 *.dns.l337.site
 *.dns.labnekotest.site
 *.doh.mochou.site
-*.s1.s2.shahramv1.site
 *.agha.sunryu.site
 *.vtcuong.site
 *.dns.levonet.sk
@@ -3311,7 +3310,6 @@
 *.dns.adriason.co.uk
 *.teamspeak.adriason.co.uk
 *.dns.chaosen3.co.uk
-*.adguard.discounthost.co.uk
 *.dns.gayanalysing.co.uk
 *.guard.lumusimc.co.uk
 *.dns.neilzone.co.uk

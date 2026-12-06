@@ -16646,6 +16646,7 @@
 *.famous5.com
 *.famouscheese.com
 *.famousjeff.com
+*.famousurl.com
 *.fancy11.com
 *.fandebiao.com
 *.z.fanfasy.com
@@ -63772,6 +63773,7 @@
 *.shink.me
 *.shln.me
 *.short-link.me
+*.short-me.me
 *.shortenedurl.me
 *.shortenfor.me
 *.shortenme.me
@@ -70902,6 +70904,7 @@
 *.freeproxy.speedz.org
 *.spliced.org
 *.sporium.org
+*.squeez.org
 *.srjohnice.org
 *.open.srv1.org
 *.my.ssei.org
@@ -112119,6 +112122,7 @@
 *.findunblockweb.xyz
 *.floridabriefonline.xyz
 *.floridarealgroup.xyz
+*.fortunium.xyz
 *.free-vpn.xyz
 *.freedombell.xyz
 *.freeiplist.xyz
