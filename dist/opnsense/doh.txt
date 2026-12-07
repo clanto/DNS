@@ -192,7 +192,6 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
-adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -436,6 +435,7 @@ at.pzhg.me
 atelier.alica.idv.tw
 atl01.dnscry.pt
 atlantic.dyn1.de
+atris.cyou
 atsilva.link
 au-syd-w-f-1.nashkan.net
 au-syd-w-p-1.nashkan.net
@@ -573,7 +573,6 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
-cynntex.fun
 d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
@@ -622,7 +621,6 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
-deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -895,7 +893,6 @@ dns.dualhosting.eu
 dns.dugi.io.vn
 dns.dumk.in
 dns.duvy.me
-dns.dyn1.de
 dns.dynx.pro
 dns.dzkji.cn
 dns.easyhns.com
@@ -1136,6 +1133,7 @@ dns.luismm2311.com
 dns.luma-medien.com
 dns.lvl-network.de
 dns.lvolland.fr
+dns.lvqing.eu.org
 dns.maciozo.com
 dns.mahiro.online
 dns.maitrekuc.fr
@@ -1615,7 +1613,6 @@ dnsupstream02.familieberfelo.nl
 dnsvps.familiamv.net
 dnswebvsn.com
 dnx.niko-sem.com
-do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 docker-hub.ir
@@ -1769,7 +1766,6 @@ doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
 doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2213,7 +2209,6 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
-lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2304,7 +2299,6 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
-myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2495,6 +2489,7 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
+pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -3035,6 +3030,7 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
+xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

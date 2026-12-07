@@ -18400,7 +18400,6 @@
 ||proxied.fizwig.com^
 ||fj30y.com^
 ||fjdot.com^
-||fjr24.com^
 ||fjx6b.com^
 ||fjzj3.com^
 ||fkfg.com^
@@ -25711,6 +25710,7 @@
 ||qr-url.com^
 ||qr4pro.com^
 ||qraus.com^
+||qrbiolink.com^
 ||qrcaard.com^
 ||qrcin.com^
 ||qrcodedynamic.com^
@@ -28700,7 +28700,6 @@
 ||tshake.com^
 ||tsmdesk.com^
 ||tsmlink.com^
-||ttbad.com^
 ||tthan.com^
 ||ttrewards.com^
 ||ttunnel.com^
@@ -69003,7 +69002,6 @@
 ||boskale.me^
 ||brandlink.me^
 ||brazilproxy.me^
-||briefen.me^
 ||brightestbeginning.me^
 ||brilink.me^
 ||brlinks.me^
@@ -69426,6 +69424,7 @@
 ||sneakyfox.me^
 ||sniplify.me^
 ||sniply.me^
+||snipurl.me^
 ||z.sodomise.me^
 ||somee.me^
 ||sorkale.me^
@@ -78910,6 +78909,7 @@
 ||plu.sh^
 ||purefla.sh^
 ||qtr.sh^
+||rtr.sh^
 ||skl.sh^
 ||smr.sh^
 ||smw.sh^

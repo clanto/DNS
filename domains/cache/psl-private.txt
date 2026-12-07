@@ -387,6 +387,7 @@ base44.app
 bashkiria.ru
 bashkiria.su
 basicserver.io
+bbroot.com
 be.eu.org
 beagleboard.io
 bearblog.dev
@@ -431,6 +432,7 @@ bonto.page
 boo.jp
 book.online
 boomla.net
+bot.cd
 botda.sh
 botdash.app
 botdash.dev
@@ -1798,6 +1800,7 @@ kustanai.ru
 kustanai.su
 kz.ci
 l-o-g-i-n.de
+l.cd
 la1-plenit.com
 labeling.ap-northeast-1.sagemaker.aws
 labeling.ap-northeast-2.sagemaker.aws
@@ -3350,6 +3353,7 @@ v6.rocks
 val.run
 vapor.cloud
 vaporcloud.io
+var.re
 velvet.jp
 vercel.app
 vercel.dev
