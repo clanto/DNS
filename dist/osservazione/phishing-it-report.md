@@ -4,15 +4,15 @@
 
 **Fase di osservazione**: i candidati non sono in nessuna blocklist pubblicata. Servono a misurare i falsi positivi prima di promuovere la lista a `block-phishing-it`.
 
-Giro del 2026-12-07: fonte crt.sh, soglia 60, finestra 7 giorni, scadenza 7 giorni.
+Giro del 2026-12-08: fonte crt.sh, soglia 60, finestra 7 giorni, scadenza 7 giorni.
 
 ## Statistiche del giro
 
 | Voce | Valore |
 |---|---|
 | prefissi interrogati | 20 di 81 |
-| errori della fonte | 10 |
-| certificati letti | 1580 |
+| errori della fonte | 3 |
+| certificati letti | 1037 |
 | certificati nella finestra | 0 |
 | nomi distinti analizzati | 0 |
 | scartati: nessun marchio | 0 |
@@ -25,7 +25,7 @@ Giro del 2026-12-07: fonte crt.sh, soglia 60, finestra 7 giorni, scadenza 7 gior
 | scartati: sotto soglia | 0 |
 | scartati: non è un nome a dominio | 0 |
 | non risolvono (in questo giro) | 0 |
-| durata (secondi) | 965 |
+| durata (secondi) | 926 |
 | candidati pubblicabili (sopra soglia e vivi) | 6 |
 | voci nello stato | 36 |
 | uscite per scadenza | 0 |
@@ -34,24 +34,17 @@ Giro del 2026-12-07: fonte crt.sh, soglia 60, finestra 7 giorni, scadenza 7 gior
 
 | Dominio | Marchio | Punteggio | Motivi | Primo avvistamento | Ultima risposta DNS |
 |---|---|---|---|---|---|
-| appioschicken.online | pagoPA / app IO | 70 | marchio pagoPA / app IO nel dominio; TLD .online; wildcard; certificato DV gratuito | 2026-10-12 | 2026-12-07 |
-| satispaybenefits.info | Satispay | 70 | marchio Satispay nel dominio; TLD .info; certificato recente; wildcard | 2026-10-14 | 2026-12-07 |
-| appiospg88ios.vip | pagoPA / app IO | 65 | marchio pagoPA / app IO nel dominio; TLD .vip; wildcard | 2026-10-12 | 2026-12-07 |
-| webank.online | Banco BPM / Webank | 65 | marchio Banco BPM / Webank nel dominio; TLD .online; certificato recente | 2026-10-16 | 2026-12-07 |
-| buddybanks.xyz | UniCredit | 60 | marchio UniCredit nel dominio; TLD .xyz | 2026-10-19 | 2026-12-07 |
-| unicreditbank.shop | UniCredit | 60 | marchio UniCredit nel dominio; TLD .shop | 2026-10-16 | 2026-12-07 |
+| appioschicken.online | pagoPA / app IO | 70 | marchio pagoPA / app IO nel dominio; TLD .online; wildcard; certificato DV gratuito | 2026-10-12 | 2026-12-08 |
+| satispaybenefits.info | Satispay | 70 | marchio Satispay nel dominio; TLD .info; certificato recente; wildcard | 2026-10-14 | 2026-12-08 |
+| appiospg88ios.vip | pagoPA / app IO | 65 | marchio pagoPA / app IO nel dominio; TLD .vip; wildcard | 2026-10-12 | 2026-12-08 |
+| webank.online | Banco BPM / Webank | 65 | marchio Banco BPM / Webank nel dominio; TLD .online; certificato recente | 2026-10-16 | 2026-12-08 |
+| buddybanks.xyz | UniCredit | 60 | marchio UniCredit nel dominio; TLD .xyz | 2026-10-19 | 2026-12-08 |
+| unicreditbank.shop | UniCredit | 60 | marchio UniCredit nel dominio; TLD .shop | 2026-10-16 | 2026-12-08 |
 
 Voci sotto soglia nello stato: 30 (non elencate: servono solo a misurare la soglia).
 
 ## Errori della fonte
 
-- agenziadelleentrate%: HTTP Error 404: Not Found
-- entrate%: The read operation timed out
-- pagopa%: HTTP Error 404: Not Found
-- appio%: HTTP Error 404: Not Found
-- aruba%: HTTP Error 404: Not Found
-- tim-%: HTTP Error 404: Not Found
-- mytim%: The read operation timed out
-- timpersonale%: HTTP Error 502: Bad Gateway
-- vodafone%: The read operation timed out
-- budget di tempo esaurito: saltati 3 prefissi
+- sda-%: HTTP Error 502: Bad Gateway
+- autostrade%: The read operation timed out
+- spaggiari%: HTTP Error 404: Not Found
