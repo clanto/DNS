@@ -2501,6 +2501,7 @@
 *.webpushstat.api.engagelab.cc
 *.brc.englishdict.cc
 *.brc.englishtimes.cc
+*.uhoh.etke.cc
 *.curated.fieldtest.cc
 *.stats.flixcloud.cc
 *.fast.icars.cc
@@ -8642,6 +8643,7 @@
 *.baseboosters.com
 *.anal.baseserv.com
 *.strawberry.basf.com
+*.basicmeet.com
 *.analytics.basistheory.com
 *.basketballbelieve.com
 *.baskettexture.com
@@ -8758,6 +8760,7 @@
 *.bedsberry.com
 *.trk.beefmagazine.com
 *.beelinecolor.com
+*.beepmess.com
 *.a8.beerowle.com
 *.beewhispering.com
 *.tracker.beezup.com
@@ -11518,6 +11521,7 @@
 *.tr.email.custom-campaign.com
 *.marketing.customercarebg.com
 *.smetrics.customersvc.com
+*.customizejackets.com
 *.cutecalculator.com
 *.cutechin.com
 *.detnmz.cuteness.com
@@ -16000,6 +16004,7 @@
 *.hostchutney.com
 *.sstats.hostelworld.com
 *.om.hoteis.com
+*.hotelcloset.com
 *.analytic.hotelclub.com
 *.fbu8.hoteldeparismontecarlo.com
 *.om.hoteles.com
@@ -18068,6 +18073,7 @@
 *.smetrics.landolakesinc.com
 *.smetrics.landrover.com
 *.scnd.landsend.com
+*.landsizes.com
 *.uarrdg.landsofamerica.com
 *.info.landstar.com
 *.landsuites.com
@@ -36789,6 +36795,7 @@
 *.analytics.sixt.jp
 *.a8.skr-labo.jp
 *.a8clk.skynet-c.jp
+*.dm.slim01.jp
 *.cv.smakon.jp
 *.ebis.smakon.jp
 *.rtpmqv.smakon.jp
@@ -37978,6 +37985,7 @@
 *.acv.biglobe-hikari.net
 *.ad7.bigmir.net
 *.c.bigmir.net
+*.bikeparade.net
 *.bat.bing.net
 *.biocatalysts.net
 *.stats.birgun.net

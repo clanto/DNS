@@ -168271,7 +168271,6 @@
 *.mail.naveenads.com
 *.naveenroy.com
 *.navegandoensalud.com
-*.blog.naver.com
 *.naverauthority.com
 *.naverhost.com
 *.m.navervcorp.com
@@ -168391,6 +168390,7 @@
 *.nbnmasala.com
 *.nborhood.com
 *.nbpparibas.com
+*.im.nbpublic.com
 *.nbramflus.com
 *.nanjing.nbscad.com
 *.v-vpass-jp.nbsoyoung.com
@@ -359887,7 +359887,6 @@
 *.data.deviceidcheckintppl.nl
 *.bezorgen.dezoeteverleiding.nl
 *.dganetworknederland.nl
-*.my.dhlecommerce.nl
 *.diaconaleplatforms.nl
 *.disiac.nl
 *.e-rovers.nl
@@ -403820,6 +403819,7 @@
 *.mail.6139.versionxvv.sbs
 *.vidnovlen.sbs
 *.vivantis-ro.sbs
+*.vivantis-shoopro.sbs
 *.voltuuts.sbs
 *.vpnhorosho.sbs
 *.vvips-hot.sbs

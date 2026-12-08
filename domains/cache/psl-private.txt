@@ -88,6 +88,7 @@ af-south-1.rds.amazonaws.com
 af.crm.dev
 affinitylottery.org.uk
 africa.com
+agent37.app
 agental.site
 agilevibes.app
 ai.studio
@@ -650,6 +651,7 @@ codeberg.page
 codepen.app
 codepen.dev
 codespot.com
+codigate.app
 col.ng
 collegefan.org
 com.de
@@ -1342,6 +1344,7 @@ gentlentapis.com
 georgia.su
 germanynorth-01.azurewebsites.net
 germanywestcentral-01.azurewebsites.net
+getadri.app
 getmyip.com
 gets-it.net
 ggff.net
@@ -1548,6 +1551,7 @@ instances.spawn.cc
 int.apple
 int.eu.org
 int.ru
+int.yt
 internet-dns.de
 intouch.email
 io.noc.ruhr-uni-bochum.de
@@ -2269,6 +2273,7 @@ on-web.fr
 on.biz.ng
 on.expo.app
 on.staging.expo.app
+onamp.dev
 oncilla.mythic-beasts.com
 ondigitalocean.app
 onhercules.app
@@ -2969,6 +2974,7 @@ shared.atlassian-isolated-3p.com
 sheezy.games
 shelton.wa.us
 ship.place
+shipo.dev
 shipstatic.com
 shiptoday.app
 shiptoday.build
@@ -3548,6 +3554,7 @@ wpmudev.host
 wpsquared.site
 writesthisblog.com
 wroc.pl
+wwxx.uk
 wz.io
 wz.org
 x.mythic-beasts.com
@@ -3605,4 +3612,5 @@ zite.so
 zombie.jp
 zone.id
 ztna-dingtalk.com
+zz.ac
 zzo.kr
