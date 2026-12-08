@@ -193,7 +193,6 @@
 *.3utilities.com
 *.416nvr.com
 *.4dq.com
-*.4irc.com
 *.4khdcamera.com
 *.4mydomain.com
 *.4nmn.com
@@ -208,7 +207,6 @@
 *.911domain.com
 *.99tac.com
 *.abatek.com
-*.abledns.com
 *.abmetalmecanica.com
 *.abrdns.com
 *.acmetoy.com
@@ -239,7 +237,6 @@
 *.autumnhillsapts.com
 *.avandns.com
 *.avrupa-atakoy.com
-*.avrupa-koru.com
 *.avrupaatakoy.com
 *.b0ne.com
 *.b0tnet.com
@@ -281,7 +278,6 @@
 *.cmirg.com
 *.codns.com
 *.compuinter.com
-*.comsui.com
 *.comxa.com
 *.con-ip.com
 *.conditsis.com
@@ -392,7 +388,6 @@
 *.effinetsolutions.com
 *.eiresol.com
 *.elangtama.com
-*.elaynah.com
 *.elchemi.com
 *.elineddns.com
 *.empresastaylor.com
@@ -630,7 +625,6 @@
 *.jetos.com
 *.jkub.com
 *.jonward.com
-*.joo3.com
 *.jump2me.com
 *.jumpingcrab.com
 *.jungleheart.com
@@ -737,13 +731,11 @@
 *.networkoutpost.com
 *.no-ip.com
 *.noip.com
-*.noip-monitor.com
 *.noipdns.com
 *.noipfreedns.com
 *.noiptos.com
 *.now-dns.com
 *.nowddns.com
-*.nstratus.com
 *.nufszone.com
 *.ocry.com
 *.oemdns.com
@@ -825,7 +817,6 @@
 *.securityexploits.com
 *.securitytactics.com
 *.selfip.com
-*.sellclassics.com
 *.sells-for-less.com
 *.sells-for-u.com
 *.semelcgmf.com
@@ -989,10 +980,8 @@
 *.fam.cx
 *.it.cx
 *.metadns.cx
-*.myhome.cx
 *.uni.cx
 *.cpsnet.cz
-*.pdns.cz
 *.2fine.de
 *.any64.de
 *.api64.de
@@ -1066,7 +1055,6 @@
 *.leitud.ee
 *.10x.es
 *.colegiotorrevilano.es
-*.freebookspot.es
 *.abuser.eu
 *.cloudns.eu
 *.ddnss.eu
@@ -1097,7 +1085,6 @@
 *.cf.gs
 *.inc.gs
 *.jpe.gs
-*.atd.hk
 *.eva.hk
 *.icg.hk
 *.ismoke.hk
@@ -1340,7 +1327,6 @@
 *.cloudns.net
 *.cloudwatch.net
 *.cloudxns.net
-*.coccimiglio.net
 *.comexe.net
 *.computersforpeace.net
 *.ctproduction.net
@@ -1498,7 +1484,6 @@
 *.picp.net
 *.pihpc.net
 *.pihq.net
-*.piii.net
 *.pishell.net
 *.planetdns.net
 *.podzone.net
@@ -1532,7 +1517,6 @@
 *.strangled.net
 *.sunlogin.net
 *.system-ns.net
-*.systes.net
 *.sytes.net
 *.t28.net
 *.tftpd.net
@@ -1562,7 +1546,6 @@
 *.wow64.net
 *.xicp.net
 *.xpresit.net
-*.zaantek.net
 *.zanity.net
 *.zicp.net
 *.zverovich.net
@@ -1704,7 +1687,6 @@
 *.iownyour.org
 *.ip-dynamic.org
 *.iptime.org
-*.irc-chat.org
 *.is-a-bruinsfan.org
 *.is-a-candidate.org
 *.is-a-celticsfan.org
@@ -1814,7 +1796,6 @@
 *.americajhon.com.pe
 *.minecraft.pe
 *.cloudns.ph
-*.jpn.ph
 *.gigaportal.pl
 *.ivi.pl
 *.noip.pl
@@ -1969,7 +1950,6 @@
 *.limit.org.uk
 *.dyndns.uno
 *.0rg.us
-*.1qw.us
 *.4twenty.us
 *.6bc.us
 *.atlantatruckdrivingschool.us
@@ -2024,7 +2004,6 @@
 *.dyndns.ws
 *.mypets.ws
 *.0000004.xyz
-*.blogsite.xyz
 *.crafting.xyz
 *.ddns-only.xyz
 *.dyndns.sonah.xyz

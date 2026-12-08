@@ -51,7 +51,6 @@
 ||dns.alwynstudio.com.au^
 ||dns.netraptor.com.au^
 ||wandana.franklinfamily.au^
-||xfer.au^
 ||adg.dz.ax^
 ||dns.rewire.bd^
 ||dns.belnet.be^
@@ -79,13 +78,11 @@
 ||adguard.aminetwork.biz^
 ||dns.nubecita.biz^
 ||dns2.nubecita.biz^
-||adg.rokh.biz^
 ||dns.7sec.com.br^
 ||allain.com.br^
 ||kdgnkjho4od8w40.americasnet.com.br^
 ||dns.complianceauditores.com.br^
 ||dns.familiamichels.com.br^
-||adguard.gbrossi.com.br^
 ||blackhole.gugainfo.com.br^
 ||dns.koretech.com.br^
 ||dnssp.koretech.com.br^
@@ -113,7 +110,6 @@
 ||dnscrypt.ca^
 ||dns.edgeworkssystems.ca^
 ||ag.ff0x.ca^
-||adguard.jfchenier.ca^
 ||doh.nukys.ca^
 ||router.sapib.ca^
 ||yavin.securahost.ca^
@@ -162,7 +158,6 @@
 ||dns.sledge.cc^
 ||dns.keithdns.sryze.cc^
 ||adguard.tammi.cc^
-||dns.vemo.cc^
 ||dns.vlo.cc^
 ||xenergy.cc^
 ||dns.yuzia.cc^
@@ -265,7 +260,6 @@
 ||dns.dzkji.cn^
 ||dns.tuna.tsinghua.edu.cn^
 ||dns.foximao.cn^
-||nas.guyifei.cn^
 ||dns.hshoe.cn^
 ||doh.hugang8.cn^
 ||dns.hujiayucc.cn^
@@ -288,7 +282,6 @@
 ||dns.xinwujiang.cn^
 ||dns.zzuhacker.cn^
 ||doh.cq0.co^
-||nas.embraced.co^
 ||enclosr.co^
 ||dohsg.goitoi.co^
 ||adguard.mapor.co^
@@ -397,7 +390,6 @@
 ||blockdns.com^
 ||doh.blockerdns.com^
 ||adh.blogcuahieu.com^
-||adguard.blogssl.com^
 ||dns.bluestarnc.com^
 ||dns.bmwhocking.com^
 ||bobstrecansky.com^
@@ -432,7 +424,6 @@
 ||api.cloudflareclient.com^
 ||cloudflaredns.com^
 ||cloudflareresolve.com^
-||dns.cloudseriousshit.com^
 ||adguard.cnbeining.com^
 ||ag.coco-tama-hoiku.com^
 ||dns.coderoria.com^
@@ -447,7 +438,6 @@
 ||dns.cryptomize.com^
 ||cryptroute.com^
 ||cubedns.com^
-||dns.cwlys.com^
 ||dns.dailydebian.com^
 ||dns.dallinbryce.com^
 ||6301s.dangkiem.com^
@@ -742,11 +732,9 @@
 ||dns1.nordvpn.com^
 ||dns2.nordvpn.com^
 ||dnsz.corp.nortonlifelock.com^
-||adguard.npglocal.com^
 ||x.ns1net.com^
 ||ns3.com^
 ||nsown.com^
-||dns.nullrecon.com^
 ||dns.numerus.com^
 ||dns.nxsyspro.com^
 ||qdns02.nymterm.com^
@@ -815,7 +803,6 @@
 ||publicdnsserver.com^
 ||dns.pumpkinvrar.com^
 ||pumplex.com^
-||oracle.q66z.com^
 ||dns.qq.com^
 ||httpdns.kg.qq.com^
 ||dns.weixin.qq.com^
@@ -917,7 +904,6 @@
 ||doh.umbrella.com^
 ||xyz01-srv.unrulycitizen.com^
 ||doh.unveildns.com^
-||dns.uplenk.com^
 ||usascoot.com^
 ||doh.valscosmos.com^
 ||dns.veikus.com^
@@ -927,7 +913,6 @@
 ||dns3.von-ah.com^
 ||wag1.vortanix.com^
 ||adguard.vozersky.com^
-||45.32.17.58.vultrusercontent.com^
 ||dns.wechat.com^
 ||dns.wellstsai.com^
 ||dns.wendly.com^
@@ -1188,7 +1173,6 @@
 ||dns.mandre.dev^
 ||adguard.mokocup.dev^
 ||dns.molinero.dev^
-||dns.mrkaran.dev^
 ||dns.ndo.dev^
 ||quantumpulse.dev^
 ||renardbleu.dev^
@@ -1276,7 +1260,6 @@
 ||ag.felixf.eu^
 ||dns.filipccz.eu^
 ||dns.friezer.eu^
-||gammesfeld.eu^
 ||dns.grinevich.eu^
 ||hgrps.eu^
 ||dns.jiyi.eu^
@@ -1304,9 +1287,6 @@
 ||sg.rslvr.eu^
 ||us.rslvr.eu^
 ||doh.sa-sa.eu^
-||dns.safko.eu^
-||ads-doh.securedns.eu^
-||doh.securedns.eu^
 ||dns.skrep.eu^
 ||svg33.eu^
 ||ads.therman.eu^
@@ -1492,6 +1472,7 @@
 ||doh.spairum.my.id^
 ||dns.velyn.my.id^
 ||dns.vmath.my.id^
+||zapranet.my.id^
 ||nawala.id^
 ||positif4.cross.net.id^
 ||guard-jkt-225.glosindo.net.id^
@@ -1513,7 +1494,6 @@
 ||ag.hostme.co.il^
 ||us.aab.im^
 ||doh.angry.im^
-||doh.killtw.im^
 ||1a.ns.ozer.im^
 ||1b.ns.ozer.im^
 ||unp.im^
@@ -1644,7 +1624,6 @@
 ||doh-rs.whalebone.io^
 ||panel.abolisub.ir^
 ||de.deghy.ir^
-||th1.dnsfinder.ir^
 ||docker-hub.ir^
 ||eymg5h77lfs6zhwzmv47gkh0a4r1f1ydfprzxidk.ir^
 ||globalcloud.ir^
@@ -1675,7 +1654,6 @@
 ||dns.repressoh.it^
 ||dns.servizimv.it^
 ||nas.stefanoperna.it^
-||homenet.telecomitalia.it^
 ||galileo.math.unipd.it^
 ||dns1-secure.wifire.it^
 ||dns.moklav.co.jp^
@@ -1809,7 +1787,6 @@
 ||dns1.kostydenis.me^
 ||sndkcuf.lekun.me^
 ||sndkcuf2.lekun.me^
-||dns.lihj.me^
 ||loadlow.me^
 ||mastergad.me^
 ||agh.mihanentalpo.me^
@@ -1973,7 +1950,6 @@
 ||archie-vps.ddns.net^
 ||aveekay.ddns.net^
 ||batshitcrazy.ddns.net^
-||cloudflares.ddns.net^
 ||d-personal.ddns.net^
 ||djtesok.ddns.net^
 ||dnsresolver02.ddns.net^
@@ -2017,7 +1993,6 @@
 ||mikrobill.dns-cloud.net^
 ||proariel.dns-dynamic.net^
 ||dns4me.net^
-||dns.dnsoverhttps.net^
 ||takhtakh.domyah.net^
 ||ccadguard.dynu.net^
 ||adguard.ekhozie.dynu.net^
@@ -2192,7 +2167,6 @@
 ||adguard.rjscho.net^
 ||adguard.rokian.net^
 ||immich.rokian.net^
-||sync.rokian.net^
 ||trilium.rokian.net^
 ||vps.rokian.net^
 ||vps-1a.rokian.net^
@@ -2232,7 +2206,6 @@
 ||dns.techcpu.net^
 ||dns1.techniverse.net^
 ||vps.techrich.net^
-||agh.srv.tenete.net^
 ||adguard.tetnet.net^
 ||dns.thegoodsource.net^
 ||timedns.net^
@@ -2371,10 +2344,8 @@
 ||dns.mathewakhil.online^
 ||dns.muzmx.online^
 ||dns.mydas.online^
-||dns.mymachinepanda.online^
 ||okado.online^
 ||pdnssrvagh.online^
-||petinom.online^
 ||dns.sales-kbr.online^
 ||shadowart.online^
 ||vadim.online^
@@ -2466,7 +2437,6 @@
 ||kakawka05.duckdns.org^
 ||kalwat.duckdns.org^
 ||kiwifunke.duckdns.org^
-||kolobok2.duckdns.org^
 ||krafty31.duckdns.org^
 ||krtekvpn.duckdns.org^
 ||kubinet.duckdns.org^
@@ -3030,7 +3000,6 @@
 ||dns.naskell.ru^
 ||bobr.netphoenix.ru^
 ||rockstars.netphoenix.ru^
-||download.nightfoxi.ru^
 ||dns.omee4.ru^
 ||dns.pastorov.ru^
 ||wg.pastorov.ru^
@@ -3376,7 +3345,6 @@
 ||dns.dugi.io.vn^
 ||chungocoai.name.vn^
 ||adguard.quydang.name.vn^
-||tran.net.vn^
 ||phongg.vn^
 ||dns.valbatos.pro.vn^
 ||dns.vietdns.vn^
@@ -3411,13 +3379,11 @@
 ||doh.ntu.ssooss.win^
 ||adguard.superstefan.win^
 ||dns.superstefan.win^
-||dns.trust404.win^
 ||dns.youni.win^
 ||adg.3k.work^
 ||sg-119.cattery.work^
 ||dns.ord.chriswang.work^
 ||adguard.dragonlab.work^
-||doh.e7.work^
 ||ad.exxo.work^
 ||adk.qcloud.work^
 ||dns.brahma.world^
@@ -3426,7 +3392,6 @@
 ||dnscrypt-cert.dnsrec.meo.ws^
 ||dns.glf.wtf^
 ||dns.noidea.xin^
-||xn--80aecoigf4aatn.xn--p1ai^
 ||ss.0001.xyz^
 ||003153.xyz^
 ||dns.010812.xyz^
@@ -3544,7 +3509,6 @@
 ||dns.maolaohei.xyz^
 ||maqgie.xyz^
 ||dns.mh4ckt3mh4ckt1c4s.xyz^
-||mikezhang.xyz^
 ||mysolod.xyz^
 ||nickcan.xyz^
 ||dns.nixnet.xyz^
@@ -3554,7 +3518,6 @@
 ||pingbi.xyz^
 ||pm7051-br.xyz^
 ||adguard.pmoebi.xyz^
-||dns.propheci.xyz^
 ||azure.razor1911.xyz^
 ||dns.sainternet.xyz^
 ||adguard.servernation.xyz^

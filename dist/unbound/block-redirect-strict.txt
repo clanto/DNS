@@ -71,15 +71,12 @@
 *.instagr.am
 *.is.am
 *.kkstre.am
-*.kl.am
 *.mj.am
 *.digital.mm.am
 *.digital.nl.am
 *.oxf.am
-*.pd.am
 *.proxies.am
 *.viaja.am
-*.vl.am
 *.vvt.am
 *.4shorturl.app
 *.acessa.app
@@ -242,7 +239,6 @@
 *.free.pages.at
 *.pc-portal.at
 *.pdxint.at
-*.posted.at
 *.proxy-server.at
 *.schmid-landtechnik.at
 *.seslichat.at
@@ -454,7 +450,6 @@
 *.allproxies.biz
 *.allyourbase.biz
 *.amiche.biz
-*.anmeld.biz
 *.annechao.biz
 *.anonsurf.biz
 *.anonymouspipe.biz
@@ -608,7 +603,6 @@
 *.freeproxyserver.biz
 *.freeproxysites.biz
 *.freesurf.biz
-*.gacora.biz
 *.gaidem.biz
 *.gascreditcard.biz
 *.gavial.biz
@@ -1221,7 +1215,6 @@
 *.5or.cc
 *.645.cc
 *.88nb.cc
-*.98pro.cc
 *.9o9.cc
 *.adesta.cc
 *.adurly.cc
@@ -8400,6 +8393,7 @@
 *.unblockmyspace.cc
 *.digital.unet.cc
 *.uni.cc
+*.urlbox.cc
 *.urlday.cc
 *.urlf.cc
 *.urlme.cc
@@ -13001,7 +12995,6 @@
 *.hotunblock.3owl.com
 *.india90.3owl.com
 *.3proxy.com
-*.3qzr.com
 *.3toc.com
 *.3voproxy.com
 *.4--m.com
@@ -13085,7 +13078,6 @@
 *.6urls.com
 *.tunnel.700megs.com
 *.71hy.com
-*.733s.com
 *.access-myspace.741.com
 *.777proxy.com
 *.77url.com
@@ -14173,7 +14165,6 @@
 *.becauseimbored.com
 *.proxy.becauseitspossible.com
 *.becomehidden.com
-*.bee1s.com
 *.beehide.com
 *.beenbanned.com
 *.beesoftgroup.com
@@ -14816,7 +14807,6 @@
 *.burnmyip.com
 *.burnproxy.com
 *.burnsummer.com
-*.burnurl.com
 *.burststream.com
 *.burtinwit.com
 *.bus05.com
@@ -15632,7 +15622,6 @@
 *.cubelance.com
 *.cubixnetwork.com
 *.linkprotect.cudasvc.com
-*.cukbaray.com
 *.c.culby2.com
 *.cultlegend.com
 *.cunblock.com
@@ -16130,7 +16119,6 @@
 *.dvdproxy.com
 *.p.dw.com
 *.dwape.com
-*.dwarfurl.com
 *.dwayneg.com
 *.proxy.dwightflix.com
 *.dwiloan.com
@@ -16924,7 +16912,6 @@
 *.fleesurf.com
 *.fleuristeenligne.com
 *.flexjetcareers.com
-*.flextrig.com
 *.fleyo.com
 *.flickerlink.com
 *.flipbro.com
@@ -17689,7 +17676,6 @@
 *.gonow1.com
 *.gonzoproxy.com
 *.goo-id.com
-*.goo2url.com
 *.gooberbot.com
 *.proxy.gooblins.com
 *.good-american.com
@@ -17872,7 +17858,6 @@
 *.hacktivismo.com
 *.loan.hacriculum.com
 *.hadquellseventeen.com
-*.hadsucma.com
 *.haganapuestas.com
 *.haizifu.com
 *.halfduplexmedia.com
@@ -19760,7 +19745,6 @@
 *.loykopadikafer.com
 *.lozzox.com
 *.lqrr.com
-*.lr53r.com
 *.lroxy.com
 *.lte2new.com
 *.proxy.ltswireless.com
@@ -19951,7 +19935,6 @@
 *.surf.maxposter.com
 *.maxproxy.com
 *.maxspeedproxy.com
-*.maxurlz.com
 *.maxyproxy.com
 *.mayaediciones.com
 *.hide.maylandwellnesscentre.com
@@ -20144,7 +20127,6 @@
 *.mmo-it.com
 *.mmproxy.com
 *.proxy.mms-alarm.com
-*.mnbef.com
 *.go.mobilece.com
 *.proxy.mobilecore.com
 *.mobiproxy.com
@@ -20345,7 +20327,6 @@
 *.unblock.my3gb.com
 *.aaa801.my5gb.com
 *.myactualblog.com
-*.myanlink.com
 *.myanonymous-browsing.com
 *.myanonymousfilter.com
 *.myanonymousproxy.com
@@ -21696,7 +21677,6 @@
 *.pooxe.com
 *.pop02.com
 *.popeproxy.com
-*.poprl.com
 *.popularpotato.com
 *.popvnn.com
 *.proxy.porksmash.com
@@ -23512,7 +23492,6 @@
 *.qxfr.com
 *.qyue.com
 *.qyzv.com
-*.qzr2.com
 *.qztk.com
 *.qzub.com
 *.qzxva.com
@@ -25569,7 +25548,6 @@
 *.theinvisiblejesus.com
 *.thejoekuskie.com
 *.proxy.theknightfamilymi.com
-*.thekreww.com
 *.thelastlovers.com
 *.thelastpageonthenet.com
 *.proxy.thelawsonnest.com
@@ -26662,13 +26640,11 @@
 *.urlbrowse.com
 *.urlbucks.com
 *.urlburst.com
-*.urlcut.com
 *.urlday.com
 *.urlencoded.com
 *.urlflea.com
 *.urlgateway.com
 *.urlgit.com
-*.urlhawk.com
 *.urlhum.com
 *.urlki.com
 *.urlkr.com
@@ -26678,7 +26654,6 @@
 *.urlmama.com
 *.urlpoints.com
 *.urlq.com
-*.urlra.com
 *.urlro.com
 *.urlroute.com
 *.proxy.urls247.com
@@ -28229,7 +28204,6 @@
 *.found.ee
 *.proxy.from.ee
 *.poxi.kaju.ee
-*.lil.ee
 *.lin.ee
 *.linkb.ee
 *.linkfr.ee
@@ -28730,7 +28704,6 @@
 *.xproxy.eu
 *.xrshort.eu
 *.xsurl.eu
-*.xy2.eu
 *.yourfree.eu
 *.yourproxy.eu
 *.zoombrowse.eu
@@ -28774,7 +28747,6 @@
 *.proxy.rox.fm
 *.st8.fm
 *.wbur.fm
-*.an.fo
 *.prowebsite.fr.fo
 *.unblck4u.unblck4u.fr.fo
 *.ne.fo
@@ -28918,7 +28890,6 @@
 *.69run.fun
 *.short.mypaste.fun
 *.sikilat.fun
-*.zlink.fun
 *.agt.fyi
 *.brendan.fyi
 *.kwx.fyi
@@ -32617,7 +32588,6 @@
 *.awol.in
 *.poxi.azam.in
 *.azproxy.in
-*.b22.in
 *.balajitransport.in
 *.baldsite.in
 *.bannedproxy.in
@@ -32704,8 +32674,6 @@
 *.ppt.dpanda.in
 *.droleproxy.in
 *.drotalflow.in
-*.du-link.in
-*.dulink.in
 *.dva.in
 *.dvrpower.in
 *.e2share.in
@@ -33117,7 +33085,6 @@
 *.xew.in
 *.ixmv.xinix.in
 *.xoy.in
-*.xrl.in
 *.xzz.in
 *.yeg.in
 *.yij.in
@@ -40533,7 +40500,6 @@
 *.dk03.info
 *.dk04.info
 *.dk05.info
-*.dl-protect.info
 *.dletlephi.info
 *.dlnn.info
 *.dlproxy.info
@@ -60280,7 +60246,6 @@
 *.urgentes.info
 *.urgentunblocker.info
 *.urhiding.info
-*.url-shortener.info
 *.url-unblocker.info
 *.urlbrowse.info
 *.urlbypass.info
@@ -62672,7 +62637,6 @@
 *.d-sh.io
 *.doturl.io
 *.dtsx.io
-*.easycut.io
 *.edl.io
 *.exe.io
 *.fliplink.io
@@ -62946,7 +62910,6 @@
 *.korea-premium.kr
 *.me2.kr
 *.nyr.kr
-*.ozz.kr
 *.sbsb.kr
 *.urls.kr
 *.wru.kr
@@ -63175,24 +63138,19 @@
 *.ter.li
 *.webi.li
 *.wec.li
-*.xip.li
 *.xpr.li
 *.zdrive.li
 *.go.znaes.li
 *.777online.life
 *.bchf.life
-*.bee-kz.life
 *.bose.life
 *.briidge.life
 *.dr-lisa.life
 *.insdr.life
 *.iyc.life
-*.kerang.life
-*.livesport88.life
 *.mainaku.life
 *.myduke.life
 *.nalo.life
-*.queen-kelly.life
 *.robloxgroup.life
 *.teeny.life
 *.e.lilly
@@ -63254,7 +63212,6 @@
 *.linkloom.link
 *.linkthis.link
 *.luminary.link
-*.macau123.link
 *.maejo.link
 *.mampir.link
 *.minify.link
@@ -63346,12 +63303,10 @@
 *.clotplaynews.live
 *.colorstv.live
 *.cut.live
-*.daftarhoki.live
 *.delta.live
 *.ellastern.live
 *.euapoio.live
 *.eurl.live
-*.fenomen.live
 *.free-sex.live
 *.gaysi.live
 *.gcrs.live
@@ -63658,7 +63613,6 @@
 *.hrbl.me
 *.httpd.me
 *.httpdcloud.me
-*.hurl.me
 *.go.id.me
 *.idmail.me
 *.imatch.me
@@ -63770,7 +63724,6 @@
 *.seeproxy.me
 *.sendurl.me
 *.serverproxy.me
-*.sheve.me
 *.shink.me
 *.shln.me
 *.short-link.me
@@ -63783,14 +63736,11 @@
 *.shortme.me
 *.shortna.me
 *.shorturls.me
-*.shtn.me
-*.shw.me
 *.short.silex.me
 *.sindo.me
 *.sneakyfox.me
 *.z.sodomise.me
 *.sorkale.me
-*.sotly.me
 *.spoo.me
 *.sslproxy.me
 *.stfly.me
@@ -63812,7 +63762,6 @@
 *.tsz4.me
 *.ttad.me
 *.ukf.me
-*.ultrashort.me
 *.un-block.me
 *.unblock.me
 *.unblocked.me
@@ -67115,7 +67064,6 @@
 *.glypeproxy.net
 *.bypass.gmanual.net
 *.gnor.net
-*.go-links.net
 *.go777.net
 *.gocps.net
 *.hosting.goddns.net
@@ -67533,7 +67481,6 @@
 *.livemetal.net
 *.livemyspace.net
 *.llowll.net
-*.ln-s.net
 *.lofl.net
 *.logbuster.net
 *.logonhelp.net
@@ -69151,7 +69098,6 @@
 *.dcc.ng
 *.shar.i.ng
 *.owlti.ng
-*.sng.ng
 *.1proxy.ninja
 *.proxie.ninja
 *.proxies.ninja
@@ -69278,7 +69224,6 @@
 *.surfy.nl
 *.time4summer.nl
 *.tlil.nl
-*.twurl.nl
 *.unlockwebsites.nl
 *.vanstra.nl
 *.verbergmijnip.nl
@@ -69366,7 +69311,6 @@
 *.iranproxy.nu
 *.hotproxies.iz.nu
 *.poxi.kidd.nu
-*.korta.nu
 *.l8.nu
 *.getproxy.mine.nu
 *.hawky.mine.nu
@@ -69440,9 +69384,7 @@
 *.bhx.one
 *.capital.one
 *.cccc.one
-*.d2ks.one
 *.dhe.one
-*.efw4.one
 *.golink.one
 *.iurl.one
 *.knw.one
@@ -69468,7 +69410,6 @@
 *.bouncehome.online
 *.click-online.online
 *.dkb-de.online
-*.dn303.online
 *.freewebproxy.online
 *.high-general.online
 *.internet-view.online
@@ -70340,7 +70281,6 @@
 *.linkjp.org
 *.linkshrink.org
 *.linktrack.org
-*.linkvip88.org
 *.lionsmeet.org
 *.listaproxy.org
 *.listproxypro.org
@@ -71478,7 +71418,6 @@
 *.n.pr
 *.su.pr
 *.proxyjust.press
-*.123l.pro
 *.accessyou.pro
 *.antena.pro
 *.bitli.pro
@@ -71494,7 +71433,6 @@
 *.just4hide.pro
 *.kisa.pro
 *.lihi.pro
-*.linkaku.pro
 *.linkasli.pro
 *.linkshare.pro
 *.loginmaxwin.pro
@@ -71508,7 +71446,6 @@
 *.surl.pro
 *.t111.pro
 *.vdio.pro
-*.wakgengs.pro
 *.webproxy.pro
 *.youris.pro
 *.accu.ps
@@ -71574,7 +71511,6 @@
 *.bananapro.pw
 *.bbproxy.pw
 *.biti.pw
-*.bitly.pw
 *.bitq.pw
 *.bypass.pw
 *.caproxy.pw
@@ -72153,7 +72089,6 @@
 *.privacy.si
 *.pros.si
 *.prox.si
-*.sky.si
 *.moritaa.vv.si
 *.wy.si
 *.yx.si
@@ -72195,7 +72130,6 @@
 *.unban.site
 *.unblocking.site
 *.unblocksite.site
-*.unshort.site
 *.videoproxy.site
 *.vipslot4d.site
 *.0a.sk
@@ -72287,12 +72221,10 @@
 *.laco.st
 *.ls.st
 *.nyp.st
-*.over.st
 *.p.st
 *.po.st
 *.passby.putty.st
 *.rol.st
-*.sh.st
 *.shorte.st
 *.shrt.st
 *.wapo.st
@@ -109565,7 +109497,6 @@
 *.fanlink.to
 *.fff.to
 *.ffm.to
-*.fire.to
 *.flx.to
 *.ford.to
 *.u.g0.to
@@ -109641,7 +109572,6 @@
 *.poxi.theo.to
 *.theurl.to
 *.proxy.thx.to
-*.trimmer.to
 *.tyny.to
 *.u.to
 *.ubr.to
@@ -109918,7 +109848,6 @@
 *.safenetwork.top
 *.safeproxy.top
 *.salopro.top
-*.selink.top
 *.sewei.top
 *.sfrproxy.top
 *.showgirl2015.top
@@ -109991,7 +109920,6 @@
 *.weblauncher.top
 *.webrowserfree.top
 *.wisym.top
-*.wndhj.top
 *.woah.top
 *.wynsi.top
 *.yourproxy.top
@@ -110364,7 +110292,6 @@
 *.youtubeproxy.tv
 *.poxi.a-ok.tw
 *.prox.a-ok.tw
-*.aptg.tw
 *.bfy.tw
 *.biggo.tw
 *.freeweb.blueghost.tw
@@ -110794,7 +110721,6 @@
 *.vivprox.co.uk
 *.vock.co.uk
 *.vppn.co.uk
-*.wapurl.co.uk
 *.qwerty.web-pros.co.uk
 *.web-proxy.co.uk
 *.proxy.web-spot.co.uk
@@ -111236,7 +111162,6 @@
 *.jobs.kingdomthinkers.us
 *.kjd.us
 *.kproxy.us
-*.kristal777.us
 *.l-t.us
 *.l4z.us
 *.surf.lafm.us
@@ -111294,7 +111219,6 @@
 *.ocul.us
 *.oekaki.us
 *.oink.us
-*.onepl.us
 *.onlineclick.us
 *.s251891042.onlinehome.us
 *.onlineproxy.us
@@ -111495,7 +111419,6 @@
 *.college.timewaster.us
 *.tiny.us
 *.u.tlht.us
-*.togoto.us
 *.tohide.us
 *.tom2see.us
 *.top-proxy.us
@@ -111647,7 +111570,6 @@
 *.bolahiu.vip
 *.coklat.vip
 *.lihi.vip
-*.link-me.vip
 *.linkrefferal.vip
 *.megalink.vip
 *.mt88.vip
@@ -112023,7 +111945,6 @@
 *.71a.xyz
 *.7roxy.xyz
 *.88proxy.xyz
-*.abbrefy.xyz
 *.adviseonline.xyz
 *.afww.xyz
 *.allrightproxy.xyz
@@ -112089,7 +112010,6 @@
 *.creativeonlineshop.xyz
 *.cropped.xyz
 *.cuckooland.xyz
-*.cutturl.xyz
 *.danmark-free-proxy.xyz
 *.danmarkfreeproxy.xyz
 *.databasegroup.xyz
@@ -112177,7 +112097,6 @@
 *.kept-unknown.xyz
 *.kingurl.xyz
 *.knowledge-worker.xyz
-*.kyshort.xyz
 *.landing-papers.xyz
 *.landingjournal.xyz
 *.life-ability.xyz
@@ -112410,7 +112329,6 @@
 *.shortlink88.xyz
 *.shortlinksakti.xyz
 *.shortmds.xyz
-*.shrinkin.xyz
 *.single-traffic.xyz
 *.singletrafficonline.xyz
 *.siteunblocker.xyz
@@ -112508,7 +112426,6 @@
 *.totallysecuredgroup.xyz
 *.traffic-group.xyz
 *.trainingsteady.xyz
-*.trisula88short.xyz
 *.trpd.xyz
 *.tunnelgroup.xyz
 *.turboproxy.xyz

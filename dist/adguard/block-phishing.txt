@@ -108000,6 +108000,7 @@
 ||bmobankingverfiermail.com^
 ||bmogsp.com^
 ||bmoreferral.com^
+||bmosecuredlogin.com^
 ||bmoservice-alert.com^
 ||bmosign-inonline.com^
 ||bmoverify.com^
@@ -115028,6 +115029,8 @@
 ||buff163.co.com^
 ||coinomi.co.com^
 ||convergepay.co.com^
+||copilotcli.co.com^
+||dexcleaner.co.com^
 ||dydx-app.co.com^
 ||dydx-trade.co.com^
 ||electum.co.com^
@@ -115077,6 +115080,7 @@
 ||phantom-my.co.com^
 ||qonto-app.co.com^
 ||qroxlwallet.co.com^
+||qwencode.co.com^
 ||raydiunn.co.com^
 ||safepal-eng.co.com^
 ||safepol.co.com^
@@ -115097,6 +115101,7 @@
 ||tronlink-my.co.com^
 ||tronlinks.co.com^
 ||tronlnk.co.com^
+||troscan.co.com^
 ||trust-download.co.com^
 ||trust-my.co.com^
 ||trustwallett.co.com^
@@ -140858,9 +140863,11 @@
 ||gpymachinetools.com^
 ||gquadrodesign.com^
 ||ai-exodus.gr.com^
+||copilotcli.gr.com^
 ||exds.gr.com^
 ||exoduss.gr.com^
 ||hyperlipuid.gr.com^
+||ldg-cn.gr.com^
 ||ldgs.gr.com^
 ||led-ger.gr.com^
 ||ledger.com.ledg.gr.com^
@@ -147547,6 +147554,7 @@
 ||in-localiser.com^
 ||in-locaser.com^
 ||anz-sign.in-net-au.com^
+||in-spi.com^
 ||lcloud.in-suport.com^
 ||in-terac-confirme.com^
 ||in-tollroadgouv1.com^
@@ -171468,6 +171476,7 @@
 ||official-atomic.com^
 ||official-copyrightmedia.com^
 ||official-event.com^
+||official-exodus.com^
 ||official-form-hypesquad-events.com^
 ||awek-melayu-hot18.official-from-sg.com^
 ||official-hypesquad-institute.com^

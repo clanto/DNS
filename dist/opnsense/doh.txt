@@ -192,6 +192,7 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
+adguard.londonwebnerd.cloud
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -302,9 +303,7 @@ admin-dns.unpak.ac.id
 admir21.ru
 adns.onlinetools.rocks
 adrubik.duckdns.org
-ads-doh.securedns.eu
 ads.hunga1k47.com
-ads.hunga1k47.win
 ads.therman.eu
 ads.wordlez.com
 adsl.viettel.vn
@@ -893,6 +892,7 @@ dns.dualhosting.eu
 dns.dugi.io.vn
 dns.dumk.in
 dns.duvy.me
+dns.dyn1.de
 dns.dynx.pro
 dns.dzkji.cn
 dns.easyhns.com
@@ -1102,7 +1102,6 @@ dns.kugoapps.com
 dns.kukal.cz
 dns.kusoneko.moe
 dns.kuuhaku.moe
-dns.kxy.ink
 dns.kzrz.pl
 dns.l337.site
 dns.l6.ee
@@ -1563,7 +1562,6 @@ dns2.saferbfc.org
 dns2.sarak.as
 dns2.sarakas.net
 dns2.slowb.ro
-dns2.srv-home.fr
 dns2.st4rs.net
 dns2.thylacine.co.nz
 dns3.von-ah.com
@@ -1717,6 +1715,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1739,7 +1738,6 @@ doh.safesurfer.io
 doh.sandbox.opendns.com
 doh.sb
 doh.seby.io
-doh.securedns.eu
 doh.sidnlabs.nl
 doh.spairum.my.id
 doh.sublime9.xyz
@@ -1766,6 +1764,7 @@ doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
 doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -1985,7 +1984,6 @@ hk.100992.xyz
 hk.559299366.xyz
 hk.conana.info
 hk.end.pub
-hk.janebooom.com
 hk.jason666.top
 hk.reaticle.com
 hk154.flyzhouyc.win
@@ -2193,6 +2191,7 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2631,7 +2630,6 @@ ru-mow.doh.sb
 rubyfish.cn
 rudolphdesigns.com
 rumpelsepp.org
-russia5992.duckdns.org
 rwkdwpwsyv48.mikopono.nl
 rx.techomespace.com
 s.hd440.de
@@ -2788,7 +2786,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
@@ -3030,7 +3027,6 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
-xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke
