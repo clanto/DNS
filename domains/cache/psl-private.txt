@@ -237,6 +237,7 @@ apps.devs.ai
 apps.fbsbx.com
 apps.grok.bot
 apps.lair.io
+apps.mistral.run
 appspacehosted.com
 appspaceusercontent.com
 appspot.com
@@ -575,6 +576,7 @@ cloud.goog
 cloud.int.apple
 cloud.interhostsolutions.be
 cloud.metacentrum.cz
+cloud.mistral.run
 cloud.modelence.app
 cloud.nospamproxy.com
 cloud.run
@@ -707,6 +709,7 @@ cs.keliweb.cloud
 csb.app
 csx.cc
 ctfcloud.net
+ctfd.io
 cursorusercontent.com
 cust.cloudscale.ch
 cust.dev.thingdust.io
@@ -1260,6 +1263,9 @@ freetls.fastly.net
 frenchkiss.jp
 freshasite.com
 frmr.app
+frmr.build
+frmr.link
+frmr.run
 from-ak.com
 from-al.com
 from-ar.com
@@ -1842,6 +1848,7 @@ lambda-url.us-east-2.on.aws
 lambda-url.us-west-1.on.aws
 lambda-url.us-west-2.on.aws
 lambforge.app
+lancert.dev
 land-4-sale.us
 landing.myjino.ru
 laravel.cloud

@@ -28663,7 +28663,6 @@
 *.tshake.com
 *.tsmdesk.com
 *.tsmlink.com
-*.ttbad.com
 *.tthan.com
 *.ttrewards.com
 *.ttunnel.com
@@ -68181,7 +68180,6 @@
 *.segueae.link
 *.seif.link
 *.seocantik.link
-*.shareease.link
 *.shareyou.link
 *.shero.link
 *.shiny.link

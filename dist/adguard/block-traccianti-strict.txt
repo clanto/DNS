@@ -7710,6 +7710,7 @@
 ||elq.analog.com^
 ||images.h.analog.com^
 ||marketing.analysysmason.com^
+||server.fuse.analytics-engine.com^
 ||d.analyticsmania.com^
 ||analyzecorona.com^
 ||a8cv.anapnet.com^
@@ -13905,6 +13906,7 @@
 ||sstats.fishersci.com^
 ||stats.fishersci.com^
 ||fishersfinds.com^
+||fishingheart.com^
 ||fishingrodsgalore.com^
 ||fishspies.com^
 ||analytic.fishtrack.com^
@@ -16032,6 +16034,7 @@
 ||a8cv.houjin-keitai.com^
 ||ad.houkei-shinjuku.com^
 ||click.email.houndapp.com^
+||houseahoy.com^
 ||metrics2.houselogic.com^
 ||smetrics.houseoffraser.com^
 ||ubmups.houseofindya.com^
@@ -16442,6 +16445,7 @@
 ||megatron.igraal.com^
 ||my.igrafx.com^
 ||diagnose.igstatic.com^
+||iguanaowners.com^
 ||ablink.mail1.iheart.com^
 ||my.iheart.com^
 ||smy.iheart.com^
@@ -18463,6 +18467,7 @@
 ||www.marketing.linguamatics.com^
 ||secure.link5view.com^
 ||www.link5view.com^
+||click.linkadx.com^
 ||marketing.linkdex.com^
 ||analytics.pointdrive.linkedin.com^
 ||st.linkfire.com^
@@ -24772,6 +24777,7 @@
 ||smetrics.shinseibank.com^
 ||ebis-tracking.shinyokohama-beauty.com^
 ||shinypond.com^
+||api.trackship.shipengine.com^
 ||marketing.shippers-supply.com^
 ||shipsboats.com^
 ||shipsonwheels.com^

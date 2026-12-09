@@ -17358,6 +17358,7 @@
 *.sstats.fishersci.com
 *.stats.fishersci.com
 *.fishersfinds.com
+*.fishingheart.com
 *.fishingrodsgalore.com
 *.fishspies.com
 *.analytic.fishtrack.com
@@ -20173,6 +20174,7 @@
 *.a8cv.houjin-keitai.com
 *.ad.houkei-shinjuku.com
 *.click.email.houndapp.com
+*.houseahoy.com
 *.metrics2.houselogic.com
 *.smetrics.houseoffraser.com
 *.ubmups.houseofindya.com
@@ -20702,6 +20704,7 @@
 *.my.igrafx.com
 *.igsonar.com
 *.diagnose.igstatic.com
+*.iguanaowners.com
 *.iguernica.com
 *.ihance.com
 *.ablink.mail1.iheart.com
@@ -23420,6 +23423,7 @@
 *.www.marketing.linguamatics.com
 *.secure.link5view.com
 *.www.link5view.com
+*.click.linkadx.com
 *.linkconnector.com
 *.marketing.linkdex.com
 *.analytics.pointdrive.linkedin.com
@@ -36314,6 +36318,7 @@
 *.smetrics.shinseibank.com
 *.ebis-tracking.shinyokohama-beauty.com
 *.shinypond.com
+*.api.trackship.shipengine.com
 *.marketing.shippers-supply.com
 *.shipsboats.com
 *.shipsonwheels.com

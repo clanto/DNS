@@ -1442,6 +1442,7 @@
 *.coflix.biz
 *.cpasmal.biz
 *.cracknbastreams.biz
+*.cuevanaq.biz
 *.ddizipal.biz
 *.dizipal-mahsundizi.biz
 *.dizipal34.biz
@@ -1465,7 +1466,6 @@
 *.fmovies24.biz
 *.fmovies3.biz
 *.fmovies4k.biz
-*.fmovies4u.biz
 *.fmoviesf.biz
 *.fmovieshow.biz
 *.fmoviesite.biz
@@ -3530,6 +3530,7 @@
 *.skymovieshd.care
 *.soap2day.care
 *.streaming-community.care
+*.streamingcommunityz.care
 *.vegamovies.care
 *.futemax.career
 *.123movies.casa
@@ -5217,7 +5218,6 @@
 *.lordfilmgjz.cfd
 *.lordfilmgna.cfd
 *.lordfilmgoh.cfd
-*.lordfilmgothic.cfd
 *.lordfilmguiding.cfd
 *.lordfilmhanging.cfd
 *.lordfilmhomey.cfd
@@ -12931,6 +12931,7 @@
 *.scrapetorrent.com
 *.scubenetworkbd.com
 *.sdmega.com
+*.seanimemobile.com
 *.search-torrent.com
 *.searchcracks.com
 *.secret-cinema.com
@@ -32547,6 +32548,7 @@
 *.lordfilmcyr.monster
 *.lordfilmdb.monster
 *.lordfilmds.monster
+*.lordfilmdtd.monster
 *.lordfilmfbh.monster
 *.lordfilmfbm.monster
 *.lordfilmfby.monster
@@ -32778,7 +32780,6 @@
 *.cineblog01.my
 *.cineby-at.my
 *.cinebys.my
-*.cinefreak.my
 *.cinepulsetv.my
 *.coflix-app.my
 *.dontorrent.my
@@ -35747,6 +35748,7 @@
 *.torrentx.online
 *.torrentz.online
 *.totalsporteki.online
+*.totalsportekl.online
 *.tpbproxy.online
 *.turcasbrasil.online
 *.tv-livestream.online
@@ -35957,6 +35959,7 @@
 *.animemusicvideos.org
 *.animepahe.org
 *.animepiece.org
+*.animepixellegends.org
 *.animerealms.org
 *.animesquadron.org
 *.animestars.org
@@ -37342,6 +37345,7 @@
 *.dontorrent.photos
 *.streaming-community.photos
 *.streamingcommunity.photos
+*.streamingcommunityz.photos
 *.vegamovies.photos
 *.0123movies.pics
 *.123movies.pics
@@ -37712,6 +37716,7 @@
 *.cuevana3c.pro
 *.cuevana3g.pro
 *.cuevana3k.pro
+*.cuevana3n.pro
 *.cuevana3play.pro
 *.cuevana3r.pro
 *.cuevana3t.pro
@@ -55172,7 +55177,6 @@
 *.torrentdosfilmes1.site
 *.torrentdosfilmes2.site
 *.torrentdosfilmes3.site
-*.torrentdosfilmeshd.site
 *.torrenter.site
 *.torrentgalaxy-official.site
 *.torrenthound.site
@@ -62233,7 +62237,6 @@
 *.streamingcommunityz.yoga
 *.vegamovies.yoga
 *.yomovies.yoga
-*.hdmovie2.yokohama
 *.9kmovies.you
 *.allmovieland.you
 *.burningseries.you
