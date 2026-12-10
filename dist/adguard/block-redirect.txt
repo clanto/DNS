@@ -184,7 +184,6 @@
 ||findmini.app^
 ||grey-sphere-536600.framer.app^
 ||gacor.app^
-||gosnip.app^
 ||hisc.app^
 ||i-mg.app^
 ||knz.app^
@@ -11024,6 +11023,7 @@
 ||awakebent.cn^
 ||awakedead.cn^
 ||azproxy.cn^
+||b6e.cn^
 ||babyos.cn^
 ||babyproxy.cn^
 ||proxy.baicaigu.cn^
@@ -31299,6 +31299,7 @@
 ||sieduc.digital^
 ||lnk.direct^
 ||sub.direct^
+||tinyurl.direct^
 ||urls.direct^
 ||brandedstoragereview.directory^
 ||directorytechstoragepoint.directory^
@@ -68545,7 +68546,6 @@
 ||seterusnya.live^
 ||shopgather.live^
 ||shopwoolworths.live^
-||shortener.live^
 ||shortlinkid.live^
 ||shortmaro.live^
 ||shrtxb4d.live^
@@ -77892,6 +77892,7 @@
 ||scanly.pro^
 ||shortedge.pro^
 ||shorten.pro^
+||shortfy.pro^
 ||shortify.pro^
 ||shortwave.pro^
 ||shrinky.pro^

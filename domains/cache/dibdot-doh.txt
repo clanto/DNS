@@ -187,6 +187,7 @@ cryptostorm.is
 ctif.hagezi.org
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -198,7 +199,6 @@ dart.kpsn.org
 darya.persiannit.net
 de-ber.doh.sb
 de-dus.doh.sb
-de-fra-w-p-1.nashkan.net
 de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
@@ -298,7 +298,6 @@ dns.cahlen.com
 dns.caliph.dev
 dns.carson-family.com
 dns.caspervk.net
-dns.cctld.kg
 dns.cert.ee
 dns.chadeyron.fr
 dns.charraud.eu
@@ -361,6 +360,7 @@ dns.dremaxx.de
 dns.dynx.pro
 dns.easyhns.com
 dns.eddi.net
+dns.edgy.network
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -409,6 +409,7 @@ dns.google
 dns.google.com
 dns.grqu.de
 dns.guard.io
+dns.guardmydns.com
 dns.gutwe.in
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
@@ -801,6 +802,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -907,6 +909,7 @@ family.freedns.controld.com
 family.mydns.network
 family.rabbitdns.org
 familyshield.opendns.com
+farewellkou.click
 fdns1.dismail.de
 fdns2.dismail.de
 fet02.dnscry.pt
@@ -929,8 +932,6 @@ frog.dns.qwer.pw
 fuchur.pentament.de
 fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
-gb-cov-w-f-1.nashkan.net
-gb-cov-w-p-1.nashkan.net
 gdn01.dnscry.pt
 geg01.dnscry.pt
 getdnsapi.net
@@ -1011,6 +1012,7 @@ kids.ns.nwps.fi
 kilabit.info
 kiri.nonexiste.net
 kiv01.dnscry.pt
+ko-18948-tr.xyz
 kr-sel.doh.sb
 kr1.ooroot.com
 kr2.ooroot.com
@@ -1097,7 +1099,6 @@ noads.joindns4.eu
 ns.00dani.me
 ns.data.haus
 ns.mtsoln.com
-ns.net.kg
 ns.nwps.fi
 ns.ral9005.org
 ns.trcnet.fi
@@ -1344,17 +1345,9 @@ unicast.censurfridns.dk
 unicast.uncensoreddns.org
 united-arab-emirates.privacy-dns.pw
 urology.wiki
-us-chi-w-f-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-chi.doh.sb
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-f-1.nashkan.net
-us-kan-w-p-1.nashkan.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-nyc.doh.sb
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net

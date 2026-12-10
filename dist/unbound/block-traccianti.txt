@@ -11149,6 +11149,7 @@
 *.stats.book-rec.com
 *.oj2q8.montecarlosbm.book-secure.com
 *.bookbeef.com
+*.bookbless.com
 *.mlinkdev.bookedout.com
 *.sstats.bookhostels.com
 *.asanalytics.booking.com
@@ -14160,6 +14161,7 @@
 *.cutepopcorn.com
 *.cutercounter.com
 *.cuteturkey.com
+*.cutopals.com
 *.gcoiys.cutsclothing.com
 *.experts.cutter.com
 *.webtracking.cuwebinars.com
@@ -17001,6 +17003,7 @@
 *.fasterfineart.com
 *.fasterjson.com
 *.fasterthanfast.com
+*.fastertrain.com
 *.info.fastfundlending.com
 *.fastly-analytics.com
 *.fastly-insights.com
@@ -31256,6 +31259,7 @@
 *.notionlytics.com
 *.notjustanalytics.com
 *.notlurking.com
+*.notoneline.com
 *.notrealcat.com
 *.noundictionary.com
 *.cmp.nouvelobs.com
@@ -32085,6 +32089,7 @@
 *.secure.ours3care.com
 *.www.ours3care.com
 *.ourstatssrv.com
+*.oursustainable.com
 *.bnc.oustme.com
 *.outageanalyzer.com
 *.amplifypixel.outbrain.com

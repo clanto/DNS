@@ -192,6 +192,7 @@
 *.dnsotls.lab.nic.cl
 *.connect-with.click
 *.dns.dns-vanhuynh.click
+*.farewellkou.click
 *.agh.feblab.click
 *.dns2.iranet.click
 *.dns.listo.click
@@ -2239,6 +2240,7 @@
 *.dns.yuyz.net
 *.dns.daemon.za.net
 *.dns.b33.network
+*.dns.edgy.network
 *.adblock.mydns.network
 *.family.mydns.network
 *.freedom.mydns.network
@@ -2409,6 +2411,7 @@
 *.derekcastle.duckdns.org
 *.dirrectumrx.duckdns.org
 *.djen250.duckdns.org
+*.dns9999.duckdns.org
 *.dorkanddoodle.duckdns.org
 *.e5v4.duckdns.org
 *.eccotestt.duckdns.org
@@ -3232,6 +3235,7 @@
 *.dns.damlayayinevi.com.tr
 *.adguard.doranpierst.com.tr
 *.dns.polatarasan.com.tr
+*.dns.sktr.com.tr
 *.dns-one.lins.co.tt
 *.dns-three.lins.co.tt
 *.doh.funtopia.tv
@@ -3497,6 +3501,7 @@
 *.adguard.kantinyoyok.xyz
 *.dns.kerekes.xyz
 *.adguard.kitakitsune.xyz
+*.ko-18948-tr.xyz
 *.kx-97795-tr.xyz
 *.adguard.landropunk.xyz
 *.tr.league1.xyz
