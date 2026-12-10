@@ -540,6 +540,7 @@
 *.humboldtoils.com
 *.hunnur.com
 *.iamallama.com
+*.iamgr.com
 *.ideasciviles.com
 *.ignorelist.com
 *.ikwb.com
@@ -1089,6 +1090,7 @@
 *.icg.hk
 *.ismoke.hk
 *.kein.hk
+*.peoplepower.hk
 *.sleepless.hk
 *.vicp.hk
 *.portmap.host

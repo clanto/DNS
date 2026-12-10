@@ -134,7 +134,6 @@ adguard.abd.ong
 adguard.acrobyte.org
 adguard.adrianofrongillo.ovh
 adguard.aenth.com
-adguard.ajinga.net
 adguard.alu.dog
 adguard.aminetwork.biz
 adguard.amscenter.net
@@ -197,6 +196,7 @@ adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
 adguard.mcdrifter.de
+adguard.meddy94.de
 adguard.myddns.org
 adguard.nasaud.info
 adguard.neon0404.space
@@ -566,11 +566,11 @@ cristianocosta.me
 crm.techsphere.ru
 crusnik80.co.za
 cryptostorm.is
+ctif.hagezi.org
 cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
-cynntex.fun
 d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
@@ -619,7 +619,6 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
-deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -779,6 +778,7 @@ dns.bermeitinger.eu
 dns.beta.gandi.net
 dns.bezmezhau.com
 dns.bgeneto.com
+dns.bibica.net
 dns.bitdefender.net
 dns.bitgeek.in
 dns.bitservices.io
@@ -843,7 +843,6 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
-dns.cybertonic.tech
 dns.d4d.moe
 dns.d94.xyz
 dns.daarrk.tech
@@ -1087,7 +1086,6 @@ dns.keweon.center
 dns.kikis-cloud-services.uk
 dns.kisnet.id
 dns.kloiber.co.at
-dns.knyfie.com
 dns.koala.us.to
 dns.kobo.dev
 dns.koeberle.fr
@@ -1201,6 +1199,7 @@ dns.nbivan.es
 dns.neeb.it
 dns.neilzone.co.uk
 dns.netraptor.com.au
+dns.netvpn.net
 dns.neubsi.at
 dns.nextdns.io
 dns.nguyendn.com
@@ -1311,7 +1310,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1611,7 +1609,6 @@ dnsupstream02.familieberfelo.nl
 dnsvps.familiamv.net
 dnswebvsn.com
 dnx.niko-sem.com
-do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 docker-hub.ir
@@ -1716,6 +1713,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1763,6 +1761,8 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -1904,9 +1904,6 @@ gailhermes.duckdns.org
 galileo.math.unipd.it
 gamdns.duckdns.org
 gatepro.duckdns.org
-gb-cov-w-f-1.nashkan.net
-gb-cov-w-f-2.nashkan.net
-gb-cov-w-p-1.nashkan.net
 gc.cyberbeta.cn
 gcpddns.duckdns.org
 gdn01.dnscry.pt
@@ -2186,7 +2183,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2203,7 +2199,6 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
-lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2779,7 +2774,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
@@ -2871,26 +2865,18 @@ unraid.dedyn.io
 ur.hytec.org
 uranus.plonknet.com
 us-ash-w-f-1.nashkan.net
-us-chi-w-f-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-chi.doh.sb
 us-dal-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-f-1.nashkan.net
-us-kan-w-p-1.nashkan.net
-us-lax-w-f-1.nashkan.net
 us-ny.foxyfy.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-nyc.doh.sb
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
 us-sj.foxyfy.net
 us-sjc.doh.sb
 us.aab.im
+us.dns.cooldns.one
 us.doh.cloudveil.org
 us.future-world.net
 us.h133r.org

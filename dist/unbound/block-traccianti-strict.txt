@@ -3721,6 +3721,7 @@
 *.pumpkin.abine.com
 *.abjectattempt.com
 *.qvmucs.abluestore.com
+*.log.ablyft.com
 *.aboardamusement.com
 *.aboardlevel.com
 *.aboutcorgis.com
@@ -18194,6 +18195,7 @@
 *.tracking.leadingauthorities.com
 *.marketing.leadingresponse.com
 *.tracking.leadlander.com
+*.leadlatte.com
 *.crm.leads360.com
 *.dialer.leads360.com
 *.education.leads360.com
@@ -18309,6 +18311,7 @@
 *.link.letsdayout.com
 *.event-service.letslinc.com
 *.go.letspepapp.com
+*.letsruminate.com
 *.www.letterbox-path.com
 *.www.letterboxtrail.com
 *.tr.infos.lettre-resiliation.com
@@ -18421,6 +18424,7 @@
 *.liftedknowledge.com
 *.info.liftfund.com
 *.ignite.liftigniter.com
+*.lighteatery.com
 *.lightenafterthought.com
 *.images.register.lighthouse-media.com
 *.somniture.lightingdirect.com
@@ -18457,6 +18461,7 @@
 *.experience.limelight.com
 *.limepeal.com
 *.limitowl.com
+*.limotrolley.com
 *.info.lincolnloop.com
 *.images.loyalty.lindtusa.com
 *.tracking.lindtusa.com
@@ -19031,6 +19036,7 @@
 *.securetags.maps.com
 *.branch.mapstr.com
 *.go.mapstr.com
+*.maptensor.com
 *.preferences.marantz.com
 *.contact.marathon-sports-ec.com
 *.servcliente.marathon-sports-ec.com
@@ -23630,6 +23636,7 @@
 *.nflxjp.residences-immobilier.com
 *.smetrics.residentlearningcenter.com
 *.nisii.resiliencelabo.com
+*.resjscdn.com
 *.ping.resoluteoil.com
 *.marketing.resolutionre.com
 *.solution.resonac.com
@@ -28332,6 +28339,9 @@
 *.ww2.vinhwellness.com
 *.zxqrdm.vinomofo.com
 *.data.vinsolutions.com
+*.k7v3q2.vinted.com
+*.logs-ingress.svc.vinted.com
+*.metrics-ingress-web.svc.vinted.com
 *.mqzoid.vintorte.com
 *.violetdemise.com
 *.trk.violife.com
@@ -37410,6 +37420,8 @@
 *.ztgblo.vidaxl.lt
 *.smetrics.viega.lt
 *.mediniku.viessmann.lt
+*.dd.vinted.lt
+*.metrics.vinted.lt
 *.tracking.visma.lt
 *.analytics.wienerberger.lt
 *.sstats.asadventure.lu

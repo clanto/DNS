@@ -245,6 +245,7 @@
 *.fancy.v6.army
 *.fancy1.v6.army
 *.selenite.v6.army
+*.resolver.arpa
 *.atomicspike.art
 *.cdnexpress.art
 *.elsinistro.art
@@ -350,7 +351,6 @@
 *.dedvpn.blog
 *.ednovas.blog
 *.googlecloud365.blog
-*.gram.blog
 *.herovpn.blog
 *.horizonvpn.blog
 *.iproxy.blog
@@ -656,7 +656,6 @@
 *.mohamedadel.cfd
 *.nowgg.cfd
 *.shanhai.cfd
-*.api.google.com.shansibezanim-co.cfd
 *.sxkuailian.cfd
 *.ughhhhcuminmedaddypleaseimsofuckingwetaughhh.cfd
 *.vaultmint.cfd
@@ -766,7 +765,6 @@
 *.planetvpn.cloud
 *.renzhe.cloud
 *.repocket-production.s3.fr-par.scw.cloud
-*.node3.serverix.cloud
 *.smartsproxy.cloud
 *.spider.cloud
 *.starstar.cloud
@@ -1912,6 +1910,7 @@
 *.calculuscrafter.com
 *.callandtextapp.com
 *.callistofortvpn.com
+*.a2.callofdutyc.com
 *.calmcircuits.com
 *.calmlunch.com
 *.camberangles.com
@@ -1938,7 +1937,6 @@
 *.ccavea.com
 *.cdiiceyn.com
 *.cdnaccelerate.com
-*.cdncoast.com
 *.cdnmarina.com
 *.cedarbranches.com
 *.censor-check.com
@@ -3660,7 +3658,6 @@
 *.ipvanishjiasu.com
 *.iqbbhmzh.com
 *.irckyb7t9a.com
-*.proxy.irmnets.com
 *.irongrime.com
 *.ironpebble.com
 *.ironrhythms.com
@@ -3670,6 +3667,7 @@
 *.ishoujijichang.com
 *.6741.it.com
 *.goodfast.it.com
+*.cdn.powertull.it.com
 *.abc123.welltypers.it.com
 *.italianbooray.com
 *.itgefbf.com
@@ -4225,6 +4223,7 @@
 *.mainlandvpnapp.com
 *.mallocapp.com
 *.mallocprivacy.com
+*.hey.mamadkhatar.com
 *.mamas-garden-market.com
 *.mangojiasu.com
 *.maple-leaf-cafe.com
@@ -4714,6 +4713,7 @@
 *.paopaodog.com
 *.papansya.com
 *.paperflyvpn.com
+*.canyon.paperteapot.com
 *.crest.paperteapot.com
 *.parallelpet.com
 *.partyvpn.com
@@ -5056,6 +5056,7 @@
 *.realityvpn.com
 *.realpurejs.com
 *.realpurevpn.com
+*.tg3.rebirthconnect.com
 *.recmata.com
 *.redfinger.com
 *.redscrape.com
@@ -5103,6 +5104,10 @@
 *.rootpony.com
 *.roriva.com
 *.api.ir.rotinwest.com
+*.iran.ir.rotinwest.com
+*.random.ir.rotinwest.com
+*.sanjesh.ir.rotinwest.com
+*.webo.ir.rotinwest.com
 *.rotvpn.com
 *.roundproxies.com
 *.route7890.com
@@ -6467,7 +6472,6 @@
 *.satnet.cv
 *.bebra.cx
 *.e0f.cx
-*.ir.gta.cx
 *.vanya.cx
 *.vanyavpn.cx
 *.369.cyou
@@ -7002,6 +7006,7 @@
 *.f3vpn.homes
 *.hitproxy.homes
 *.huojian.homes
+*.jumpvpn.homes
 *.marslink.homes
 *.myvpn.homes
 *.nrz.homes
@@ -7012,6 +7017,7 @@
 *.topspeedvpn.homes
 *.v2box.homes
 *.vpngate.homes
+*.tg2.x6.homes
 *.yangfanyun.homes
 *.website-category-lis-5ge9.bolt.host
 *.chatgptpro.host
@@ -7049,7 +7055,6 @@
 *.sammyspawnedhotspot.keriss.co.id
 *.croxyproxy.id
 *.croxyproxy1.id
-*.nirbytesovercloaked.ho-danone.id
 *.howdy.id
 *.vpnto.bhadrikais.my.id
 *.croxyproxy.my.id
@@ -7128,7 +7133,6 @@
 *.anonymousvpn.info
 *.aoxlink.info
 *.archivebase.info
-*.artzxcb1000.info
 *.atlast9hdp.info
 *.atlaswyxd3.info
 *.avovpnbot.info
@@ -7199,7 +7203,6 @@
 *.hxn.info
 *.hxp.info
 *.hxs.info
-*.mizban-p.iaubpanel.info
 *.ipspeed.info
 *.itranslator.info
 *.ivpn.info
@@ -7217,15 +7220,15 @@
 *.lunovpn.info
 *.lurk.info
 *.mailproxy.info
+*.113h1.ir.ir.ir.meli-n12.info
 *.1719ph1a.ir.ir.ir.meli-n12.info
-*.plo.ir.ir.ir.meli-n12.info
 *.s47n.ir.ir.ir.meli-n12.info
 *.s7n.ir.ir.ir.meli-n12.info
 *.sn.ir.ir.ir.meli-n12.info
 *.21.mmd1.meli-n12.info
 *.236f1.mmd1.meli-n12.info
 *.3621.mmd1.meli-n12.info
-*.hs7s1as.ir.meli-n13.info
+*.22s.ir.meli-n13.info
 *.j4y7nf.ir.meli-n13.info
 *.j7nf.ir.meli-n13.info
 *.jy7nf.ir.meli-n13.info
@@ -7273,6 +7276,7 @@
 *.sitesunblocked.info
 *.sitework.info
 *.skynetwork.info
+*.faq.slamawna.info
 *.speedcat.info
 *.speedstream.info
 *.ssrdog.info
@@ -7558,6 +7562,7 @@
 *.salad.io
 *.doh-1.seby.io
 *.securevpn.io
+*.shifter.io
 *.simplynode.io
 *.iproyal.sjv.io
 *.slashproxies.io
@@ -7642,7 +7647,7 @@
 *.xvpn.io
 *.yiyo.io
 *.zorrovpn.io
-*.9ir.9ui.ir
+*.194-63.aghaee.54-65-43-p.ir
 *.atvsh.ir
 *.avaaaal.ir
 *.azerbaycanresanemiz.ir
@@ -7652,13 +7657,15 @@
 *.film.doryxshop.ir
 *.energys.ir
 *.farzadprx.ir
+*.sop1.foodpatuy.ir
 *.fx2hub.ir
 *.ghadrboland.ir
 *.hotac.ir
 *.justforher.ir
-*.fonix.mahdibeir.ir
+*.mahsa-khanom.mahastim-57-232.ir
 *.masthisis.ir
 *.milanopuma.ir
+*.status.munfa.ir
 *.niazpro.ir
 *.www-yt.nikooo.ir
 *.parsazr.ir
@@ -7753,7 +7760,7 @@
 *.unblockit.link
 *.workingproxy.link
 *.4398t9384ht873hq8.live
-*.download.antenna-mzt.live
+*.antenna-mzt.live
 *.avovpn.live
 *.bebra.live
 *.bebro.live
@@ -7790,9 +7797,11 @@
 *.speedstream.live
 *.tproxyru.live
 *.turbo-vpn.live
+*.cdn.turboass.live
 *.verixis.live
 *.youtubeunblocked.live
 *.zapp-a-weasel.live
+*.web.eldoradou.living
 *.unblocked.llc
 *.anol.loan
 *.bebr.loan
@@ -7854,6 +7863,7 @@
 *.siteunblocked.lol
 *.softether-vpn.lol
 *.ssquatch.lol
+*.teledomen.lol
 *.themeaningofallmeaningsforallofthemeaningsmeanings.lol
 *.theproxy.lol
 *.tianhang.lol
@@ -8023,6 +8033,7 @@
 *.unrestrict.me
 *.uproxy.me
 *.uvpn.me
+*.v2raytun.me
 *.v4f.me
 *.vanyavpn.me
 *.vortexvpn.me
@@ -8093,7 +8104,6 @@
 *.vpn.monster
 *.o2.doge.motorcycles
 *.o3.doge.motorcycles
-*.5.rotate.doge.motorcycles
 *.vbox.f2p.ms
 *.vpnbox.f2p.ms
 *.vanyavpn.ms
@@ -8101,7 +8111,6 @@
 *.glock.my
 *.hyperbea.my
 *.proxy.meyntbal.my
-*.web.meyntbal.my
 *.my52.my
 *.vapor.my
 *.vpn.my
@@ -9994,6 +10003,8 @@
 *.videomy.online
 *.vlgbwvqvhjrmy1yswbyscej.online
 *.vpn-naruzhu.online
+*.tg5.vpncontrol.online
+*.tg6.vpncontrol.online
 *.vpnmylock.online
 *.vpnn.online
 *.vpnproxy.online
@@ -10002,6 +10013,7 @@
 *.weontoplmsbauchi.online
 *.wii23upuz2in4.online
 *.xbsjssr.online
+*.yakarimabad.online
 *.yandexapi.online
 *.ybqjaguuii0obex4w.online
 *.ywtm5afvcjjihelual.online
@@ -10350,6 +10362,7 @@
 *.cdnbridge.org
 *.cdncrest.org
 *.cdnonedge.org
+*.cdnpulse.org
 *.cdnsurf.org
 *.censortracker.org
 *.chapternap.org
@@ -10568,6 +10581,7 @@
 *.mywaypro.org
 *.chapelhill.mywire.org
 *.croceate.mywire.org
+*.lemonmoss45.mywire.org
 *.schooltechreadong.mywire.org
 *.x-fg-gg-g-f.mywire.org
 *.myworkproxy.org
@@ -10895,7 +10909,6 @@
 *.kuaiqiangshou.pro
 *.lakaspi.pro
 *.laplandia.pro
-*.hair.lite64.pro
 *.lmspeed.pro
 *.lmvipaff01.pro
 *.maning.pro
@@ -11054,6 +11067,7 @@
 *.happ-on.ru
 *.17fh.masi.ir.he6fhd.ru
 *.731.masi.ir.he6fhd.ru
+*.995.masi.ir.he6fhd.ru
 *.dh1.masi.ir.he6fhd.ru
 *.kkop.masi.ir.he6fhd.ru
 *.s8dja5.masi.ir.he6fhd.ru
@@ -11068,7 +11082,6 @@
 *.jirvanto.ru
 *.kaltrino.ru
 *.karnuvia.ru
-*.kelviro.ru
 *.kizvpn.ru
 *.klimora.ru
 *.krasivovpn.ru
@@ -11294,7 +11307,6 @@
 *.socchanpxy.f5.si
 *.17vpn.site
 *.8duc6yogvj.site
-*.avataro.8keymond.site
 *.anyproxy.site
 *.apexgate.site
 *.arnsvr.site
@@ -11403,13 +11415,15 @@
 *.brook.heronglade.space
 *.drift.heronglade.space
 *.ferngem.heronglade.space
+*.finch.heronglade.space
+*.flintlark.heronglade.space
 *.grovelark.heronglade.space
 *.haven.heronglade.space
 *.iris.heronglade.space
 *.jadepetal.heronglade.space
 *.lily.heronglade.space
 *.linenharbor.heronglade.space
-*.moon.heronglade.space
+*.lumen.heronglade.space
 *.oasisprairie.heronglade.space
 *.petal.heronglade.space
 *.petalcinder.heronglade.space
@@ -11429,6 +11443,7 @@
 *.outlinevpn.space
 *.peremen.space
 *.platovpn.space
+*.tg.primeperformance.space
 *.quickcache.space
 *.realvpn.space
 *.safebit.space
@@ -11694,7 +11709,6 @@
 *.onecat01-ltya8xek.top
 *.onecat02-03lkvnye.top
 *.onesy.top
-*.owner-explain.top
 *.papervpn.top
 *.pawg.top
 *.pbaz.top
@@ -11730,11 +11744,8 @@
 *.tanz01-5bqcto3e.top
 *.tanz02-mjx21vgl.top
 *.77z.telehelp.top
+*.apex.telehelp.top
 *.ext.telehelp.top
-*.io.telehelp.top
-*.net88.telehelp.top
-*.ozzy.telehelp.top
-*.star.telehelp.top
 *.turbo.telehelp.top
 *.terbium.top
 *.terbiumon.top
@@ -11785,10 +11796,8 @@
 *.area9.uk
 *.catnet.uk
 *.10bestvpn.co.uk
-*.3etare.co.uk
 *.accessvpn.co.uk
 *.hi.asabaniat.co.uk
-*.host.bahraman.co.uk
 *.binhexsolutions.co.uk
 *.blankproxies.co.uk
 *.bo0ji.co.uk
@@ -11796,6 +11805,7 @@
 *.clearvpn.co.uk
 *.ir.closcloud.co.uk
 *.ddelay.co.uk
+*.tazenafas.dingi3.co.uk
 *.im.dumaniltd.co.uk
 *.mci.ertasf.co.uk
 *.exiscos.co.uk
@@ -11803,12 +11813,15 @@
 *.moon.fanzon.co.uk
 *.room.fanzon.co.uk
 *.hope.fastprx.co.uk
+*.its.fastprx.co.uk
 *.my.fastprx.co.uk
 *.ir-landofgods.fourie.co.uk
-*.ir-ourmainland.fourie.co.uk
 *.ava.goooalir.co.uk
+*.azadi.goooalir.co.uk
+*.baran.goooalir.co.uk
 *.behtarin.goooalir.co.uk
 *.cr777.goooalir.co.uk
+*.for-iran.goooalir.co.uk
 *.from.goooalir.co.uk
 *.joje.goooalir.co.uk
 *.leomessi.goooalir.co.uk
@@ -11817,24 +11830,31 @@
 *.napoli.goooalir.co.uk
 *.narooo.goooalir.co.uk
 *.nigan.goooalir.co.uk
+*.paydar.goooalir.co.uk
 *.sefid.goooalir.co.uk
+*.soh5.goooalir.co.uk
+*.soheil.goooalir.co.uk
 *.tassian.goooalir.co.uk
+*.vasle.goooalir.co.uk
+*.for.you.goooalir.co.uk
 *.tech.gooodrat.co.uk
 *.hel-hi.co.uk
 *.ccc.horizon555.co.uk
+*.one.horizon555.co.uk
 *.ignify.co.uk
 *.support.infinityhalo.co.uk
 *.jhndoes.co.uk
 *.lamnia.co.uk
 *.puot.mozitop.co.uk
-*.ving.mozitop.co.uk
 *.bimeh.my-moon.co.uk
 *.my-private-network.co.uk
 *.naznazi.co.uk
 *.ninjaproxy.co.uk
 *.noblocc.co.uk
+*.nocloudnew.co.uk
 *.nordvpn.co.uk
 *.hide.novcae.co.uk
+*.mmdf.novcae.co.uk
 *.apple11.nowhearthis.co.uk
 *.opsecmastur.nowhearthis.co.uk
 *.arthi.rajmohan.nowhearthis.co.uk
@@ -11842,23 +11862,25 @@
 *.proxify.co.uk
 *.proxywebsite.co.uk
 *.jadaid.pspro9.co.uk
+*.ram7.co.uk
+*.rudmoain.co.uk
+*.speed.runserver.co.uk
 *.hide.sincevidaokthen.co.uk
 *.iphone.sincevidaokthen.co.uk
+*.melli.sincevidaokthen.co.uk
 *.pr.sincevidaokthen.co.uk
 *.roto.sincevidaokthen.co.uk
 *.samecore.sincevidaokthen.co.uk
-*.dns.speed-benz.co.uk
 *.premium.speed-benz.co.uk
 *.speed-speed.co.uk
 *.surfshark.co.uk
-*.termsnal.co.uk
 *.tigervpns.co.uk
 *.uk-proxy.co.uk
 *.unblocksites.co.uk
 *.vanillacoke.co.uk
 *.vpncompare.co.uk
 *.windler.co.uk
-*.yastatic.co.uk
+*.redflag.yazaebalsyadelatproxy.co.uk
 *.cokezero.uk
 *.default2024.uk
 *.tycoonisthebest.freeddns.uk
@@ -12077,7 +12099,7 @@
 *.vpn.4-the.win
 *.allorigins.win
 *.avpn.win
-*.m3.badwwiwn.win
+*.m2.badwwiwn.win
 *.fasti.win
 *.fastproxy.win
 *.fkey.win
@@ -12134,6 +12156,7 @@
 *.freelux.world
 *.freeproxy.world
 *.getaccess.world
+*.russia.knox-proxy.world
 *.letsvpn.world
 *.letsvpncn.world
 *.pkt.world
@@ -12215,10 +12238,9 @@
 *.gany40.ashwren.xyz
 *.lemonsolar.ashwren.xyz
 *.malopo59.ashwren.xyz
-*.otter.ashwren.xyz
+*.orbit.ashwren.xyz
 *.palm.ashwren.xyz
 *.slatebay.ashwren.xyz
-*.stargarden.ashwren.xyz
 *.assuranceproxy.xyz
 *.astravpn.xyz
 *.attributesvpn.xyz
@@ -12304,6 +12326,7 @@
 *.fastcontent.xyz
 *.fastfetch.xyz
 *.feherb.xyz
+*.finalbreaths.xyz
 *.finishthought.xyz
 *.fireinspector.xyz
 *.flexline.xyz
@@ -12369,6 +12392,7 @@
 *.huozhong.xyz
 *.hyper0.xyz
 *.i2pd.xyz
+*.ieatwaffles.xyz
 *.ikraken.xyz
 *.improvevpn.xyz
 *.inevitablevpn.xyz
@@ -12508,6 +12532,7 @@
 *.raabta.xyz
 *.raidnas.xyz
 *.rapidcdn.xyz
+*.ravan-sayeh.ravangroup.xyz
 *.dylan-has-balls.renaceracs.xyz
 *.hack-in-sms.renaceracs.xyz
 *.hacker-from-sms.renaceracs.xyz

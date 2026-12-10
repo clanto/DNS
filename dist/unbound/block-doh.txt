@@ -2547,6 +2547,7 @@
 *.dns.goldplate.org
 *.doh.fatucloud.gosprout.org
 *.us.h133r.org
+*.ctif.hagezi.org
 *.juuri.hagezi.org
 *.root.hagezi.org
 *.wurzn.hagezi.org
@@ -2910,7 +2911,6 @@
 *.angrysky.ru
 *.ad.anym0re.ru
 *.arcticstorm.ru
-*.aridia.ru
 *.askordom.ru
 *.dns.dns.asovarenko.ru
 *.dns.avtomatika35.ru

@@ -4574,6 +4574,7 @@
 ||abl20trk.com^
 ||abletroop.com^
 ||qvmucs.abluestore.com^
+||log.ablyft.com^
 ||abmry2trk.com^
 ||aboardamusement.com^
 ||aboardfork.com^
@@ -23059,6 +23060,7 @@
 ||leadingoffpanel.com^
 ||marketing.leadingresponse.com^
 ||leadlander.com^
+||leadlatte.com^
 ||leadliaison.com^
 ||leadlocater.com^
 ||leadmanagerfx.com^
@@ -23205,6 +23207,7 @@
 ||event-service.letslinc.com^
 ||letsopptimise.com^
 ||go.letspepapp.com^
+||letsruminate.com^
 ||letstrack.com^
 ||www.letterbox-path.com^
 ||www.letterboxtrail.com^
@@ -23368,6 +23371,7 @@
 ||ignite.liftigniter.com^
 ||lightboxcdn.com^
 ||lightcushion.com^
+||lighteatery.com^
 ||lightenafterthought.com^
 ||images.register.lighthouse-media.com^
 ||lighthouseapp.com^
@@ -23413,6 +23417,7 @@
 ||limitlesssubcf.com^
 ||limitowl.com^
 ||limmkg.com^
+||limotrolley.com^
 ||info.lincolnloop.com^
 ||images.loyalty.lindtusa.com^
 ||tracking.lindtusa.com^
@@ -24205,6 +24210,7 @@
 ||securetags.maps.com^
 ||branch.mapstr.com^
 ||go.mapstr.com^
+||maptensor.com^
 ||maptiks.com^
 ||maptrackpro.com^
 ||preferences.marantz.com^
@@ -34697,6 +34703,7 @@
 ||nflxjp.residences-immobilier.com^
 ||smetrics.residentlearningcenter.com^
 ||nisii.resiliencelabo.com^
+||resjscdn.com^
 ||resolutekey.com^
 ||ping.resoluteoil.com^
 ||resolutionagency.com^
@@ -41257,6 +41264,9 @@
 ||vinlens.com^
 ||zxqrdm.vinomofo.com^
 ||data.vinsolutions.com^
+||k7v3q2.vinted.com^
+||logs-ingress.svc.vinted.com^
+||metrics-ingress-web.svc.vinted.com^
 ||mqzoid.vintorte.com^
 ||violasdisguise.com^
 ||violates.com^
@@ -52209,6 +52219,8 @@
 ||ztgblo.vidaxl.lt^
 ||smetrics.viega.lt^
 ||mediniku.viessmann.lt^
+||dd.vinted.lt^
+||metrics.vinted.lt^
 ||tracking.visma.lt^
 ||whatismyip.lt^
 ||analytics.wienerberger.lt^
