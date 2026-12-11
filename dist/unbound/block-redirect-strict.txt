@@ -62756,6 +62756,7 @@
 *.rizy.ir
 *.trezurl.ir
 *.yourl.ir
+*.yun.ir
 *.zurl.ir
 *.0i.is
 *.711.is

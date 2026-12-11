@@ -501,6 +501,7 @@
 *.9955951.pillar.app
 *.links2.pillar.app
 *.link.pillowcast.app
+*.pixelio.app
 *.analytics.plasmic.app
 *.clicks.point.app
 *.link.point.app
@@ -10418,6 +10419,7 @@
 *.share.beaconlearningapp.com
 *.beaconsinspace.com
 *.beadbears.com
+*.beamimpact.com
 *.beamimpactlogs.com
 *.beamincrease.com
 *.beampulse.com
@@ -10577,6 +10579,7 @@
 *.s02.bestsecret.com
 *.bestshoesboot.com
 *.tracker.bestshopping.com
+*.bestspoil.com
 *.bestsportsbra.com
 *.yogolp.beststl.com
 *.besucherstatistiken.com
@@ -10592,6 +10595,7 @@
 *.betterandfix.com
 *.hqfthz.betterlifeuae.com
 *.logs.betterstack.com
+*.betterstackdata.com
 *.tracking.bettingexpert.com
 *.oulpli.bettybarclay.com
 *.collector.betway.com
@@ -11499,6 +11503,7 @@
 *.images.engage.brunswickgroup.com
 *.go.brunswickgroup.com
 *.brushedpoly.com
+*.brwskit.com
 *.brwsrfrm.com
 *.stats.bryancollins.com
 *.tr-ms.siemens-home.bsh-group.com
@@ -18465,6 +18470,7 @@
 *.share.getthatlemonade.com
 *.getthematic.com
 *.adobeanalytics.gettinghired.com
+*.gettixel.com
 *.gettubr.com
 *.app.e.gettyimages.com
 *.firstpartycookie.gettyimages.com
@@ -24184,6 +24190,7 @@
 *.manthansystems.com
 *.mantis-intelligence.com
 *.mantra-analytics.com
+*.manus-analytics.com
 *.strack.store.manutd.com
 *.link.manutdfeed.com
 *.many-eyes.com
@@ -29800,6 +29807,7 @@
 *.applink2.moolban.com
 *.m.moomoo.com
 *.mooncrustpizza.com
+*.moonfeeling.com
 *.referral.moonglabs.com
 *.pbvnwd.moongori.com
 *.share.moonlightcake.com
@@ -34756,6 +34764,7 @@
 *.retargetly.com
 *.retargettracker.com
 *.retency.com
+*.retention.com
 *.retentioneering.com
 *.retentionscience.com
 *.metrics.rethinksma.com
@@ -41087,6 +41096,7 @@
 *.outreach.veritivcorp.com
 *.veritone-ce.com
 *.veritonic.com
+*.veritonicmetrics.com
 *.analytics.verizon.com
 *.data.email.verizon.com
 *.unsubscribe.email.verizon.com
@@ -49087,6 +49097,7 @@
 *.hull.io
 *.hullapp.io
 *.huq.io
+*.hyperdx.io
 *.id5.io
 *.id5-tech.io
 *.identity-x.io
@@ -49627,6 +49638,7 @@
 *.vadr.io
 *.varify.io
 *.venjocoin.io
+*.venon.io
 *.events.verifymy.io
 *.vhit.io
 *.beacon.viafoura.io
@@ -52892,6 +52904,7 @@
 *.appcelerator.net
 *.appcues.net
 *.appdynamics.net
+*.appedge.net
 *.appliedhealth.net
 *.response.approva.net
 *.share.appsaround.net
@@ -54483,6 +54496,7 @@
 *.valec.net
 *.mdws.vantageone.net
 *.vertexone.net
+*.track.verve.net
 *.monitor.ns1-d.viacomtech.net
 *.wt.viagogo.net
 *.stats.videasy.net
@@ -55948,7 +55962,6 @@
 *.stats.mdanderson.org
 *.stats-ssl.mdanderson.org
 *.meapp.org
-*.measurement-lab.org
 *.ssl.o.medhelp.org
 *.ssl.o.medscape.org
 *.connect.medstarhealth.org
@@ -58590,6 +58603,7 @@
 *.hytrack.top
 *.ipwebcdn.top
 *.jcsfz1.top
+*.judigratis.top
 *.kcdboxthe-39.top
 *.kh-mta-082.top
 *.krfastbox704.top

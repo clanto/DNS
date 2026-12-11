@@ -818,7 +818,6 @@
 *.podvibes.co
 *.social.raytec.co
 *.rdrama.co
-*.snapkit.co
 *.t.co
 *.social.tedium.co
 *.tnku.co
@@ -3620,7 +3619,6 @@
 *.social.cringecollective.io
 *.daedal.io
 *.lemmy.nx.dedyn.io
-*.discordapp.io
 *.lemmy.electricmonk.io
 *.mastodon.experienceadvisors.io
 *.fbidb.io
@@ -3637,7 +3635,7 @@
 *.shizuku.hawawa.io
 *.networked-media.itp.io
 *.androidbook2020.keiji.io
-*.linuxserver.io
+*.mastodon.linuxserver.io
 *.m6n.io
 *.lemmy.mair.io
 *.watch.makearmy.io
@@ -5405,7 +5403,6 @@
 *.mastodon.fivest.one
 *.tube.fsx.one
 *.hns.one
-*.nitter.kareem.one
 *.mi.kyanos.one
 *.larkspur.one
 *.social.librem.one
@@ -5532,7 +5529,6 @@
 *.aggregatet.org
 *.community.ahavaproductions.org
 *.m.ai6yr.org
-*.peertube.ai6yr.org
 *.nr.akarinext.org
 *.videos.alamaisondulibre.org
 *.mastodon.ameth.org
