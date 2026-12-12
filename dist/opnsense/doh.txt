@@ -570,7 +570,6 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
-cynntex.fun
 d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
@@ -709,7 +708,6 @@ dns.abdullahabas.de
 dns.abdullahabas.online
 dns.abhimankolte.com
 dns.abppro.ru
-dns.acezy.top
 dns.adfreedns.org
 dns.adguard-dns.com
 dns.adguard.com
@@ -1337,11 +1335,13 @@ dns.shecan.ir
 dns.shiza.foo
 dns.shrike.ru
 dns.sildom.me
+dns.simplylinux.ch
 dns.sindominio.net
 dns.sinhrofazotron.de
 dns.skous.dedyn.io
 dns.skrep.eu
 dns.skrep.in
+dns.sktr.com.tr
 dns.skuy.co.id
 dns.sledge.cc
 dns.slinkyman.net
@@ -1715,7 +1715,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1967,6 +1966,7 @@ helios.plan9-dns.com
 helsh0ru5.mooo.com
 herkes.online
 hexxitcompany.com
+hfgx.shop
 hgrps.eu
 hieutrang-99.duckdns.org
 himedns.com
@@ -2186,7 +2186,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2481,7 +2480,6 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
-pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -2591,7 +2589,6 @@ resolver2.opendns.com
 resolver3.absolight.net
 resolver4.dns.openinternet.io
 resolvers-cn.httpdns.aliyuncs.com
-resov.wehao.net
 rexdns.duckdns.org
 rfree1.blue-shield.at
 rfree2.blue-shield.at
@@ -3012,7 +3009,6 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
-xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

@@ -20326,6 +20326,7 @@
 *.unblock.my3gb.com
 *.aaa801.my5gb.com
 *.myactualblog.com
+*.myanlink.com
 *.myanonymous-browsing.com
 *.myanonymousfilter.com
 *.myanonymousproxy.com
@@ -62683,6 +62684,7 @@
 *.rvtv.io
 *.rwl.io
 *.s3r.io
+*.sbgo.io
 *.sck.io
 *.scnv.io
 *.seby.io

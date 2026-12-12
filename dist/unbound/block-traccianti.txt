@@ -421,6 +421,7 @@
 *.url7542.fluz.app
 *.flybits.app
 *.get.found.app
+*.ai-sentiment.foundryco.app
 *.freegeoip.app
 *.go.frescofrigo.app
 *.av6fm8zw2cvz.furucombo.app
@@ -15293,6 +15294,7 @@
 *.dragzebra.com
 *.drainpaste.com
 *.link.dralilabolsanelo.com
+*.dramajib.com
 *.dramaticcondition.com
 *.dramaticdirection.com
 *.drawermice.com
@@ -16743,6 +16745,7 @@
 *.marketing.experiencegr.com
 *.marketing.experienceolympia.com
 *.tracking.experiencescottsdale.com
+*.expertfang.com
 *.expertiselogical.com
 *.marketing.experts.com
 *.link.expiwell.com
@@ -32340,6 +32343,7 @@
 *.papamug.com
 *.ureruadebis.papawash.com
 *.metrics.paperdirect.com
+*.paperjig.com
 *.marketing.papersave.com
 *.papertrailapp.com
 *.sts.papyrs.com
@@ -32877,6 +32881,7 @@
 *.pindrop.com
 *.analytics.pingaja.com
 *.secure-stats.pingdom.com
+*.pingiris.com
 *.pingmeter.com
 *.card.pingpro.com
 *.pingprove.com
@@ -32900,6 +32905,7 @@
 *.pipeaota.com
 *.pipedriveassets.com
 *.analytics.pipelife.com
+*.pipeopal.com
 *.otrnww.pipingrock.com
 *.pippio.com
 *.pipsgain.com
@@ -33032,6 +33038,7 @@
 *.playwarren.com
 *.response.playworld.com
 *.lets.playzingus.com
+*.plazabots.com
 *.marketing.plazahomemortgage.com
 *.pleasantpump.com
 *.web.news.pleasefashion.com
@@ -33043,6 +33050,7 @@
 *.plj3clk.com
 *.plk8grfh.com
 *.www.plokij1.com
+*.plotbest.com
 *.plotparent.com
 *.plotrabbit.com
 *.plqrrm8trk.com
@@ -37263,6 +37271,7 @@
 *.soulclicking.com
 *.app.soultime.com
 *.link.soultime.com
+*.dwt.soundcloud.com
 *.eventgateway.soundcloud.com
 *.no9pldds1lmn3.soundcloud.com
 *.telemetry.soundcloud.com
@@ -54140,6 +54149,7 @@
 *.publytics.net
 *.marketing.puffininn.net
 *.purebloom.net
+*.js.px-cloud.net
 *.pxchk.net
 *.pxgdr.net
 *.trcka8net.qieto.net
