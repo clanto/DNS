@@ -8974,6 +8974,7 @@
 ||tovgo.cc^
 ||tuning.tr.cc^
 ||twurl.cc^
+||txtr.cc^
 ||ub0.cc^
 ||uich.cc^
 ||uke.cc^
@@ -14251,7 +14252,6 @@
 ||adeses.com^
 ||adflydsp.com^
 ||adflyfly.com^
-||adfractal.com^
 ||adfreeproxy.com^
 ||adialerts.com^
 ||proxy.adidasgoods.com^
@@ -29505,6 +29505,7 @@
 ||usglife.com^
 ||proxy.usgrd.com^
 ||usheethe.com^
+||usherjusticefalling.com^
 ||wwv.ushostonline.com^
 ||usingcrutches.com^
 ||usmanistan.com^
@@ -119091,6 +119092,7 @@
 ||20browsethe.website^
 ||20usevpn.website^
 ||cryptoguide.website^
+||earnesst.website^
 ||easy-fast-proxy.website^
 ||eproxy.website^
 ||fastproxy.website^

@@ -2158,6 +2158,7 @@
 *.dns.phillipjberry.net
 *.dns.powerbs.net
 *.home.qbak.net
+*.1a1inqjh.p.qrcdn.net
 *.quad9.net
 *.dns.quanhd.net
 *.resolver.r0cket.net

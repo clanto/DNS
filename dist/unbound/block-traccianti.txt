@@ -17640,6 +17640,7 @@
 *.target.footlocker.com
 *.yawxae.footpatrol.com
 *.info.footstepsgroup.com
+*.fopkit.com
 *.a8clk.for-customer.com
 *.ab-machine.forbes.com
 *.fuse.forbes.com
@@ -20279,6 +20280,7 @@
 *.htrnb8trk.com
 *.htrrg8trk.com
 *.httptrack.com
+*.htttrack.com
 *.metrics.hubert.com
 *.smetrics.hubert.com
 *.hub.hubfinancial.com
@@ -33130,6 +33132,7 @@
 *.smetrics.pods.com
 *.podscribe.com
 *.podsights.com
+*.podstudioapp.com
 *.ea.poeleaboismaison.com
 *.poemprompt.com
 *.stats.poesieundgenuss.com
@@ -33777,6 +33780,7 @@
 *.pumpedpancake.com
 *.pumpedpurpose.com
 *.plausible.pumpkint.com
+*.punabuse.com
 *.puncherr.com
 *.marketing.punctuation.com
 *.idlqzb.puntoscolombia.com
@@ -34013,6 +34017,7 @@
 *.quantcast.com
 *.quantcount.com
 *.quantdeck.com
+*.quantifygolf.com
 *.quantilope.com
 *.quantserve.com
 *.trk.quantumbusinessnews.com
@@ -34370,6 +34375,7 @@
 *.marketing.readinghorizons.com
 *.readnotify.com
 *.readourminds.com
+*.readthisweb.com
 *.readymoon.com
 *.readysetcard.com
 *.readysnails.com
@@ -35476,6 +35482,7 @@
 *.tracking.sailgp.com
 *.sailsuit.com
 *.shopify-webhooks.sailthru.com
+*.saintlytones.com
 *.adebis.saison-pocket.com
 *.fxmdjr.saita-puls.com
 *.a8cv.saitoma.com
@@ -51888,6 +51895,7 @@
 *.netinsight.co.kr
 *.vnqcyq.noon.co.kr
 *.pjbncv.ode.co.kr
+*.onetag.co.kr
 *.pavv.co.kr
 *.performanceplay.co.kr
 *.smetrics.marketing.lighting.philips.co.kr

@@ -195,6 +195,8 @@ ap-southeast-1.cs.amazonlightsail.com
 ap-southeast-1.elasticbeanstalk.com
 ap-southeast-1.rds.amazonaws.com
 ap-southeast-2.airflow.amazonaws.com
+ap-southeast-2.convex.cloud
+ap-southeast-2.convex.site
 ap-southeast-2.cs.amazonlightsail.com
 ap-southeast-2.elasticbeanstalk.com
 ap-southeast-2.rds.amazonaws.com
@@ -216,6 +218,7 @@ ap-southeast-7.elasticbeanstalk.com
 ap-southeast-7.rds.amazonaws.com
 ap.leg.br
 ap.ngrok.io
+apac.smithbox.dev
 api.gov.uk
 api.lp.dev
 api.myxclade.com
@@ -324,6 +327,7 @@ avocat.fr
 awdev.ca
 aws-gov.databricksapps.us
 aws.databricksapps.com
+aws.smithbox.dev
 awsapprunner.com
 awsapps.com
 awsglobalaccelerator.com
@@ -333,6 +337,7 @@ azure-api.net
 azure-api.us
 azure-mobile.net
 azure.databricksapps.com
+azure.smithbox.dev
 azurecontainer.io
 azureedge.net
 azurefd.net
@@ -482,6 +487,8 @@ c.ts.net
 c01.kr
 c66.me
 ca-central-1.airflow.amazonaws.com
+ca-central-1.convex.cloud
+ca-central-1.convex.site
 ca-central-1.cs.amazonlightsail.com
 ca-central-1.elasticbeanstalk.com
 ca-central-1.rds.amazonaws.com
@@ -1123,6 +1130,7 @@ eu.ngrok.io
 eu.org
 eu.platform.sh
 eu.pythonanywhere.com
+eu.smithbox.dev
 eu1-plenit.com
 eureka.zone
 eurodir.ru
@@ -1239,6 +1247,7 @@ fr-par-1.baremetal.scw.cloud
 fr-par-2.baremetal.scw.cloud
 fr.eu.org
 fra1-de.cloudjiffy.net
+frame.awenusercontent.com
 frame.claudeusercontent.com
 framer.ai
 framer.app
@@ -1485,6 +1494,7 @@ hosted-by-files.com
 hosted.app
 hostedpi.com
 hosting-cluster.nl
+hosting.agentlab.run
 hosting.myjino.ru
 hosting.ovh.net
 hostney.app
@@ -2057,6 +2067,7 @@ mydns.jp
 mydns.tw
 mydns.vc
 mydobiss.com
+mydoo.page
 myds.me
 myeffect.net
 myfast.host
@@ -3021,6 +3032,7 @@ sliplane.app
 sm.run
 small-web.org
 smartlabeling.scw.cloud
+smithbox.dev
 smushcdn.com
 sn.mynetname.net
 snowflake.app
@@ -3183,6 +3195,7 @@ termez.su
 terramind.io
 test-iserv.de
 tests.cx
+thefusebase.app
 theshop.jp
 theworkpc.com
 thick.jp
@@ -3292,6 +3305,7 @@ undo.jp
 uni5.net
 unicloud.pl
 unison-services.cloud
+unrent.page
 unusualperson.com
 up.railway.app
 upper.jp
@@ -3352,6 +3366,7 @@ user.srcf.net
 user.webaccel.jp
 usercontent.goog
 usercontent.jp
+usercontent.me
 usgovcloudapp.net
 usgovtrafficmanager.net
 usr.cloud.muni.cz

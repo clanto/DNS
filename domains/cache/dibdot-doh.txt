@@ -121,7 +121,6 @@ armorrush.eu.org
 asia.tri-dns.net
 at.pzhg.me
 atl01.dnscry.pt
-atris.cyou
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
 au01.dns4me.net
@@ -186,6 +185,7 @@ cryptostorm.is
 ctif.hagezi.org
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -201,7 +201,6 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
-deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -328,7 +327,6 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
-dns.cybertonic.tech
 dns.cynthialabs.net
 dns.d4d.moe
 dns.d94.xyz
@@ -361,7 +359,6 @@ dns.dynx.pro
 dns.easyhns.com
 dns.eddi.net
 dns.edgeburnmedia.com
-dns.edgy.network
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -1080,7 +1077,6 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
-myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1152,7 +1148,6 @@ p3.freedns.controld.com
 par01.dnscry.pt
 paradise-human.shop
 paranoia.mydns.network
-pates.services.sfr.fr.casepp.sfr.fr
 paulo.nom.za
 pdns.faelix.net
 pdns.itxe.net
@@ -1234,8 +1229,6 @@ ric.openbld.net
 ricko.is
 rix01.dnscry.pt
 ro-bu.foxyfy.net
-ro-buc-w-f-1.nashkan.net
-ro-buc-w-p-1.nashkan.net
 rockwell.website
 romania.privacy-dns.pw
 root.hagezi.org

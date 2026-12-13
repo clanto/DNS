@@ -9,6 +9,7 @@
 14921004.xyz
 1735r.ru
 1a.ns.ozer.im
+1a1inqjh.p.qrcdn.net
 1b.ns.ozer.im
 1dot1dot1dot1.cloudflare-dns.com
 1ee.top
@@ -134,6 +135,7 @@ adguard.abd.ong
 adguard.acrobyte.org
 adguard.adrianofrongillo.ovh
 adguard.aenth.com
+adguard.ajinga.net
 adguard.alu.dog
 adguard.aminetwork.biz
 adguard.amscenter.net
@@ -708,6 +710,7 @@ dns.abdullahabas.de
 dns.abdullahabas.online
 dns.abhimankolte.com
 dns.abppro.ru
+dns.acezy.top
 dns.adfreedns.org
 dns.adguard-dns.com
 dns.adguard.com
@@ -840,7 +843,6 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
-dns.cybertonic.tech
 dns.d4d.moe
 dns.d94.xyz
 dns.daarrk.tech
@@ -1005,7 +1007,6 @@ dns.hostux.net
 dns.hotta.page
 dns.housedenolf.be
 dns.hub.com.de
-dns.huizegunsing.nl
 dns.hujiayucc.cn
 dns.huth.nu
 dns.huyizhou.com
@@ -1610,7 +1611,6 @@ dnsupstream02.familieberfelo.nl
 dnsvps.familiamv.net
 dnswebvsn.com
 dnx.niko-sem.com
-do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 docker-hub.ir
@@ -1715,6 +1715,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -2186,6 +2187,7 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2292,7 +2294,6 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
-myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2589,6 +2590,7 @@ resolver2.opendns.com
 resolver3.absolight.net
 resolver4.dns.openinternet.io
 resolvers-cn.httpdns.aliyuncs.com
+resov.wehao.net
 rexdns.duckdns.org
 rfree1.blue-shield.at
 rfree2.blue-shield.at
@@ -2601,8 +2603,6 @@ rix01.dnscry.pt
 rjaldorau.com
 rmdns26.co.uk
 ro-bu.foxyfy.net
-ro-buc-w-f-1.nashkan.net
-ro-buc-w-p-1.nashkan.net
 roadesdyn.go.ro
 roelgianotten.ddnsfree.com
 romania.privacy-dns.pw
@@ -2775,7 +2775,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
