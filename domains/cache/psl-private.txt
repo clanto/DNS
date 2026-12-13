@@ -952,6 +952,7 @@ edu.eu.org
 edu.krd
 edu.ru
 edugit.io
+ee.cd
 ee.eu.org
 eek.jp
 eero-stage.online
@@ -1131,6 +1132,7 @@ eu.org
 eu.platform.sh
 eu.pythonanywhere.com
 eu.smithbox.dev
+eu.vesence.app
 eu1-plenit.com
 eureka.zone
 eurodir.ru
@@ -1448,6 +1450,7 @@ hepforge.org
 her.jp
 hercules-dev.com
 hercules.cloud
+here-apps.io
 here-for-more.info
 here.now
 herokuapp.com
@@ -1670,6 +1673,7 @@ is-very-nice.org
 is-very-sweet.org
 is-with-theband.com
 is.eu.org
+is.here.io
 isa-geek.com
 isa-geek.net
 isa-geek.org
@@ -1933,6 +1937,7 @@ lubartow.pl
 lublin.pl
 lug.org.uk
 lugs.org.uk
+lumi.ing
 lutrausercontent.com
 luyani.app
 luyani.net
@@ -2139,6 +2144,7 @@ nanou.page
 navoi.su
 neat-url.com
 needle.run
+neolo.app
 nerdpol.ovh
 net-freaks.com
 net.eu.org
@@ -2290,6 +2296,7 @@ on-vapor.com
 on-web.fr
 on.biz.ng
 on.expo.app
+on.spaceapp.dev
 on.staging.expo.app
 onamp.dev
 oncilla.mythic-beasts.com
@@ -2910,6 +2917,7 @@ sanity.studio
 sav.case
 saves-the-whales.com
 sblo.jp
+sbox.sh
 sc.leg.br
 scalebook.scw.cloud
 scbl.fr-par.scw.cloud
@@ -3357,6 +3365,7 @@ us.object.ncloudstorage.com
 us.org
 us.platform.sh
 us.reclaim.cloud
+us.vesence.app
 us1-plenit.com
 user.aseinet.ne.jp
 user.fm
@@ -3388,6 +3397,7 @@ vercel.dev
 vercel.run
 verse.jp
 versus.jp
+vesence.app
 veterinaire.fr
 vfs.cloud9.af-south-1.amazonaws.com
 vfs.cloud9.ap-east-1.amazonaws.com
@@ -3562,6 +3572,7 @@ wjg.jp
 wmcloud.org
 wmflabs.org
 wnext.app
+wolkie.dev
 woltlab-demo.com
 wordsmithmcpcontent.com
 workers.dev

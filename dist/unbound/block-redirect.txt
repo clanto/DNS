@@ -8930,6 +8930,7 @@
 *.puxt.cc
 *.qrurl.cc
 *.rdrt.cc
+*.redvt.cc
 *.reline.cc
 *.rethinktw.cc
 *.reurl.cc
@@ -29366,6 +29367,7 @@
 *.url7x.com
 *.url88wow.com
 *.url99wow.com
+*.urladda.com
 *.urlah.com
 *.urlanon.com
 *.urlao.com
@@ -118629,6 +118631,7 @@
 *.rambo4.us
 *.rapidproxy.us
 *.rdee.us
+*.readfor.us
 *.cover.realitytvshows.us
 *.rec-law.us
 *.referer.us

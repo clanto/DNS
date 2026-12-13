@@ -950,6 +950,7 @@
 *.zaziss.com
 *.register.zedzander.com
 *.oraclejp01.zerotorez.com
+*.dns.zfysora.com
 *.httpdns.zhihu.com
 *.res.zijji.com
 *.xyz2.zmjflow.com
@@ -1489,6 +1490,8 @@
 *.dns.engineer.web.id
 *.dns.jsd.web.id
 *.panser.web.id
+*.dns.reytech.web.id
+*.dot.reytech.web.id
 *.doh.this.web.id
 *.ag.hostme.co.il
 *.us.aab.im
@@ -2574,7 +2577,6 @@
 *.doh.kooman.org
 *.dart.kpsn.org
 *.pips.kpsn.org
-*.doh.libredns.org
 *.doh.dns1.lonet.org
 *.doh.phdns1.lonet.org
 *.doh.phdns2.lonet.org
@@ -3176,6 +3178,7 @@
 *.ccyykk.top
 *.changesmart2024.top
 *.dns.chromeina.top
+*.dns.dget.top
 *.dnssilo.top
 *.dns.doserver.top
 *.droyd.top
