@@ -146,6 +146,7 @@
 *.link.getremix.ai
 *.getsignals.ai
 *.getuntitled.ai
+*.webstats.ghostbuster.ai
 *.stat.glaze.ai
 *.goals101.ai
 *.gosupersonic.ai
@@ -37449,6 +37450,7 @@
 *.spinnaker-js.com
 *.marketing.spinnakermgmt.com
 *.spirebaboon.com
+*.spiredevelop.com
 *.puzzle.spiriteq.com
 *.tw.spiriteq.com
 *.metrics.spirithalloween.com
@@ -37483,6 +37485,7 @@
 *.spookyslope.com
 *.spookystitch.com
 *.spoonballoon.com
+*.spoonfulzine.com
 *.spoonsilk.com
 *.pvfbav.sportler.com
 *.scuvcc.sportmax.com
@@ -46489,6 +46492,7 @@
 *.metrics.egencia.fi
 *.elmstats.fi
 *.ed.emp.fi
+*.stats.eprice.fi
 *.dcs.esprit.fi
 *.securetags.esri.fi
 *.profiling.eurofins.fi
@@ -59956,6 +59960,7 @@
 *.turbo-tax.us
 *.tvtrack.us
 *.app-link.udex.us
+*.stats.ext.v35.us
 *.smetrics.viega.us
 *.marketing.voiply.us
 *.info.volvotrucks.us

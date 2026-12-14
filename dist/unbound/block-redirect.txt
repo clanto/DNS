@@ -22,7 +22,6 @@
 *.iii.ad
 *.jmp.ad
 *.shortlink.ad
-*.zim.ad
 *.2h.ae
 *.abre.ae
 *.clic.ae
@@ -13362,6 +13361,7 @@
 *.gopvote.co
 *.gplinks.co
 *.gtmx.co
+*.hadej.co
 *.hashi.co
 *.hbaz.co
 *.hbtl.co
@@ -26109,7 +26109,6 @@
 *.rmekg.com
 *.rmfproxy.com
 *.rmmlink.com
-*.rmocy.com
 *.rmroses.com
 *.rmvdt.com
 *.rngts.com
@@ -34015,7 +34014,6 @@
 *.riz.gd
 *.ski.gd
 *.soo.gd
-*.ta.gd
 *.tl.gd
 *.v.gd
 *.proxy.wiki.gd
@@ -35973,7 +35971,6 @@
 *.aiolink.my.id
 *.cbnet.my.id
 *.fic.my.id
-*.googl.my.id
 *.ilhamgay.my.id
 *.rcx.my.id
 *.rumahide.my.id
@@ -119049,6 +119046,7 @@
 *.anonymous-surf.biz.tr.vu
 *.anonymous-surf.net.tr.vu
 *.anonymous-surf.web.tr.vu
+*.yt.vu
 *.d.looks.wang
 *.fb.watch
 *.browser.webcam

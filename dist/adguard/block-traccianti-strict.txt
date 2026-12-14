@@ -76,6 +76,7 @@
 ||ftlaunchpad.ai^
 ||analytics.getlimy.ai^
 ||link.getremix.ai^
+||webstats.ghostbuster.ai^
 ||stat.glaze.ai^
 ||t.greenbids.ai^
 ||data.hailuo.ai^
@@ -25608,6 +25609,7 @@
 ||spinnaker-js.com^
 ||marketing.spinnakermgmt.com^
 ||spirebaboon.com^
+||spiredevelop.com^
 ||puzzle.spiriteq.com^
 ||tw.spiriteq.com^
 ||metrics.spirithalloween.com^
@@ -25630,6 +25632,7 @@
 ||spookysleet.com^
 ||spookystitch.com^
 ||spoonballoon.com^
+||spoonfulzine.com^
 ||spoonsilk.com^
 ||pvfbav.sportler.com^
 ||scuvcc.sportmax.com^
@@ -32539,6 +32542,7 @@
 ||br.ac.ebookers.fi^
 ||metrics.egencia.fi^
 ||ed.emp.fi^
+||stats.eprice.fi^
 ||dcs.esprit.fi^
 ||securetags.esri.fi^
 ||profiling.eurofins.fi^
@@ -43434,6 +43438,7 @@
 ||info.touchtown.us^
 ||trkn.us^
 ||app-link.udex.us^
+||stats.ext.v35.us^
 ||smetrics.viega.us^
 ||marketing.voiply.us^
 ||info.volvotrucks.us^
