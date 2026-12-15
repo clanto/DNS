@@ -1318,7 +1318,6 @@
 *.theuploader.biz
 *.thewebhits.biz
 *.thongdittapthe.biz
-*.tinyurls.biz
 *.tinzo.biz
 *.tobeproxy.biz
 *.poxi.tod.biz
@@ -1456,11 +1455,13 @@
 *.conteudo.megasoft.com.br
 *.digital.rumori.com.br
 *.shortlinks.com.br
+*.solinks.com.br
 *.treezy.com.br
 *.videoslegais.com.br
 *.bi.vitalmedbrasilia.com.br
 *.wwon.com.br
 *.parceiros.zerofuro.com.br
+*.lc.net.br
 *.mylinks.net.br
 *.qrcode.primetecnologia.net.br
 *.lk.pro.br
@@ -1563,7 +1564,6 @@
 *.atu.ca
 *.jobs.barebacking.ca
 *.paris.barebacking.ca
-*.bcfyi.ca
 *.mee.belzebuth.ca
 *.proxy.bine.ca
 *.2fast.bluetshirt.ca
@@ -13909,7 +13909,6 @@
 *.2r68.com
 *.2s32.com
 *.2s72.com
-*.2sap.com
 *.2t37.com
 *.2the-best.com
 *.proxy.2tinker.com
@@ -15523,7 +15522,6 @@
 *.blazethru.com
 *.blazinwebhosting.com
 *.credit.blcsxd.com
-*.blddd.com
 *.bleedster.com
 *.ai.blendnow.com
 *.bletti.com
@@ -17707,7 +17705,6 @@
 *.elfarcha.com
 *.elfdirect.com
 *.proxy.elgrupolobo.com
-*.eliasbrickner.com
 *.tunnel.elisanford.com
 *.proxy.eliseuborges.com
 *.elitebrowser.com
@@ -17846,7 +17843,6 @@
 *.esyurl.com
 *.degree.ethanmclellan.com
 *.etily.com
-*.etinyurl.com
 *.etkpa.com
 *.etproxy.com
 *.etspixels.com
@@ -21761,7 +21757,6 @@
 *.makemeaninja.com
 *.makemehidden.com
 *.makemyip.com
-*.makeshorturl.com
 *.proxy.makethebestoflife.com
 *.makeurlshorter.com
 *.makezne.com
@@ -21967,7 +21962,6 @@
 *.proxy.mei-tak-hk.com
 *.meijupaihangbang.com
 *.proxy.mejorhablemos.com
-*.melchiorbrenneman.com
 *.meliority.com
 *.melissahotdeals.com
 *.melontraffickers.com
@@ -24083,7 +24077,6 @@
 *.prolink168.com
 *.prolivelife.com
 *.promptproxy.com
-*.promtric.com
 *.pronat360.com
 *.prontoproxy.com
 *.proo8.com
@@ -25678,7 +25671,6 @@
 *.qr-url.com
 *.qr4pro.com
 *.qraus.com
-*.qrbiolink.com
 *.qrcaard.com
 *.qrcin.com
 *.qrcodedynamic.com
@@ -26724,7 +26716,6 @@
 *.shortbump.com
 *.shortclick.com
 *.shortduck.com
-*.shorteasy.com
 *.shorten-url.com
 *.shortenedlinks.com
 *.app.shorteneo.com
@@ -28377,7 +28368,6 @@
 *.tinyurlforbusiness.com
 *.tinyurlwebsite.com
 *.tinyvnn.com
-*.tinywebz.com
 *.tionasse.com
 *.tip4winner.com
 *.tipeos.com
@@ -28669,6 +28659,7 @@
 *.ttza.com
 *.donkos.tuars.com
 *.donmusi.tuars.com
+*.tuasy.com
 *.tube-proxy.com
 *.surf.tube88.com
 *.tubebreaker.com
@@ -35946,7 +35937,6 @@
 *.amzn.id
 *.awobio.id
 *.bca.id
-*.aje.biz.id
 *.come.biz.id
 *.dnl.biz.id
 *.url.nafi.biz.id
@@ -66909,7 +66899,6 @@
 *.1da.ir
 *.1ea.ir
 *.1o2.ir
-*.1zx.ir
 *.20l.ir
 *.2ad.ir
 *.2w3.ir
@@ -67588,7 +67577,6 @@
 *.queer.li
 *.rbm.li
 *.rdar.li
-*.rdt.li
 *.ref.li
 *.renaud.li
 *.rsc.li
@@ -68341,7 +68329,6 @@
 *.carters-the-best-2012.live
 *.cartersthebest2012.live
 *.casashort.live
-*.cgvoice.live
 *.chantucker53.live
 *.chase-side-maintenance.live
 *.cizv00000.live
@@ -68633,7 +68620,6 @@
 *.shcool4proxy.loan
 *.liquid.loans
 *.00oo.lol
-*.4a.lol
 *.51tu.lol
 *.5k.lol
 *.am.lol
@@ -69506,7 +69492,6 @@
 *.zorox.me
 *.zort.me
 *.zorts.me
-*.zti.me
 *.ampifire.media
 *.ansg.media
 *.l.daoust.media
@@ -72617,7 +72602,6 @@
 *.dpuplet.net
 *.url.dracomail.net
 *.pro.dragonfans.net
-*.drect.net
 *.proxy.dropem.net
 *.droplr.net
 *.drproxy.net
@@ -77870,7 +77854,6 @@
 *.linkel.pro
 *.linkinbio.pro
 *.linkshare.pro
-*.linxy.pro
 *.loginmaxwin.pro
 *.lowrihouston.pro
 *.megalink.pro
@@ -78500,8 +78483,6 @@
 *.3v3.run
 *.amz.run
 *.ch.run
-*.codango.run
-*.hubet.run
 *.linki.run
 *.ln.run
 *.s.mj.run
@@ -78811,7 +78792,6 @@
 *.gbc.sh
 *.gym.sh
 *.hsh.sh
-*.jio.sh
 *.jmp.sh
 *.klik.sh
 *.linko.sh

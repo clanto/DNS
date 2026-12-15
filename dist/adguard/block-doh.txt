@@ -1229,6 +1229,8 @@
 ||sacarino.es^
 ||adguard.titov.es^
 ||dns.arsys.varag.es^
+||dns.xdp.es^
+||lite.xdp.es^
 ||1.11i.eu^
 ||2.11i.eu^
 ||3.11i.eu^
@@ -1365,7 +1367,6 @@
 ||adguard.streamlas.fr^
 ||dns.teaminfo.fr^
 ||adguard.tiags.fr^
-||adguard.timoz.fr^
 ||ad.visbran.fr^
 ||lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr^
 ||dns.warrior.fr^
@@ -1437,7 +1438,6 @@
 ||adguard.cell.co.id^
 ||dns.gi.co.id^
 ||dns.skuy.co.id^
-||dns.spil.co.id^
 ||doh.tsmu.co.id^
 ||block.coconut.id^
 ||dns.diarbagus.id^
@@ -2256,7 +2256,6 @@
 ||ns3.bit-trail.nl^
 ||adguard.boykevanvugt.nl^
 ||adguard2.boykevanvugt.nl^
-||dns.dlinders.nl^
 ||dstruis.nl^
 ||adguard.fam-rodenburg.nl^
 ||dnsupstream02.familieberfelo.nl^

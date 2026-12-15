@@ -82,7 +82,6 @@
 *.acessa.app
 *.azipurl.app
 *.beurl.app
-*.bitl.app
 *.linkfly.app
 *.mycts.app
 *.pg3d.app
@@ -14329,7 +14328,6 @@
 *.bitigee.com
 *.bitly.com
 *.bitlyli.com
-*.bitlylinks.com
 *.bitshrt.com
 *.bitslinker.com
 *.bittylink.com
@@ -17615,7 +17613,6 @@
 *.proxy.espn.go.com
 *.go-hp.com
 *.go-pki.com
-*.go2cut.com
 *.go2myspace.com
 *.go2sm.com
 *.go2that.com
@@ -19797,7 +19794,6 @@
 *.magiclema.com
 *.magictrainstation.com
 *.magixproxy.com
-*.magnet-mind.com
 *.magneticpizza.com
 *.magnumbreak.com
 *.magside.com
@@ -23624,7 +23620,6 @@
 *.wwv.redhotsinsurances.com
 *.redirigere.com
 *.redirme.com
-*.redirx.com
 *.redlightproxy.com
 *.redlista.com
 *.redprox.com
@@ -24409,7 +24404,6 @@
 *.simplygr8.com
 *.proxy.simplyschoolsupplies.com
 *.simpsonsfansite.com
-*.simurl.com
 *.sinasirish.com
 *.sinfulmods.com
 *.singlewhiteninja.com
@@ -25496,7 +25490,6 @@
 *.thebestproxy.com
 *.freeproxy.thebestpsp.com
 *.thebestwayaroundit.com
-*.thebindaas.com
 *.theblackproxy.com
 *.web.theblizz.com
 *.theblockspy.com
@@ -26058,7 +26051,6 @@
 *.proxy.twipod.com
 *.twistedproxy.com
 *.twitteranyplace.com
-*.twitterpan.com
 *.twitterproxysites.com
 *.twitthis.com
 *.twitxy.com
@@ -32757,7 +32749,6 @@
 *.howdoyouget.in
 *.howto-unblockawebsite.in
 *.howto-unblockwebsites.in
-*.href.in
 *.huh.in
 *.hxr.in
 *.hzn.in
@@ -62639,7 +62630,6 @@
 *.dtsx.io
 *.edl.io
 *.exe.io
-*.fliplink.io
 *.flomuz.io
 *.gesit.io
 *.ggle.io
@@ -63147,7 +63137,6 @@
 *.777online.life
 *.bchf.life
 *.bose.life
-*.briidge.life
 *.dr-lisa.life
 *.insdr.life
 *.iyc.life
@@ -63715,7 +63704,6 @@
 *.qrisni.me
 *.qutt.me
 *.rapidproxy.me
-*.rb6.me
 *.recliningchairs.me
 *.redr.me
 *.rmuti.me
@@ -63805,7 +63793,6 @@
 *.wipp.me
 *.wmz.me
 *.wp.me
-*.x-d.me
 *.x-i.me
 *.x2y.me
 *.xdu.me
@@ -71060,7 +71047,6 @@
 *.nunut.vxciytu.org
 *.w-zone.org
 *.w3dir.org
-*.w3t.org
 *.wakefieldhs.org
 *.proxy.wangnu.org
 *.wanttosurfonline.org
@@ -111341,7 +111327,6 @@
 *.proxy.scrot.us
 *.sd9.us
 *.sdut.us
-*.sdwone.us
 *.secretive.us
 *.secretsurf.us
 *.securebrowse.us
@@ -111724,7 +111709,6 @@
 *.proxya.proxysite.win
 *.putar.win
 *.pzou.win
-*.shorturl.win
 *.ss777.win
 *.sterostart.win
 *.superproxy.win
@@ -112083,7 +112067,6 @@
 *.icux.xyz
 *.imscfast.xyz
 *.indiatrip.xyz
-*.induknaga.xyz
 *.international-enterprise.xyz
 *.internationalaggregate.xyz
 *.internet-surfer.xyz

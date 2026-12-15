@@ -46,7 +46,6 @@
 ||dyndns.biz^
 ||edns.biz^
 ||esmtp.biz^
-||fleetmanagement.biz^
 ||for-better.biz^
 ||for-more.biz^
 ||for-some.biz^
@@ -824,7 +823,6 @@
 ||sendsmtp.com^
 ||sequoiapartners.com^
 ||serendipityshores.com^
-||serprise.com^
 ||servebbs.com^
 ||servebeer.com^
 ||servecounterstrike.com^
@@ -888,7 +886,6 @@
 ||teleconomiser.com^
 ||tempors.com^
 ||texasdollies.com^
-||tgssys.com^
 ||thaieasydns.com^
 ||thatip.com^
 ||the-button.com^
@@ -913,7 +910,6 @@
 ||uktimesnews.com^
 ||unibutton.com^
 ||unitedhardwood.com^
-||universalonline.com^
 ||unusualperson.com^
 ||upperrealm.com^
 ||usaextracts.com^
@@ -1098,7 +1094,6 @@
 ||govt.hu^
 ||dnshome.icu^
 ||dyndns.icu^
-||hyperhost.icu^
 ||gsp.co.id^
 ||inovasi.co.id^
 ||nav.co.id^

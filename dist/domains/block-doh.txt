@@ -320,7 +320,6 @@ adguard.tcpu.io
 adguard.tetnet.net
 adguard.theil.dev
 adguard.tiags.fr
-adguard.timoz.fr
 adguard.titov.es
 adguard.treexhd.me
 adguard.trevorpease.me
@@ -1113,7 +1112,6 @@ dns.digitale-gesellschaft.ch
 dns.digitalsize.net
 dns.dimantus.com
 dns.dionperera.com
-dns.dlinders.nl
 dns.dns-53.com
 dns.dns-53.uk
 dns.dns-53.us
@@ -1693,7 +1691,6 @@ dns.snaketech.com.br
 dns.sneakypanda.org
 dns.sogemoge.art
 dns.soldier.terumi.club
-dns.spil.co.id
 dns.spirio.fr
 dns.srinivasrao.co.in
 dns.sshub.win
@@ -1820,6 +1817,7 @@ dns.workx.dev
 dns.wryhf.com
 dns.xcapenet.ru
 dns.xdefense.in
+dns.xdp.es
 dns.xhost.tw
 dns.xinwujiang.cn
 dns.xiumu.org
@@ -2788,6 +2786,7 @@ lion.dns.qwer.pw
 lion.yazilimatolye.com
 lis01.dnscry.pt
 lis02.dnscry.pt
+lite.xdp.es
 llk01.dnscry.pt
 loadlow.me
 logs.danamas.net

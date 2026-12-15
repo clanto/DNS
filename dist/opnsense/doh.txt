@@ -1,3 +1,4 @@
+0815cloud.de
 1.0rz.space
 1.11i.eu
 1.dns.noridev.moe
@@ -134,6 +135,7 @@ adguard.abd.ong
 adguard.acrobyte.org
 adguard.adrianofrongillo.ovh
 adguard.aenth.com
+adguard.ajinga.net
 adguard.alu.dog
 adguard.aminetwork.biz
 adguard.amscenter.net
@@ -295,7 +297,6 @@ adh.fastpacefixit.info
 adh.olesgroup.com
 adhome.2011101.xyz
 adhome.maige.fun
-adk.qcloud.work
 adl.adfilter.net
 adl01.dnscry.pt
 admin-dns.unpak.ac.id
@@ -309,9 +310,6 @@ ads.wordlez.com
 adsl.viettel.vn
 adult-filter-dns.cleanbrowsing.org
 ae-agh1.dns.cryptroute.net
-ae-fuj-w-p-1.nashkan.net
-ae-fuj-w-p-2.nashkan.net
-ae-fuj-w-p-3.nashkan.net
 aesop8824.duckdns.org
 affsoft.cc
 africadns1.liquidtelecom.net
@@ -434,6 +432,7 @@ at.pzhg.me
 atelier.alica.idv.tw
 atl01.dnscry.pt
 atlantic.dyn1.de
+atris.cyou
 atsilva.link
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
@@ -549,7 +548,6 @@ cluster-0.gac.edu
 cluster-1.gac.edu
 cober-sky.pro
 coe01.dnscry.pt
-color.mine.bz
 com.you-seen.fr
 common.dot.dns.yandex.net
 comss.ru
@@ -615,6 +613,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -839,6 +838,7 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
+dns.cybertonic.tech
 dns.d4d.moe
 dns.d94.xyz
 dns.daarrk.tech
@@ -1453,6 +1453,7 @@ dns.wns.watch
 dns.workx.dev
 dns.xcapenet.ru
 dns.xdefense.in
+dns.xdp.es
 dns.xhost.tw
 dns.xinwujiang.cn
 dns.xivilay.dev
@@ -1965,7 +1966,6 @@ helios.plan9-dns.com
 helsh0ru5.mooo.com
 herkes.online
 hexxitcompany.com
-hfgx.shop
 hgrps.eu
 hieutrang-99.duckdns.org
 himedns.com
@@ -2212,6 +2212,7 @@ lion.dns.qwer.pw
 lion.yazilimatolye.com
 lis01.dnscry.pt
 lis02.dnscry.pt
+lite.xdp.es
 llk01.dnscry.pt
 lomoff.spb.ru
 lon01.dnscry.pt
@@ -2240,10 +2241,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
-mask-h2.icloud.com
-mask.apple-dns.net
-mask.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2370,7 +2367,6 @@ ns.dnsviewer.org
 ns.etalk.ai
 ns.nwps.fi
 ns.ral9005.org
-ns.solutics.ec
 ns.trcnet.fi
 ns0.fdn.fr
 ns1.4netguides.org
@@ -2396,7 +2392,6 @@ ns6.ygy.ru
 nsc.torgues.net
 nsec.arnor.org
 nsnacho.sytes.net
-ntwrkh.pro
 nue01.dnscry.pt
 nvi-dns.bitdefender.net
 ny.pramanik.com
@@ -2482,7 +2477,6 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
-pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -2748,7 +2742,6 @@ ssytnik.de
 standard.mask.ad
 steering.nextdns.io
 stella.clae.net
-sterlingharris.com
 sto01.dnscry.pt
 sto02.dnscry.pt
 stratus.bugz.fr
@@ -3010,6 +3003,7 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
+xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

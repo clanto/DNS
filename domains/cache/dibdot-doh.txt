@@ -40,6 +40,7 @@ adguard-dns.com
 adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
+adguard.ajinga.net
 adguard.alu.dog
 adguard.beliefanx.cn
 adguard.bitteeinbyte.de
@@ -80,9 +81,6 @@ adl.adfilter.net
 adl01.dnscry.pt
 ads.hunga1k47.com
 adult-filter-dns.cleanbrowsing.org
-ae-fuj-w-p-1.nashkan.net
-ae-fuj-w-p-2.nashkan.net
-ae-fuj-w-p-3.nashkan.net
 affsoft.cc
 africadns1.liquidtelecom.net
 africadns2.liquidtelecom.net
@@ -185,6 +183,7 @@ cryptostorm.is
 ctif.hagezi.org
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -223,6 +222,7 @@ dns-tls.bitwiseshift.net
 dns-unfiltered.adguard.com
 dns.0ooo.icu
 dns.13evl.com
+dns.23-4.cn
 dns.233py.com
 dns.354688.xyz
 dns.3wv.de
@@ -324,6 +324,7 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
+dns.cybertonic.tech
 dns.cynthialabs.net
 dns.d4d.moe
 dns.d94.xyz
@@ -375,6 +376,7 @@ dns.fancyorg.at
 dns.farshidhakimy.de
 dns.faze.dev
 dns.fehlsprache.de
+dns.ffnw.de
 dns.filipccz.eu
 dns.fizz.studio
 dns.flatuslifir.is
@@ -794,6 +796,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -866,7 +869,6 @@ dot1.appliedprivacy.net
 dotdns.cryptroute.com
 doth.huque.com
 draco.plan9-ns2.com
-droyd.top
 dtw01.dnscry.pt
 dub01.dnscry.pt
 dukun.de
@@ -1107,7 +1109,6 @@ ns3.wuyouss.com
 ns4.opennameserver.org
 nsc.torgues.net
 nsec.arnor.org
-ntwrkh.pro
 nue01.dnscry.pt
 nvi-dns.bitdefender.net
 nyc01.dnscry.pt
@@ -1377,7 +1378,6 @@ www.unasw.eu
 wyx.cloud
 xbcpb668.com
 xenergy.cc
-xholgm.top
 xn--durhre-yxa.de
 xyz01-srv.unrulycitizen.com
 yhz01.dnscry.pt

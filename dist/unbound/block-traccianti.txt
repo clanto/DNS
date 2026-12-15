@@ -3358,6 +3358,7 @@
 *.besucher.click
 *.bgroupasia.click
 *.blueoyster.click
+*.button.click
 *.pine.clk.click
 *.collecting.click
 *.daymasterpieces.click
@@ -3627,7 +3628,6 @@
 *.acoustic.co
 *.sa.adidas.co
 *.adnext.co
-*.adnz.co
 *.adpxl.co
 *.afterclick.co
 *.agoralab.co
@@ -4199,7 +4199,6 @@
 *.url7061.support.1dental.com
 *.1dlvai.com
 *.marketing.1edisource.com
-*.1epc8o1tg9zz.com
 *.1fcktracker.com
 *.www.1h2h54jkw.com
 *.1kings847.com
@@ -8237,6 +8236,7 @@
 *.smetrics.afvclub.com
 *.a8.aga-hakata.com
 *.iyvzqt.agabangmall.com
+*.agb60wl.com
 *.solution.agc-chemicals.com
 *.images.na.agcocorp.com
 *.tr.agefiseminaires.com
@@ -11547,6 +11547,7 @@
 *.bucklemail.com
 *.bxumze.buckscountycouriertimes.com
 *.bucksiteanalytics.com
+*.buddy-shops.com
 *.link.buddybet.com
 *.linkus.buddybet.com
 *.buddycanvas.com
@@ -11739,6 +11740,7 @@
 *.go.c4weld.com
 *.c6cmgvtrk.com
 *.c6orlterk.com
+*.c6rjclk.com
 *.c7bwtrk.com
 *.utiq.c7c12669-b77b-4cff-8b74-0aceec09c0c7.com
 *.c7lmq0trk.com
@@ -12831,6 +12833,7 @@
 *.smetrics.cjoy.com
 *.alrhry.cjthemarket.com
 *.ck4hkyq3myt6.com
+*.ck8a6iad.com
 *.ckclick.com
 *.ckm2trk.com
 *.c0i.ckoi.com
@@ -14400,6 +14403,7 @@
 *.dativa.com
 *.datmean.com
 *.datorama.com
+*.datosly.com
 *.z89yxner8h.datsumou-beauty-times.com
 *.daughterstone.com
 *.d2u.dauphinquebec.com
@@ -14441,6 +14445,7 @@
 *.mit.researchlog.db.com
 *.db-ip.com
 *.db4objects.com
+*.db5po4lk.com
 *.db6gbm9trk.com
 *.info.dbbest.com
 *.marketing.dbh-group.com
@@ -16855,6 +16860,7 @@
 *.ezoicanalytics.com
 *.ezoicns.com
 *.ezpixeltracking.com
+*.ezwheels.com
 *.log.f-tra.com
 *.f0cg2trk.com
 *.f0p3n5vy0trk.com
@@ -20957,6 +20963,7 @@
 *.infmmtag.com
 *.ayc0zsm69431gfebd.info.com
 *.tr.info-btob-leaders.com
+*.infoanalysts.com
 *.infoancre-vie.com
 *.eloqua.infobip.com
 *.infocorvus.com
@@ -41021,6 +41028,7 @@
 *.vgo.vegaoopro.com
 *.pages.feedback.vegasgoldenknights.com
 *.om.vegasmeansbusiness.com
+*.veggiecrypt.com
 *.sadbmetrics.vehiculosocasionalava.com
 *.sadbmetrics.vehiculosocasionlarioja.com
 *.descarga.veikul.com
@@ -42125,6 +42133,7 @@
 *.wellmadefrog.com
 *.hello.wellocution.com
 *.wellpass.com
+*.wellscopy.com
 *.trk.wellsfargocenterphilly.com
 *.branch.wellsitenavigator.com
 *.wellsky.com
@@ -42271,6 +42280,7 @@
 *.whoaremyfriends.com
 *.whoisping.com
 *.whoisvisiting.com
+*.wholecustomer.com
 *.apps.wholefoodsmarket.com
 *.wholehall.com
 *.wholepagecache.com
@@ -42499,6 +42509,7 @@
 *.edge.wnetwork.com
 *.smetrics.wnetwork.com
 *.wo0f-woof.com
+*.wokenwords.com
 *.3347.wolf-gordon.com
 *.gastdn.wolfandbadger.com
 *.gmrhzf.wolfermans.com
@@ -52417,6 +52428,7 @@
 *.mobile-event-alternative.cvent.me
 *.mobile-event-development.cvent.me
 *.mobile-event-staging.cvent.me
+*.datastat.me
 *.stats.dexie.me
 *.plausible.dingran.me
 *.b.discotech.me
@@ -53859,6 +53871,7 @@
 *.jellyfish.net
 *.stats.jerickson.net
 *.jngo.net
+*.jobcompass.net
 *.share.jobeo.net
 *.analytics-wcms.joins.net
 *.ac.prism-world.jp.net
@@ -58263,6 +58276,7 @@
 *.aullwp.sportisimo.sk
 *.tracking.tchibo.sk
 *.refwkk.topky.sk
+*.toplist.sk
 *.insights.triad.sk
 *.web.tummytox.sk
 *.eennme.vidaxl.sk
@@ -58443,6 +58457,7 @@
 *.metrics.creit.tech
 *.www.dataholics.tech
 *.directavenue.tech
+*.maestro-ue1.tps.dv.tech
 *.vtrk.dv.tech
 *.bisko.gjirafa.tech
 *.elqtrk.insight.tech
