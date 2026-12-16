@@ -24310,7 +24310,6 @@
 *.shortbe.com
 *.shortbump.com
 *.shortclick.com
-*.shortenedlinks.com
 *.shortenerreviews.com
 *.shortenwe.com
 *.shortenworld.com
@@ -109503,7 +109502,6 @@
 *.jio.to
 *.home.kaos.to
 *.kko.to
-*.hi.kktv.to
 *.filters.kuba.to
 *.learn.to
 *.lft.to

@@ -28,7 +28,6 @@
 16-b.it
 180r.com
 1cooldns.com
-1kapp.com
 1sol.pk
 2-d.jp
 2.azurestaticapps.net
@@ -225,12 +224,11 @@ api.myxclade.com
 apigee.io
 app-ionos.space
 app.amba.host
+app.layerbase.tech
 app.os.fedoraproject.org
 app.os.stg.fedoraproject.org
 app.render.com
-appchizi.com
 appengine.flow.ch
-applinzi.com
 applippli.site
 apps-1and1.com
 apps-1and1.net
@@ -417,6 +415,7 @@ biz.dk
 biz.ng
 biz.ua
 biz.wf
+bkk1.xverstorage.com
 blackbaudcdn.net
 blacktops.app
 blacktops.page
@@ -655,6 +654,7 @@ cockpit.fr-par.scw.cloud
 cockpit.nl-ams.scw.cloud
 cockpit.pl-waw.scw.cloud
 cocotte.jp
+codara.cloud
 code.run
 codeberg.page
 codepen.app
@@ -1784,6 +1784,7 @@ kin.pub
 kinghost.net
 kingston.wa.us
 kirara.st
+kk5.uk
 kliv.site
 knowsitall.info
 knx-server.net
@@ -1866,6 +1867,7 @@ lancert.dev
 land-4-sale.us
 landing.myjino.ru
 laravel.cloud
+layerbase.tech
 lb.ru-msk.k2.cloud
 lb.ru-spb.k2.cloud
 lcl.dev
@@ -1979,6 +1981,7 @@ mediatech.by
 mediatech.dev
 medusajs.app
 medusajs.site
+meetsurge.page
 mein-iserv.de
 meinforum.net
 mel.cloudlets.com.au
@@ -2002,7 +2005,6 @@ mine.nu
 miniserver.com
 minisite.ms
 mints.ne.jp
-mircloud.ru
 miren.app
 miren.systems
 misconfused.org
@@ -2152,7 +2154,6 @@ net.ru
 netgamers.jp
 netlib.re
 netlify.app
-nett.to
 newzealandnorth-01.azurewebsites.net
 nflfan.org
 nfshost.com
@@ -2297,6 +2298,7 @@ on.biz.ng
 on.expo.app
 on.spaceapp.dev
 on.staging.expo.app
+onakuru.app
 onamp.dev
 oncilla.mythic-beasts.com
 ondigitalocean.app
@@ -3022,7 +3024,6 @@ simplesite.com
 simplesite.com.br
 simplesite.gr
 simplesite.pl
-sinaapp.com
 site.hosting-cluster.nl
 site.rb-hosting.io
 site.tb-hosting.com
@@ -3100,6 +3101,7 @@ static.observableusercontent.com
 statichost.page
 staticrun.app
 statics.cloud
+statikcms.app
 stg-builder.code.com
 stg.dev
 stgstage.dev
@@ -3280,6 +3282,7 @@ tselinograd.su
 tst.site
 tula.su
 tuleap-partners.com
+tun.unrent.page
 tunk.org
 tunnelmole.net
 tuva.su
@@ -3425,7 +3428,6 @@ vibekit.page
 vicp.fun
 view.fast
 vip.jelastic.cloud
-vipsinaapp.com
 virtual-user.de
 virtualserver.io
 virtualuser.de
@@ -3561,6 +3563,7 @@ windsurf.build
 wirechunk.site
 wiredbladehosting.com
 with.playit.plus
+withamp.app
 withgoogle.com
 withyoutube.com
 wix.run

@@ -1596,6 +1596,7 @@
 *.smetrics.kone.bi
 *.events.newsroom.bi
 *.i.carry.bible
+*.px.tds.bid
 *.truffle.bid
 *.matrix.elecle.bike
 *.a.boredpanda.bio
@@ -9660,8 +9661,7 @@
 *.bx-cloud.com
 *.bxtag.com
 *.monitor-frontend-collector.a.bybit-aws.com
-*.pbjs-stream.bydata.com
-*.telemetry.bydata.com
+*.bydata.com
 *.bydst.com
 *.analytics.byecorps.com
 *.aakashapp.byjus.com
@@ -18488,6 +18488,7 @@
 *.analytics.pointdrive.linkedin.com
 *.st.linkfire.com
 *.info.linkmedia360.com
+*.linkmil.com
 *.go.linksource.com
 *.linksoutside.com
 *.linkstable.com
@@ -26761,6 +26762,7 @@
 *.links.thedyrt.com
 *.tracking.theemeraldconference.com
 *.mp.theepochtimes.com
+*.rudtrack.theepochtimes.com
 *.smetrics.theetihadaviationgroup.com
 *.smetrics.thefa.com
 *.app.thefishercenter.com
@@ -33800,6 +33802,7 @@
 *.plausible.bots.gg
 *.tics.cortex.gg
 *.science.ctf.gg
+*.hub2.eldorado.gg
 *.w9g7dlhw3kaank.www.eldorado.gg
 *.p.imgur.gg
 *.app.kippo.gg

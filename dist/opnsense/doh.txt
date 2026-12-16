@@ -1,3 +1,4 @@
+0815cloud.de
 1.0rz.space
 1.11i.eu
 1.dns.noridev.moe
@@ -613,6 +614,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1712,7 +1714,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1770,7 +1771,6 @@ dohsg.goitoi.co
 dohtrial.att.net
 domburg.beruys.com
 domeq.waw.pl
-door.plasmadancer.ru
 dorkanddoodle.duckdns.org
 dot-de.blahdns.com
 dot-sg.blahdns.com
@@ -2186,7 +2186,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -3008,6 +3007,7 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
+xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke
