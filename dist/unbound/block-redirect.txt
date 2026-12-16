@@ -25762,6 +25762,7 @@
 *.r-450.com
 *.r-t-f.com
 *.r-tunnel.com
+*.r-txt.com
 *.r-ua.com
 *.r0o0.com
 *.r3plas.com
@@ -29353,7 +29354,6 @@
 *.url666x.com
 *.url6x.com
 *.url777x.com
-*.url77xx.com
 *.url7x.com
 *.url88wow.com
 *.url99wow.com
@@ -36339,7 +36339,6 @@
 *.goproxy.in
 *.gosurf.in
 *.gotos.in
-*.gowes.in
 *.gpq.in
 *.poxi.gran.in
 *.grpx.in
@@ -66663,7 +66662,6 @@
 *.s.kiot.io
 *.kisalt.io
 *.klinko.io
-*.klpt.io
 *.kuic.io
 *.l-k.io
 *.l4y.io
@@ -68902,7 +68900,6 @@
 *.avbc.me
 *.ayokale.me
 *.azlink.me
-*.b9d.me
 *.bacn.me
 *.bakla.me
 *.bbff.me
@@ -71707,7 +71704,6 @@
 *.top.index.com.my
 *.salesadvisor.nazriproton.com.my
 *.cort.my
-*.customers.my
 *.do.my
 *.public.e-info.my
 *.esa.my
@@ -77499,7 +77495,6 @@
 *.trs.ovh
 *.urls.ovh
 *.gar.com.pa
-*.biolink.page
 *.bookish.page
 *.cliq.page
 *.fig.page
@@ -116549,6 +116544,7 @@
 *.roq.to
 *.rroll.to
 *.rzr.to
+*.safely.to
 *.sail.to
 *.sazi.to
 *.seer.to
@@ -118195,7 +118191,6 @@
 *.clater.us
 *.surf.clearspring.us
 *.click2surf.us
-*.clipurl.us
 *.clkon.us
 *.cloakme.us
 *.cloudproxy.us

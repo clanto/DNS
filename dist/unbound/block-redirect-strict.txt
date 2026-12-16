@@ -32570,7 +32570,6 @@
 *.anonsurf.in
 *.antismoking.in
 *.antonella.in
-*.apurl.in
 *.arah.in
 *.arpy.in
 *.asmotorworks.in
@@ -63094,7 +63093,6 @@
 *.did.li
 *.djp.li
 *.dre.li
-*.dunia.li
 *.geg.li
 *.go.haas.li
 *.hmf.li
@@ -63622,7 +63620,6 @@
 *.jeuxenligne.me
 *.justproxy.me
 *.keraskale.me
-*.kinnto.me
 *.kkday.me
 *.kla.me
 *.klck.me
@@ -110329,6 +110326,7 @@
 *.nenc.gov.ua
 *.proxy.php.in.ua
 *.xunyc.uticen.in.ua
+*.lnk.ua
 *.cgtgwa.best.lt.ua
 *.shadowsecurity.net.ua
 *.tsnakeman.net.ua
@@ -111714,7 +111712,6 @@
 *.superproxy.win
 *.surfandgo.win
 *.tradermarocain.win
-*.twitspin.win
 *.unban.win
 *.unblockfacebook.win
 *.unblockproxy.win
