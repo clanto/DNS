@@ -615,6 +615,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -887,7 +888,6 @@ dns.dualhosting.eu
 dns.dugi.io.vn
 dns.dumk.in
 dns.duvy.me
-dns.dyn1.de
 dns.dynx.pro
 dns.dzkji.cn
 dns.easyhns.com
@@ -935,7 +935,6 @@ dns.fizz.studio
 dns.flatuslifir.is
 dns.flightspace.net
 dns.floriantinney.de
-dns.flux24.net
 dns.flwagners.com
 dns.flymc.cc
 dns.foximao.cn
@@ -1196,7 +1195,6 @@ dns.nbivan.es
 dns.neeb.it
 dns.neilzone.co.uk
 dns.netraptor.com.au
-dns.netvpn.net
 dns.neubsi.at
 dns.nextdns.io
 dns.nguyendn.com
@@ -1307,6 +1305,7 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
+dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1419,7 +1418,6 @@ dns.velyn.my.id
 dns.venclous.org
 dns.vietdns.vn
 dns.vinnyp.xyz
-dns.vip-kingstore.xyz
 dns.virelonix.com
 dns.virtual-qr.ir
 dns.vk09.ru
@@ -2186,6 +2184,7 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2294,6 +2293,7 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
+myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2480,6 +2480,7 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
+pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -3008,6 +3009,7 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
+xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

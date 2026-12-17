@@ -627,7 +627,6 @@
 ||ad.justincounts.com^
 ||dns.justinnetworkingsolutions.com^
 ||adguard.jvpatel.com^
-||kaandikec.com^
 ||adguard.kalyanmudumby.com^
 ||dns.kamilszczepanski.com^
 ||dns.kawancicil.com^
@@ -3159,6 +3158,7 @@
 ||cloud.gqwyq.top^
 ||dns.henriquemartins.top^
 ||dns-us.ibmcloud.top^
+||imperio.top^
 ||ai.in3377.top^
 ||adguardhome.ittoolman.top^
 ||hk.jason666.top^

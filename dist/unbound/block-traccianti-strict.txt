@@ -13527,6 +13527,7 @@
 *.plausible.f1laps.com
 *.f1tbit.com
 *.secureforms.f4f.com
+*.px.f4pz.com
 *.mktg.aa.f5.com
 *.email.social.f5.com
 *.content.fabasoft.com

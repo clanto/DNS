@@ -22685,6 +22685,7 @@
 *.navigationprivee.com
 *.navydog.com
 *.0surf.navysoldier.com
+*.nawalaku.com
 *.nazlimcafe.com
 *.on.nba.com
 *.nbc4dc.com
@@ -28648,7 +28649,6 @@
 *.tryproxy.com
 *.proxy.trytobreak.com
 *.trytux.com
-*.sc.ts460.com
 *.tsaclan.com
 *.proxy.tsgglobal.com
 *.tshake.com
