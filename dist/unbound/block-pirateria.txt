@@ -3625,6 +3625,7 @@
 *.kinox.cards
 *.lordfilm.cards
 *.lordfilms.cards
+*.moviesmod.cards
 *.multicanaishd.cards
 *.streaming-community.cards
 *.streamingcommunityz.cards
@@ -8807,6 +8808,7 @@
 *.123moviesonline4u.com
 *.123moviesonlines.com
 *.123moviesonly.com
+*.123moviesoriginal.com
 *.123moviesott.com
 *.123moviespack.com
 *.123moviespage.com
@@ -10211,6 +10213,7 @@
 *.dizipal2163.com
 *.dizipal2164.com
 *.dizipal2165.com
+*.dizipal2166.com
 *.dizipal2167.com
 *.dizipal22.com
 *.dizipal2200.com
@@ -10283,10 +10286,6 @@
 *.dizipal812.com
 *.dizipal828.com
 *.dizipal830.com
-*.dizipal832.com
-*.dizipal833.com
-*.dizipal834.com
-*.dizipal835.com
 *.dizipal863.com
 *.dizipal872.com
 *.dizipal878.com
@@ -11552,7 +11551,6 @@
 *.ilsearch.com
 *.imaginestreaming.com
 *.imastudios.com
-*.imkmedia.com
 *.immortalseed.com
 *.imost.com
 *.imovie24hd.com
@@ -16216,6 +16214,7 @@
 *.putlockers.cz
 *.streameast.cz
 *.streamingcommunity.cz
+*.streamingcommunityz.cz
 *.toplist.cz
 *.warezforum.cz
 *.5movierulzto.dad
@@ -16565,7 +16564,6 @@
 *.fmoviestv.digital
 *.french-stream.digital
 *.frenchstream.digital
-*.hdfilme.digital
 *.hdmovie2.digital
 *.hdmovies4u.digital
 *.himovies.digital
@@ -21103,6 +21101,7 @@
 *.yt1s.is
 *.ytmp4.is
 *.zlibrary.is
+*.5movierulz.ist
 *.bollyflix.ist
 *.lordfilm.ist
 *.mkvcinemas.ist
@@ -21447,8 +21446,6 @@
 *.lookmovie2tv.lat
 *.lord-lordfilm.lat
 *.lordfilm-0-9.lat
-*.lordfilm-0-lf.lat
-*.lordfilm-05.lat
 *.lordfilm-0f-r.lat
 *.lordfilm-0l-b.lat
 *.lordfilm-0py.lat
@@ -21528,7 +21525,6 @@
 *.lordfilm-kino-508.lat
 *.lordfilm-kino2026.lat
 *.lordfilm-kq27.lat
-*.lordfilm-l-u.lat
 *.lordfilm-late.lat
 *.lordfilm-late1.lat
 *.lordfilm-late2.lat
@@ -32530,6 +32526,7 @@
 *.fano.lv
 *.fat.lv
 *.file.lv
+*.futemax.lv
 *.megfilm.lv
 *.bestfiles.oo.lv
 *.outlaw.lv
@@ -33496,7 +33493,6 @@
 *.zhestokaya-noch-lordfilm.monster
 *.5movierulz.mortgage
 *.vegamovies.mortgage
-*.hdmovie2.moscow
 *.opentracker.lain.moscow
 *.opentracker2.lain.moscow
 *.123movies.motorcycles
@@ -34306,6 +34302,7 @@
 *.emu-land.net
 *.torrents.emu-russia.net
 *.emulatorgames.net
+*.engbookspdf.net
 *.ayu-tracker.enlist-a-distro.net
 *.envasion.net
 *.enxf.net
@@ -34554,6 +34551,7 @@
 *.isrbx.net
 *.itorrents-games.net
 *.itorrents-igruha.net
+*.javccdd.net
 *.jkanime.net
 *.jogostorrentbr1.net
 *.jokerlivestream.net
@@ -35278,6 +35276,7 @@
 *.torrentkitty.net
 *.torrentline.net
 *.torrentmac.net
+*.torrentmafya.net
 *.torrentmax.net
 *.torrentmovies.net
 *.torrentoyun.net
@@ -36151,7 +36150,6 @@
 *.animecardsportal.online
 *.animefillerorder.online
 *.animekisa.online
-*.animerist.online
 *.animevia.online
 *.animevilla.online
 *.apksoap2day.online
@@ -36998,6 +36996,7 @@
 *.pre.corrupt-net.org
 *.trace.corrupt-net.org
 *.cotapers.org
+*.cpturbo.org
 *.crackdb.org
 *.cracked-games.org
 *.crackedpc.org
@@ -55953,7 +55952,6 @@
 *.freeebies.site
 *.freemovies123.site
 *.freemoviesstreaming.site
-*.freenhlstream.site
 *.freetvsportshd.site
 *.frembed.site
 *.french-streaming.site
@@ -56959,7 +56957,6 @@
 *.warezgaming.stream
 *.xalaflixtv.stream
 *.yoursports.stream
-*.filmoflix.studio
 *.flemmix.studio
 *.futemax.studio
 *.hdmovie2.studio
@@ -58754,7 +58751,6 @@
 *.lordfilmpulled.top
 *.lordfilmqrx.top
 *.lordfilmqtx.top
-*.lordfilmquotes.top
 *.lordfilmraindrop.top
 *.lordfilmramka.top
 *.lordfilmravnina.top

@@ -118296,7 +118296,6 @@
 *.freshproxylist.us
 *.funask.us
 *.fuxx.us
-*.fwb4me.us
 *.g3t.us
 *.gate0.us
 *.gate1.us

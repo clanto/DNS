@@ -146,6 +146,7 @@
 *.irrelevant.cc
 *.bt.luoo.cc
 *.maxfong.cc
+*.nl-nod2.mineweb.cc
 *.dns.mytest.cc
 *.dns.niccoli.cc
 *.dns.nonomi.cc
@@ -2103,8 +2104,6 @@
 *.us-dal-w-p-1.nashkan.net
 *.us-hil-w-f-1.nashkan.net
 *.us-hil-w-p-1.nashkan.net
-*.us-nyc-w-f-1.nashkan.net
-*.us-nyc-w-p-1.nashkan.net
 *.us-saj-w-f-1.nashkan.net
 *.us-saj-w-p-1.nashkan.net
 *.dns.netrve.net
