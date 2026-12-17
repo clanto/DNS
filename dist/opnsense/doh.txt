@@ -433,6 +433,7 @@ at.pzhg.me
 atelier.alica.idv.tw
 atl01.dnscry.pt
 atlantic.dyn1.de
+atris.cyou
 atsilva.link
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
@@ -548,6 +549,7 @@ cluster-0.gac.edu
 cluster-1.gac.edu
 cober-sky.pro
 coe01.dnscry.pt
+color.mine.bz
 com.you-seen.fr
 common.dot.dns.yandex.net
 comss.ru
@@ -613,7 +615,6 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
-deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1713,7 +1714,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -2186,7 +2186,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2203,6 +2202,7 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
+lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2480,7 +2480,6 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
-pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net

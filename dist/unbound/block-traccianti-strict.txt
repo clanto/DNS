@@ -14894,6 +14894,7 @@
 *.horizon-track.globo.com
 *.tags.globo.com
 *.debjpy.globoshoes.com
+*.gmn.gloo.com
 *.gloomyseason.com
 *.share.glorify-app.com
 *.test-share.glorify-app.com
@@ -16210,6 +16211,7 @@
 *.marketing.iansresearch.com
 *.marketing.ianywhere.com
 *.marketing.iar.com
+*.analytics.iatitools.com
 *.info.iatspayments.com
 *.info.ibamolecular.com
 *.install.ibeor.com

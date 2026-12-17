@@ -31291,7 +31291,6 @@
 ||sieduc.digital^
 ||lnk.direct^
 ||sub.direct^
-||tinyurl.direct^
 ||urls.direct^
 ||brandedstoragereview.directory^
 ||directorytechstoragepoint.directory^
@@ -78866,7 +78865,6 @@
 ||bprl.site^
 ||chocobo.site^
 ||duitwow.site^
-||earnshort.site^
 ||easyurl.site^
 ||elx.site^
 ||empukjeru.site^

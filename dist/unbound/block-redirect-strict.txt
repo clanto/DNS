@@ -63126,7 +63126,6 @@
 *.surl.li
 *.tdrive.li
 *.ter.li
-*.webi.li
 *.wec.li
 *.xpr.li
 *.zdrive.li
@@ -109723,7 +109722,6 @@
 *.internetsurfing.top
 *.ipadly.top
 *.irop.top
-*.itdmusic.top
 *.kalinax.top
 *.kapour.top
 *.kenyte.top
