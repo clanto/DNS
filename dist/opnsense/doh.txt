@@ -893,7 +893,6 @@ dns.dzkji.cn
 dns.easyhns.com
 dns.echpochmak-club.ru
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edgeworkssystems.ca
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -975,7 +974,6 @@ dns.grinevich.eu
 dns.groupesaintmichel.fr
 dns.grqu.de
 dns.guard.io
-dns.guardmydns.com
 dns.gupthabrothers.in
 dns.gussguss.ovh
 dns.gutwe.in
@@ -1195,6 +1193,7 @@ dns.nbivan.es
 dns.neeb.it
 dns.neilzone.co.uk
 dns.netraptor.com.au
+dns.netvpn.net
 dns.neubsi.at
 dns.nextdns.io
 dns.nguyendn.com
@@ -1712,6 +1711,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1759,8 +1759,6 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2241,6 +2239,7 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2746,7 +2745,6 @@ ssytnik.de
 standard.mask.ad
 steering.nextdns.io
 stella.clae.net
-sterlingharris.com
 sto01.dnscry.pt
 sto02.dnscry.pt
 stratus.bugz.fr
@@ -2775,7 +2773,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
