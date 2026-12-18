@@ -1351,6 +1351,7 @@
 ||douglas.mebrak.fr^
 ||dns.mestdag.fr^
 ||guard.miracloud.fr^
+||blockerads.multimediaconcept.fr^
 ||pdns1.n00b.fr^
 ||doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr^
 ||dns.octoworld.fr^

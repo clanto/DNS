@@ -8734,6 +8734,7 @@
 *.advisors.beaconfinserv.com
 *.dev-share.beaconlearningapp.com
 *.share.beaconlearningapp.com
+*.beamboons.com
 *.beamvolcano.com
 *.beancontrol.com
 *.beandelight.com
@@ -9096,6 +9097,7 @@
 *.omnit.blinkfitness.com
 *.somnit.blinkfitness.com
 *.blisscalendar.com
+*.blissfulbackyard.com
 *.blissfulcrescendo.com
 *.blissfullagoon.com
 *.luaqlg.blissy.com
@@ -10680,6 +10682,7 @@
 *.info.cloudsteer.com
 *.a8cv.cloudthome.com
 *.www.cloudtracer101.com
+*.clovehall.com
 *.cloverkeys.com
 *.app.clovia.com
 *.emailer45.clovinfo.com
@@ -38590,6 +38593,7 @@
 *.marketing.forte.net
 *.fpjscdn.net
 *.smetrics.freeplus-global.net
+*.freshoutlook.net
 *.corporate.frontierconsul.net
 *.fuelfever.net
 *.t.fullres.net
