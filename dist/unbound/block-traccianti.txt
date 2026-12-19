@@ -10572,6 +10572,7 @@
 *.str2-bbyca-track.bestbuy.com
 *.str2-fsca-track.bestbuy.com
 *.tmx.bestbuy.com
+*.bestcaradvice.com
 *.news.bestcompaniesgroup.com
 *.bestcrongreenfunnel.com
 *.smetrics.bestegg.com
@@ -14334,6 +14335,7 @@
 *.ssc.darivoa.com
 *.darkartsyoga.com
 *.darkhorseanalytics.com
+*.darkmeteor.com
 *.trk.darkreading.com
 *.darktrace.com
 *.info.darnelgroup.com
