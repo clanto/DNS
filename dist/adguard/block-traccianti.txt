@@ -9217,6 +9217,7 @@
 ||communicate.apcerls.com^
 ||www.ape78cn2.com^
 ||smetrics.apellis.com^
+||apeorganics.com^
 ||apester.com^
 ||email.apexauctions.com^
 ||apexclix.com^
@@ -11479,6 +11480,7 @@
 ||brownboxgroup.com^
 ||browndogmanor.com^
 ||browse4you.com^
+||browsecasts.com^
 ||browser-intake-ap1-datadoghq.com^
 ||browser-intake-datadoghq.com^
 ||browser-intake-ddog-gov.com^
@@ -14756,6 +14758,7 @@
 ||detailedglue.com^
 ||detailedgovernment.com^
 ||detailedkitten.com^
+||detailmgr.com^
 ||secure.details24group.com^
 ||www.detailsinspiration-data.com^
 ||secure.detailsinventivegroup.com^
@@ -40986,6 +40989,7 @@
 ||marketing.valv.com^
 ||sadbmetrics.vamosacorrer.com^
 ||mdws.vancity.com^
+||vandorise.com^
 ||qygxrh.vandykes.com^
 ||secure.vane3alga.com^
 ||www.vane3alga.com^
@@ -42713,8 +42717,10 @@
 ||marketing.wsandco.com^
 ||axp.wsav.com^
 ||mdws.wscu.com^
+||wsd5sn5p.com^
 ||smetrics.wsib2b.com^
 ||oms.wsj.com^
+||wslqob32asi.com^
 ||axp.wspa.com^
 ||info.wsplanadvisor.com^
 ||app.wsucougars.com^
@@ -53686,7 +53692,6 @@
 ||ciszhp.finanzfrage.net^
 ||utiq.finanzfrage.net^
 ||find-ip.net^
-||findfiles.net^
 ||www.finger-info.net^
 ||a8clk.firadis.net^
 ||ytbnvm.firadis.net^

@@ -1555,6 +1555,7 @@
 ||gostreameast.biz^
 ||guardaserie.biz^
 ||guardaseriex.biz^
+||hbo-serials-lordfilm.biz^
 ||hdfilmizle.biz^
 ||hdfilms.biz^
 ||hdfilmy.biz^
@@ -7724,6 +7725,7 @@
 ||guarda-serie.click^
 ||guardaserie01.click^
 ||guardaseriex.click^
+||hbo-serials-lordfilm.click^
 ||hdfilmcehennemi.click^
 ||hdfilmsitesi.click^
 ||hdmovie.click^
@@ -7768,9 +7770,12 @@
 ||lordfilm-turk.click^
 ||lordfilm91.click^
 ||lordfilmactor.click^
+||lordfilmage.click^
 ||lordfilman.click^
 ||lordfilmarc.click^
+||lordfilmarchive.click^
 ||lordfilmaudience.click^
+||lordfilmavenue.click^
 ||lordfilmbend.click^
 ||lordfilmbridge1.click^
 ||lordfilmchannel.click^
@@ -7792,8 +7797,10 @@
 ||lordfilmfm.click^
 ||lordfilmforum.click^
 ||lordfilmgo.click^
+||lordfilmgrab.click^
 ||lordfilmgreat.click^
 ||lordfilmhall.click^
+||lordfilmhall1.click^
 ||lordfilmharmony.click^
 ||lordfilmhonor.click^
 ||lordfilmhour.click^
@@ -7860,7 +7867,10 @@
 ||lordfilmvote.click^
 ||lordfilmwalk.click^
 ||lordfilmwatch.click^
+||lordfilmwave1.click^
+||lordfilmway1.click^
 ||lordfilmwin.click^
+||lordfilmworld.click^
 ||lordfilmxr.click^
 ||lordfilmz.click^
 ||lordfilmzik.click^
@@ -9543,7 +9553,7 @@
 ||bitturk.com^
 ||bkshare.com^
 ||blablastream.com^
-||www.blackbookofim.com^
+||blackbookofim.com^
 ||blackboxrepack.com^
 ||blackboxrepacke.com^
 ||blackcats-games.com^
@@ -13336,7 +13346,6 @@
 ||revdl.com^
 ||rexagames.com^
 ||rexdl.com^
-||reyesdelfutbol.com^
 ||rfulldownload.com^
 ||rgmechanics-games.com^
 ||rjseries.com^
@@ -13509,7 +13518,6 @@
 ||shortstagex.com^
 ||shorturl.com^
 ||showtimebd.com^
-||shrek-lordfilm.com^
 ||shushiyigou.com^
 ||siambit.com^
 ||siambt.com^
@@ -14933,6 +14941,7 @@
 ||vegamoviesu.com^
 ||vegamoviesyt.com^
 ||vegamoviesz.com^
+||vegamovles.com^
 ||vegasdpa.com^
 ||veidtr.com^
 ||veoble.com^
@@ -15028,7 +15037,6 @@
 ||warez-start.com^
 ||warez-world.com^
 ||wareza-shop.com^
-||warezabi.com^
 ||warezaccess.com^
 ||warezarchive.com^
 ||warezator.com^
@@ -15076,6 +15084,7 @@
 ||warezshares.com^
 ||warezstore.com^
 ||warezstudio.com^
+||wareztechnology.com^
 ||warezter.com^
 ||wareztorrent.com^
 ||wareztr.com^
@@ -17537,6 +17546,7 @@
 ||lookmovie.forum^
 ||lordfilm.forum^
 ||lordfilmhigh.forum^
+||lordfilmz.forum^
 ||megakino32.forum^
 ||motchill.forum^
 ||movierulz.forum^
@@ -22059,7 +22069,6 @@
 ||lordfilm7zq.lat^
 ||lordfilm80hd.lat^
 ||lordfilm86r.lat^
-||lordfilm889.lat^
 ||lordfilm8re.lat^
 ||lordfilm8t.lat^
 ||lordfilm90d.lat^
@@ -32988,6 +32997,7 @@
 ||fmoviesz.me^
 ||franime.me^
 ||freecoursesonline.me^
+||freezlib.me^
 ||french-stream.me^
 ||frenchstreaming.me^
 ||gdekino.me^
@@ -34106,6 +34116,7 @@
 ||sdmoviespoint.my^
 ||series-flixhd.my^
 ||seriesflix.my^
+||showtime-serials-lordfilm.my^
 ||soap2day-hd.my^
 ||soap2day-to.my^
 ||soap2dayc.my^
@@ -35566,7 +35577,6 @@
 ||toonova.net^
 ||topeuropix.net^
 ||topfilmeonline.net^
-||topgmovies.net^
 ||torentcrestin.net^
 ||torfinder.net^
 ||torlab.net^
@@ -39370,6 +39380,7 @@
 ||ytsauto.pro^
 ||z-library.pro^
 ||yomovies.productions^
+||dontorrent.prof^
 ||flemmix.prof^
 ||mkvcinemas.prof^
 ||streamingcommunity.prof^
@@ -56478,7 +56489,6 @@
 ||juraganfilm.site^
 ||juraganfilm-lk21-rebahin-idlix.site^
 ||katmoviehd.site^
-||katmovieshd.site^
 ||kinox.site^
 ||kinoxen.site^
 ||kissimge1.site^
@@ -60417,6 +60427,7 @@
 ||vegamovies.tv^
 ||velocinator.tv^
 ||vernaruto.tv^
+||verpelisonline.tv^
 ||viafnatt.tv^
 ||viark.tv^
 ||vidnow.tv^
@@ -62977,6 +62988,7 @@
 ||harry-potterr-lordfilm.xyz^
 ||hauntanime.xyz^
 ||hawkanime.xyz^
+||hbo-serials-lordfilm.xyz^
 ||hd-moves.xyz^
 ||hd4.xyz^
 ||hdfilmcehennemiapk.xyz^
@@ -63137,7 +63149,6 @@
 ||lordfilm-smotret.xyz^
 ||lordfilm-tv.xyz^
 ||lordfilm2024.xyz^
-||lordfilm299.xyz^
 ||lordfilm433r.xyz^
 ||lordfilm545.xyz^
 ||lordfilm557.xyz^

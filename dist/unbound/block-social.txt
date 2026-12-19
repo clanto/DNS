@@ -21,6 +21,7 @@
 *.social.mindplex.ai
 *.social.satyrn.ai
 *.bere.al
+*.r.genit.al
 *.lazysoci.al
 *.mastodo.neoliber.al
 *.rect.al
@@ -165,6 +166,7 @@
 *.social.lom.audio
 *.weird.autos
 *.catboy.baby
+*.reddit.baby
 *.alive.bar
 *.fru.bar
 *.hades.bar
@@ -331,6 +333,7 @@
 *.micro.mkp.ca
 *.hub.mmn.ca
 *.mstdn.ca
+*.lr.n8pjl.ca
 *.write.naln1.ca
 *.nitter.ca
 *.o3o.ca
@@ -428,6 +431,7 @@
 *.realbitcoin.cash
 *.is.acute.cat
 *.shrimp.acute.cat
+*.rl.bloat.cat
 *.blob.cat
 *.misskey.canpavon.cat
 *.masto.casually.cat
@@ -473,6 +477,7 @@
 *.key.ha72ki.cc
 *.kwkz.ha72ki.cc
 *.social.hastily.cc
+*.redlib.hbubli.cc
 *.sugarplanet.hotoast.cc
 *.hub.houseplants.cc
 *.joyreactor.cc
@@ -487,6 +492,7 @@
 *.occm.cc
 *.misskey.ogamen.cc
 *.social.onnenai.cc
+*.redlib.orangenet.cc
 *.misskey.oshiire.cc
 *.reactor.cc
 *.l.roofo.cc
@@ -497,10 +503,13 @@
 *.mi.soda-w-luna.cc
 *.somerpluvo.cc
 *.social.stephenson.cc
+*.libreddit.strongthany.cc
 *.a.sukazyo.cc
 *.tickler.cc
 *.misskey.truetone.cc
 *.fedi.turbofish.cc
+*.lr.vern.cc
+*.td.vern.cc
 *.vk.cc
 *.nitter.xitter.cc
 *.agi.cd
@@ -531,6 +540,7 @@
 *.mstdn.ch
 *.peertube.ch
 *.nitter.perennialte.ch
+*.redlib.perennialte.ch
 *.pinterest.ch
 *.pixelfed.ch
 *.social.pyme.ch
@@ -601,6 +611,7 @@
 *.pixelfed.cl
 *.pl.slash.cl
 *.toots.cl
+*.red.arancia.click
 *.clockcrock.click
 *.m.eskey.click
 *.inari.click
@@ -836,6 +847,7 @@
 *.nitter.klinger.codes
 *.ne.codes
 *.signs.codes
+*.libreddit.spike.codes
 *.mastodon.swee.codes
 *.tube.swee.codes
 *.tea.codes
@@ -844,6 +856,7 @@
 *.nya.coffee
 *.plantsand.coffee
 *.nitter.private.coffee
+*.redlib.private.coffee
 *.social.cologne
 *.00wd00.com
 *.social.0x705h.com
@@ -1014,6 +1027,7 @@
 *.mastodon.castlemistsoftware.com
 *.catcatnya.com
 *.nitter.catsarch.com
+*.redlib.catsarch.com
 *.moist.catsweat.com
 *.mastodon.catwuschel.com
 *.mastodon.ccqjv.com
@@ -1089,6 +1103,7 @@
 *.social.dalostdog.com
 *.social.danmorgandesigns.com
 *.lemmy.darkcanvas.com
+*.r.darrennathanael.com
 *.darticulate.com
 *.social.datasolace.com
 *.social.dawgsec.com
@@ -1563,6 +1578,7 @@
 *.ibbtown.com
 *.ibytedtos.com
 *.ibyteimg.com
+*.reddit.idevicehacked.com
 *.iesdouyin.com
 *.igsonar.com
 *.lemmy.ill13.com
@@ -1702,6 +1718,7 @@
 *.pstatp.com.w.kunlunpi.com
 *.tiktokcdn.com.w.kunlunsl.com
 *.kusso-yotta.com
+*.libreddit.kylrth.com
 *.misskey.kyoupro.com
 *.masto.labrafox.com
 *.peertube.lagbag.com
@@ -1726,6 +1743,7 @@
 *.mastodon.libresilicon.com
 *.licdn.com
 *.light-novels-fr.com
+*.lightbrd.com
 *.like-video.com
 *.likeevideo.com
 *.lilymagic.com
@@ -1861,6 +1879,7 @@
 *.nittere.com
 *.nitterhousemasonry.com
 *.nitternatter.com
+*.teddit.no-logs.com
 *.noagendasocial.com
 *.nochudsnomasters.com
 *.nodotsam.com
@@ -1905,11 +1924,13 @@
 *.opensimsocial.com
 *.openupzone.com
 *.lemmy.openvuture.com
+*.i.opnxng.com
 *.oreeke.com
 *.www.osiyuk.com
 *.otadon.com
 *.mastodon.otherworldsink.com
 *.video.otiswhitaker.com
+*.libreddit.oxymagnesium.com
 *.masto.p-nintendo.com
 *.panafricanfutures.com
 *.panic.com
@@ -1938,6 +1959,8 @@
 *.posskey.com
 *.poyusbuddy.com
 *.nitter.privacyredirect.com
+*.redlib.privacyredirect.com
+*.redlib.privadency.com
 *.mastodon.promisepending.com
 *.pronounmail.com
 *.prorocketeers.com
@@ -1952,6 +1975,7 @@
 *.quora.com
 *.qwice.com
 *.nitter.r4fo.com
+*.redlib.r4fo.com
 *.social.radiofg.com
 *.raggedfeathers.com
 *.rassilni.com
@@ -1968,6 +1992,7 @@
 *.reddthat.com
 *.mastodon.redgarterclub.com
 *.redkix.com
+*.redlib.com
 *.redrosewriter.com
 *.friends-g1.reins-no-misskey.com
 *.mastodon.replacementhipster.com
@@ -1983,6 +2008,7 @@
 *.social.rkowl.com
 *.lemmy.rochegmr.com
 *.books.rollnotice.com
+*.rl.rootdo.com
 *.mastodon.rosenberg-watt.com
 *.mastodon.rosiesocosy.com
 *.rosiesosocial.com
@@ -1992,6 +2018,7 @@
 *.lemmy.russellmathew.com
 *.rustedneuron.com
 *.pages.sadmansk.com
+*.safereddit.com
 *.social.sailorpunisher.com
 *.mastodon.samfira.com
 *.blog.samsterby.com
@@ -2010,6 +2037,7 @@
 *.semisskey.com
 *.serrebiradio.com
 *.mastodon.sethb.com
+*.teddit.sethforprivacy.com
 *.lemmy.sgfault.com
 *.i.sgnssdk.com
 *.sgpstatp.com
@@ -2097,7 +2125,9 @@
 *.toot.thoughtworks.com
 *.threads.com
 *.tiddyhonkers.com
+*.libreddit.tiekoetter.com
 *.nitter.tiekoetter.com
+*.redlib.tiekoetter.com
 *.tiktok.com
 *.tiktokcdn.com
 *.tiktokcdn-eu.com
@@ -2393,6 +2423,8 @@
 *.343max.de
 *.friendica.a-zwenkau.de
 *.video.abraum.de
+*.reddit.adminforge.de
+*.teddit.adminforge.de
 *.psst.al0.de
 *.hub.alangraham.de
 *.dreiecksnebel.alex-detsch.de
@@ -2436,6 +2468,8 @@
 *.social.cisnt.de
 *.social.colectif.de
 *.mst-staging.collocall.de
+*.libreddit.privacy.com.de
+*.redlib.privacy.com.de
 *.social.computertruhe.de
 *.ls-freunde.d-empires.de
 *.pub.dakloifarwa.de
@@ -2496,6 +2530,7 @@
 *.social.g33ky.de
 *.gehirneimer.de
 *.blog.gerontopilot.de
+*.teddit.ggc-project.de
 *.mastodon.ghostdub.de
 *.tube.gi-it.de
 *.social.glisco.de
@@ -2578,6 +2613,7 @@
 *.musktodon.de
 *.mstdn.myifn.de
 *.nerdculture.de
+*.reddit.nerdvpn.de
 *.peertube.netzbegruenung.de
 *.netzkms.de
 *.nightcord.de
@@ -2585,6 +2621,7 @@
 *.toot.nimantu.de
 *.bookwyrm.nimbus-moreti.de
 *.social.niyawe.de
+*.redlib.nornic.de
 *.lemmy.nrdblg.de
 *.lemmy.nube-gran.de
 *.social.obeygravity.de
@@ -2641,6 +2678,7 @@
 *.social.skewed.de
 *.hub.skoddie.de
 *.mastodon.slg-aachen.de
+*.reddit.smnz.de
 *.video.software-fuer-engagierte.de
 *.pixel.sp-codes.de
 *.social.sp-codes.de
@@ -2696,6 +2734,7 @@
 *.xn--ratatskr-r4a.de
 *.troet.yavin3.de
 *.zerschnurrt.de
+*.redlib.privacy.deals
 *.discord.design
 *.facebook.design
 *.mastodon.design
@@ -2703,6 +2742,7 @@
 *.satotsuki.design
 *.vk.design
 *.10base2.dev
+*.redlib.4o1x5.dev
 *.60228.dev
 *.p1.a9z.dev
 *.social.afontaine.dev
@@ -2723,6 +2763,7 @@
 *.clanna.dev
 *.codejournal.dev
 *.lemmy.ctrlq.dev
+*.libreddit.diffraction.dev
 *.discord.dev
 *.social.doma.dev
 *.mastodon.dragoncave.dev
@@ -2731,6 +2772,8 @@
 *.ice.finnley.dev
 *.flow.dev
 *.nitter.fpetros.dev
+*.lr.ggtyler.dev
+*.r.ggtyler.dev
 *.gochisou.dev
 *.mi.growthers.dev
 *.mastodon.gxvwb.dev
@@ -2744,6 +2787,7 @@
 *.jiskey.dev
 *.forum.jmklab.dev
 *.s.ktsn.dev
+*.libreddit.kutay.dev
 *.kutsuya.dev
 *.mastodon.kyrus.dev
 *.social.lfx.dev
@@ -2776,6 +2820,7 @@
 *.mi.rerac.dev
 *.rtsn.dev
 *.peertube.sarg.dev
+*.redlib.seasi.dev
 *.social.sgf.dev
 *.mastodon.shbbl.dev
 *.social.ssbx.dev
@@ -2794,7 +2839,9 @@
 *.mi.tsukuba.dev
 *.misskey.typeling1578.dev
 *.ms.uiro.dev
+*.reddit.utsav2.dev
 *.social.external.vdbservices.dev
+*.redlib.vimmer.dev
 *.social.vlhl.dev
 *.mi.w477.dev
 *.misskey.walnuts.dev
@@ -2915,10 +2962,13 @@
 *.social.anjara.eu
 *.tube.anjara.eu
 *.fedi.ars-cotidiana.eu
+*.lr.artemislena.eu
+*.red.artemislena.eu
 *.xn--les-pluchures-de-claude-ecc.bernigaud.eu
 *.boitam.eu
 *.spolu.bucek.eu
 *.downonthestreet.eu
+*.redlib.einfachzocken.eu
 *.espertubo.eu
 *.curia.social-network.europa.eu
 *.ec.social-network.europa.eu
@@ -2926,7 +2976,9 @@
 *.social.fade-to-black.eu
 *.owo.ff15.eu
 *.fotofestival.eu
+*.libreddit.freedit.eu
 *.nitter.freedit.eu
+*.redlib.freedit.eu
 *.mastodon.friendnet.eu
 *.peertube.gegeweb.eu
 *.toot.gnous.eu
@@ -2957,6 +3009,7 @@
 *.publish.ministryofinternet.eu
 *.mond-basis.eu
 *.social.mootech.eu
+*.teddit.namazso.eu
 *.mastodon.nekohell.eu
 *.social.netdynamics.eu
 *.hub.netzgemeinde.eu
@@ -3024,7 +3077,6 @@
 *.mastodon.grey.fail
 *.toot.shortbus.fail
 *.sacred.harpy.faith
-*.sect.sunbutt.faith
 *.alleysmith.family
 *.amigos.family
 *.anarres.family
@@ -3047,6 +3099,7 @@
 *.video.hacklab.fi
 *.hacks.fi
 *.mastodontti.fi
+*.libreddit.mha.fi
 *.misskey.nwps.fi
 *.live.oldskool.fi
 *.piipitin.fi
@@ -3081,6 +3134,7 @@
 *.comms.gsd.foundation
 *.joj.foundation
 *.nitter.mie.foundation
+*.redlib.mie.foundation
 *.toot.foundation
 *.yakumo.foundation
 *.nitter.42l.fr
@@ -3270,6 +3324,7 @@
 *.mk.precure.fun
 *.puz.fun
 *.wug.fun
+*.teddit.xbdm.fun
 *.catsocial.fyi
 *.ffa.fyi
 *.pixelfed.gostop.fyi
@@ -3280,6 +3335,7 @@
 *.im.stella.fyi
 *.lemmy.transrights.fyi
 *.lemmy.usuck.fyi
+*.r.walkx.fyi
 *.animalesenfu.ga
 *.amarinha.gal
 *.foros.fediverso.gal
@@ -3354,11 +3410,14 @@
 *.golt.gg
 *.m.kawaii.gg
 *.misskey.gg
+*.r.naa.gg
 *.wolfdo.gg
 *.discord.gift
 *.discord.gifts
 *.yuri.doll.gl
 *.gnu.gl
+*.libreddit.domain.glass
+*.teddit.domain.glass
 *.climatejustice.global
 *.demtech.global
 *.social.dog-s.global
@@ -3444,6 +3503,7 @@
 *.tube.grin.hu
 *.write.grin.hu
 *.hub.hubzilla.hu
+*.libreddit.hu
 *.mastodon.magex.hu
 *.pinterest.hu
 *.social.wiredancer.hu
@@ -3457,6 +3517,7 @@
 *.gensousakuya.icu
 *.hashi.icu
 *.kongwoo.icu
+*.libreddit.lunar.icu
 *.mi2.icu
 *.blogs.oicn.icu
 *.pharmacy.puppygirl.icu
@@ -3470,6 +3531,7 @@
 *.mastodon.co.id
 *.dotgr.id
 *.fairy.id
+*.reddit.invak.id
 *.lemdro.id
 *.mk.luxic.my.id
 *.pinterest.id
@@ -3505,6 +3567,7 @@
 *.pl.ugh.im
 *.media.zat.im
 *.zmi.im
+*.rl.blitzw.in
 *.im.ckyl.in
 *.pinterest.co.in
 *.truthsocial.co.in
@@ -3679,9 +3742,11 @@
 *.lemmy.onlylans.io
 *.patchwork.io
 *.pisskey.io
+*.teddit.privacytools.io
 *.mastodon.projetretro.io
 *.proto7.io
 *.redsnake.io
+*.reddit.rtrace.io
 *.thebean.ruds.io
 *.video.sadmin.io
 *.lmy.sagf.io
@@ -3706,6 +3771,8 @@
 *.blog.entropie.is
 *.tube.flokinet.is
 *.lm.inu.is
+*.snoo.ioens.is
+*.redlib.linuxenby.is
 *.pixelis.luisa.is
 *.media.nsh.is
 *.social.oc.is
@@ -3992,9 +4059,11 @@
 *.asso.lgbt
 *.fluff.avery.lgbt
 *.bark.lgbt
+*.rl.citw.lgbt
 *.frogs.lgbt
 *.gamedev.lgbt
 *.greifswald.lgbt
+*.redlib.mint.lgbt
 *.social.nebula.lgbt
 *.pix.lgbt
 *.tech.lgbt
@@ -4081,6 +4150,7 @@
 *.pull-hls-w16-va01.tiktokcdn.com.localdomain
 *.log16-applog-useast5.us.tiktokv.com.localdomain
 *.social.bkd.lol
+*.redlib.bunk.lol
 *.masto.cazzo.lol
 *.cyberpunk.lol
 *.darkestalleygang.lol
@@ -4100,6 +4170,7 @@
 *.nyan.lol
 *.ngl.ergastylia.omg.lol
 *.pfft.lol
+*.reddit.lol
 *.skvip.lol
 *.social.lol
 *.social.szp.lol
@@ -4131,6 +4202,8 @@
 *.lou.lt
 *.mast.lt
 *.pixelfed.lt
+*.libreddit.projectsegfau.lt
+*.teddit.projectsegfau.lt
 *.sutemos.lt
 *.wtf.lt
 *.anda.lu
@@ -4169,12 +4242,15 @@
 *.allav.me
 *.avone.me
 *.b612.me
+*.redlib.baczek.me
 *.baram.me
 *.bluenoser.me
 *.bookwyr.me
 *.misskey.bootjp.me
 *.brotkru.me
 *.toot.brsu.me
+*.libreddit.bus-hit.me
+*.teddit.bus-hit.me
 *.bluefin.catcri.me
 *.catlogic.me
 *.chunkers.me
@@ -4235,6 +4311,7 @@
 *.fedi.miawgogo.me
 *.mimiclem.me
 *.nitter.miningtcup.me
+*.redlib.miningtcup.me
 *.mjob.me
 *.mycdn.me
 *.mastodon.my-ant.myds.me
@@ -4273,6 +4350,8 @@
 *.mstdn.poyo.me
 *.punct.me
 *.hive.qratedspace.me
+*.redlib.blueberry.reallyaweso.me
+*.redlib.reallyaweso.me
 *.rstats.me
 *.lemmy.sador.me
 *.lemmy.scam-mail.me
@@ -4406,6 +4485,7 @@
 *.pixelfed.moe
 *.pixels.moe
 *.planet.moe
+*.lr.ptr.moe
 *.m.pupu.moe
 *.i.qwp.moe
 *.fedi.raccoonden.moe
@@ -4608,6 +4688,7 @@
 *.bytedns.net
 *.byteheaven.net
 *.byteoversea.net
+*.redlib.cakez.net
 *.misskey.caligula-sea.net
 *.social.caparazondigital.net
 *.meme.cat-fish.net
@@ -4844,6 +4925,7 @@
 *.mastodon.hopbox.net
 *.l.hostux.net
 *.lemmy.hostux.net
+*.teddit.hostux.net
 *.houshindai.net
 *.hubns.net
 *.hunterlife.net
@@ -4859,6 +4941,7 @@
 *.impreg.net
 *.terra.incognita.net
 *.mastodon.incognitus.net
+*.redlib.incogniweb.net
 *.blog.information-superhighway.net
 *.instafops.net
 *.instagram-press.net
@@ -4902,6 +4985,7 @@
 *.kuboneka.net
 *.kufeldt.net
 *.mstdn.kurame.net
+*.redlib.kuuro.net
 *.pleroma.kwe-private.net
 *.e21.kyent.net
 *.kyspace.net
@@ -4978,6 +5062,7 @@
 *.my0.net
 *.mk.mzww.net
 *.peertube.nadeko.net
+*.redlib.nadeko.net
 *.lemmy.nanatay.net
 *.post.naskya.net
 *.nbabot.net
@@ -4988,6 +5073,7 @@
 *.mastodon.nether.net
 *.mastodon.nicochristmann.net
 *.misskey.nicovrc.net
+*.nitter.net
 *.nonexiste.net
 *.nitter.noodlemaps.net
 *.social.noparking.net
@@ -5055,6 +5141,7 @@
 *.plustodon.net
 *.pobierz.net
 *.pravdasocial.net
+*.libreddit.privacydev.net
 *.process-one.net
 *.procrastodon.net
 *.procydon.net
@@ -5160,6 +5247,7 @@
 *.blog.tattiebogle.net
 *.teapawt.net
 *.techfieldday.net
+*.teddit.net
 *.mastodon.tejat.net
 *.video.telemillevaches.net
 *.mastodon.tetaneutral.net
@@ -5178,6 +5266,7 @@
 *.misskey.tiff-38.net
 *.tiksi.net
 *.tiktokcdn-eu.net
+*.teddit.tinfoil-hat.net
 *.toasskey.net
 *.misskey.tobitti.net
 *.m.toutiaocdn.net
@@ -5251,6 +5340,7 @@
 *.next.yncrypt.net
 *.post.yourein.net
 *.yumesuki.net
+*.redlib.zanity.net
 *.zanqa.net
 *.social.zclan.net
 *.mastodon.zergy.net
@@ -5269,10 +5359,12 @@
 *.lily.network
 *.muri.network
 *.nitter.nohost.network
+*.redlib.nohost.network
 *.nyan.network
 *.opensource.network
 *.lemmy.pootis.network
 *.mk.shrimpia.network
+*.t.sneed.network
 *.sociale.network
 *.mstdn.starnix.network
 *.pl.starnix.network
@@ -5311,6 +5403,7 @@
 *.games.ngo
 *.blog.kahvi.ninja
 *.ostatni.ninja
+*.teddit.rawbit.ninja
 *.pixel.rights.ninja
 *.social.rights.ninja
 *.videos.rights.ninja
@@ -5381,6 +5474,7 @@
 *.social.woefdram.nl
 *.mastodon.woosting.nl
 *.tube.xrtv.nl
+*.teddit.zaggy.nl
 *.zegheteens.nl
 *.zijber.nl
 *.books.babb.no
@@ -5388,6 +5482,7 @@
 *.pixelfed.babb.no
 *.mastodon.bahia.no
 *.deff.no
+*.redlib.discard.no
 *.fribygda.no
 *.glan.no
 *.i1.no
@@ -5444,6 +5539,7 @@
 *.geostationary.orbiting.observer
 *.discuss.voxpop.observer
 *.nitter.8633.one
+*.lr.aeong.one
 *.beepboop.one
 *.bolha.one
 *.bologna.one
@@ -5454,6 +5550,8 @@
 *.mastodon.fivest.one
 *.tube.fsx.one
 *.hns.one
+*.nitter.kareem.one
+*.redlib.kareem.one
 *.mi.kyanos.one
 *.larkspur.one
 *.social.librem.one
@@ -5544,6 +5642,7 @@
 *.mastodon.ozioso.online
 *.patriot.online
 *.social.pearqueendom.online
+*.lr.quitaxd.online
 *.radbloxia.online
 *.retrochat.online
 *.rpvortex.online
@@ -5609,6 +5708,7 @@
 *.s.basspistol.org
 *.v.basspistol.org
 *.batyrbloc.org
+*.redlib.bdamokos.org
 *.social.beachcom.org
 *.bear-den.org
 *.beehaw.org
@@ -5626,6 +5726,7 @@
 *.brinjal.org
 *.byted.org
 *.social.caa-ins.org
+*.libreddit.cachyos.org
 *.camaapp.camfed.org
 *.pixelfed.canniffe.org
 *.mastodon.cemea.org
@@ -5701,6 +5802,7 @@
 *.chirp.enworld.org
 *.partners.eqtube.org
 *.kiwi.soda.jp.eu.org
+*.libreddit.eu.org
 *.shiyi.lu.eu.org
 *.nitter.eu.org
 *.hoihoi.superboi.eu.org
@@ -5768,6 +5870,7 @@
 *.gamingjp.org
 *.mastodon.gardensoul.org
 *.social.garudalinux.org
+*.teddit.garudalinux.org
 *.gearfeed.org
 *.mastodon.geekery.org
 *.tube.gen-europe.org
@@ -5843,6 +5946,7 @@
 *.lemmychan.org
 *.videos.lescommuns.org
 *.libertatia.org
+*.redlib.libregalaxy.org
 *.blog.librescrum.org
 *.friends.librescrum.org
 *.videos.librescrum.org
@@ -5959,6 +6063,8 @@
 *.project-insanity.org
 *.videos.projets-libres.org
 *.peertube.protagio.org
+*.libreddit.pussthecat.org
+*.teddit.pussthecat.org
 *.tube.pustule.org
 *.pyrobot.org
 *.social.python-gsoc.org
@@ -6057,6 +6163,7 @@
 *.lemmy.uninsane.org
 *.mastodon.unknownrealm.org
 *.blog.ut0pia.org
+*.redlib.utilibre.org
 *.utsukta.org
 *.m.v-mem.org
 *.vargar.org
@@ -6073,6 +6180,7 @@
 *.video.windfluechter.org
 *.social.wisepoint.org
 *.wistodon.org
+*.redlib.xn--hackerhhle-kcb.org
 *.mstdn.y-zu.org
 *.misskey.y2e.org
 *.yiny.org
@@ -6108,6 +6216,7 @@
 *.pics.brocolis.party
 *.tutut.delire.party
 *.wf.dranik.party
+*.redlib.ducks.party
 *.hub.homelabindia.party
 *.infinite.party
 *.mastodon.ktachibana.party
@@ -6116,6 +6225,7 @@
 *.mstdn.party
 *.hub.mtf.party
 *.mskey.nekomimi.party
+*.redlib.nezumi.party
 *.peertube.party
 *.poky.party
 *.puntarella.party
@@ -6177,6 +6287,8 @@
 *.retro.pizza
 *.spicycrust.pizza
 *.lemmy.trippy.pizza
+*.libreddit.tux.pizza
+*.redlib.tux.pizza
 *.0x3c.pl
 *.101010.pl
 *.social.chatik.pl
@@ -6267,12 +6379,14 @@
 *.amble.quest
 *.lemmy.beagle.quest
 *.milkiyatelier.quest
+*.redlib.nirn.quest
 *.fedi.pathsecho.quest
 *.vid.pathsecho.quest
 *.hollow.raccoon.quest
 *.tube.raccoon.quest
 *.vex.quest
 *.mastd.racing
+*.teddit.nautolan.racing
 *.puppykitty.racing
 *.lemmy.radio
 *.mastodon.radio
@@ -6283,10 +6397,12 @@
 *.donotsta.re
 *.pl.eragon.re
 *.tube.fede.re
+*.snoo.habedieeh.re
 *.mastodon.hach.re
 *.happytobehe.re
 *.lemmy.imagisphe.re
 *.mastodon.imagisphe.re
+*.redlib.kittywi.re
 *.mastodon.re
 *.social.nah.re
 *.palewi.re
@@ -6315,6 +6431,7 @@
 *.asphodel.rip
 *.belfry.rip
 *.in.coffin.rip
+*.redlib.cow.rip
 *.mastodon.ftp.rip
 *.mk.iwashi.rip
 *.mastodon.rip
@@ -6332,6 +6449,8 @@
 *.feddit.rocks
 *.foxes.rocks
 *.hofra.rocks
+*.libreddit.kavin.rocks
+*.teddit.kavin.rocks
 *.toot.kif.rocks
 *.toot.legacycode.rocks
 *.posting.lolicon.rocks
@@ -6435,6 +6554,7 @@
 *.antisocial.science
 *.mk.catgirlsfor.science
 *.fediverse.science
+*.redlib.matthew.science
 *.mstdn.science
 *.physchem.science
 *.blog.eunach.scot
@@ -6485,6 +6605,7 @@
 *.mastodon.sg
 *.social.bnk.sh
 *.social.catboy.sh
+*.r.darklab.sh
 *.dev-null.sh
 *.eattra.sh
 *.fkft.sh
@@ -6494,8 +6615,10 @@
 *.misskey.kyu.sh
 *.linuxlab.sh
 *.lor.sh
+*.redlib.mask.sh
 *.parenti.sh
 *.fedi.rrr.sh
+*.reddit.simo.sh
 *.verkejo.vulpo.sh
 *.omg.wtf.sh
 *.facebook.shop
@@ -6511,6 +6634,7 @@
 *.kino.kompot.si
 *.lajna.si
 *.video.na-prostem.si
+*.reddit.owo.si
 *.prt.si
 *.toot.si
 *.toot.tux.si
@@ -6532,6 +6656,7 @@
 *.mastodon.louisematic.site
 *.mi.mashiro.site
 *.social.mastodon.site
+*.redlib.minihoot.site
 *.missiletest.site
 *.mstdn-jp.site
 *.misskey.neka.site
@@ -7640,6 +7765,7 @@
 *.mi.ha5hi8.space
 *.hexagon.space
 *.hispagatos.space
+*.teddit.httpjames.space
 *.hydrate.space
 *.hydrocube.space
 *.social.iamforum.space
@@ -7729,6 +7855,7 @@
 *.fedi.fraw.st
 *.hex.st
 *.with.hotoa.st
+*.r.iii.st
 *.kalli.st
 *.jakten.mis.st
 *.wf.sofita.noho.st
@@ -7809,6 +7936,7 @@
 *.m6n.onsen.tech
 *.peertube.tech
 *.psychocloud.tech
+*.red.randindustries.tech
 *.video.retroedge.tech
 *.poptalk.scrubbles.tech
 *.skunkhollow.tech
@@ -7822,8 +7950,10 @@
 *.social.technology
 *.hamradio.tel
 *.mice.tel
+*.red.ngn.tf
 *.write.outer.tf
 *.pix.trom.tf
+*.rdt.trom.tf
 *.social.trom.tf
 *.videos.trom.tf
 *.mstdn.in.th
@@ -7855,6 +7985,7 @@
 *.discuss.smash.today
 *.mastodon-test.thenexus.today
 *.misskey.hamadder3.tokyo
+*.teddit.laserdisc.tokyo
 *.libera.tokyo
 *.mastodon.tokyo
 *.meganekeesu.tokyo
@@ -7883,6 +8014,7 @@
 *.salmon-skin-roll-official.top
 *.misskey.ssskkk.top
 *.v4.tamx.top
+*.rl.zorby.top
 *.awoo.town
 *.banjo.town
 *.bdx.town
@@ -8041,6 +8173,7 @@
 *.hobbs-end.uk
 *.nitter.ip6arpa.uk
 *.nitter.jaydenha.uk
+*.redlib.jaydenha.uk
 *.songlark.jaydenha.uk
 *.kavlak.uk
 *.social.lomia.uk
@@ -8309,6 +8442,7 @@
 *.mky.268119.xyz
 *.338338.xyz
 *.mstdn.3naly.xyz
+*.lr.4201337.xyz
 *.social.520212.xyz
 *.nitter.altgr.xyz
 *.anyehua.xyz
@@ -8334,12 +8468,14 @@
 *.dawnseekers.xyz
 *.lemmy.decronym.xyz
 *.dline.xyz
+*.redlib.dnfetheus.xyz
 *.elekk.xyz
 *.fedi.epicalert.xyz
 *.misskey.eulendore.xyz
 *.failbox.xyz
 *.ifrit.gaia.ff14-mstdn.xyz
 *.blog.foxylo.xyz
+*.redlib.frontendfriendly.xyz
 *.genderheretics.xyz
 *.india.goonj.xyz
 *.social.goonj.xyz
@@ -8349,6 +8485,7 @@
 *.blog.hllcn.xyz
 *.lemmy.homenook.xyz
 *.nitter.iysbdt.xyz
+*.reddit.jeremyh.xyz
 *.garden.kaku-girl-laboratory.xyz
 *.kaoism.xyz
 *.social.kyaru.xyz
@@ -8356,6 +8493,7 @@
 *.misskey.kzkr.xyz
 *.odin.lanofthedead.xyz
 *.mi.lapiskey.xyz
+*.reddit.leptons.xyz
 *.blog.lindegard.xyz
 *.writeas.madjo.xyz
 *.maekongtown.xyz
@@ -8372,6 +8510,7 @@
 *.jawsome.nevy.xyz
 *.nofan.xyz
 *.sk.nomaakip.xyz
+*.libreddit.northboot.xyz
 *.misskey.nrps.xyz
 *.nyaw.xyz
 *.pixelfed.omnibeans.xyz
@@ -8398,12 +8537,14 @@
 *.rufusky.xyz
 *.micro.rzhi.xyz
 *.blog.sanifair.xyz
+*.redlib.scanash.xyz
 *.videos.scanlines.xyz
 *.scicomm.xyz
 *.seediqbale.xyz
 *.misskey.shinanoji.xyz
 *.misskey.shinanomai.xyz
 *.sironi.xyz
+*.lr.slipfox.xyz
 *.shrk.snfsx.xyz
 *.sopuli.xyz
 *.spinster.xyz
@@ -8413,6 +8554,7 @@
 *.ski.takoyaki.xyz
 *.mk.tebukuro.xyz
 *.tube.tilera.xyz
+*.teddit.tokhmi.xyz
 *.trpg-o.xyz
 *.turbotime.turboteam.xyz
 *.udongein.xyz
@@ -8473,6 +8615,7 @@
 *.stoat.zone
 *.subversive.zone
 *.taur.zone
+*.redlib.thebunny.zone
 *.therian.zone
 *.tilde.zone
 *.mutual.tls.zone
