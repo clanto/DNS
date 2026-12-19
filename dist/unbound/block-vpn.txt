@@ -384,7 +384,6 @@
 *.browsec-ru.bz
 *.theproxy.bz
 *.freeproxy.ca
-*.adamz2eso.l5.ca
 *.docs.google.l5.ca
 *.quesosrammerhaha.l5.ca
 *.for.my.subscribers.gg.schools.l5.ca
@@ -1829,6 +1828,8 @@
 *.lookingfora-job.com.bostoncareercounselor.com
 *.scienceislif.e.bostoncareercounselor.com
 *.sci.enceislife.bostoncareercounselor.com
+*.frittledb.bostoncareercounselor.com
+*.frittledsocool.bostoncareercounselor.com
 *.mat.hislife.bostoncareercounselor.com
 *.scienceisl.ife.bostoncareercounselor.com
 *.imboring.bostoncareercounselor.com
@@ -1837,6 +1838,7 @@
 *.jobs.bostoncareercounselor.com
 *.learning.bostoncareercounselor.com
 *.learningaboutjob.bostoncareercounselor.com
+*.library.bostoncareercounselor.com
 *.mathis.life.bostoncareercounselor.com
 *.scienceis.life.bostoncareercounselor.com
 *.idk.lol-fr.bostoncareercounselor.com
@@ -1849,6 +1851,7 @@
 *.mathi.slife.bostoncareercounselor.com
 *.sciencei.slife.bostoncareercounselor.com
 *.solidlogic.bostoncareercounselor.com
+*.studystuff.bostoncareercounselor.com
 *.tutorials.bostoncareercounselor.com
 *.yousifcantleakthis.bostoncareercounselor.com
 *.botvpntype.com
@@ -4722,7 +4725,6 @@
 *.proxyorb.com
 *.proxypatch.com
 *.proxyrack.com
-*.proxyrealproperty.com
 *.proxyrepublic.com
 *.proxyrise.com
 *.proxyrooms.com
@@ -9215,6 +9217,7 @@
 *.planet-free-vpn.net
 *.planet-vpn.net
 *.planet-vpn-rus.net
+*.planetvpn-free.net
 *.planetvpn-rus.net
 *.planetvpnru.net
 *.platobox.net
@@ -10737,6 +10740,7 @@
 *.akanetheghost.lbry.ru
 *.bbl.lbry.ru
 *.edmentum-reading.lbry.ru
+*.hshdhdjdjdjdkdkgffrkddjdjjsjjdjdshddhehhrdhhdhshsjajsjjahshshsh.lbry.ru
 *.math-reseach.lbry.ru
 *.mathworkforreal.lbry.ru
 *.quasar.lbry.ru
@@ -12267,8 +12271,6 @@
 *.vpnmir.xyz
 *.vpnpolice.xyz
 *.vpnspeaks.xyz
-*.vpntrackapp.xyz
-*.vpnurl.xyz
 *.vpnventure.xyz
 *.overcloaked.was-on-decayeds-island.xyz
 *.web3vpn.xyz
