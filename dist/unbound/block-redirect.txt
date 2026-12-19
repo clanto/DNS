@@ -66850,7 +66850,6 @@
 *.ubm.io
 *.ugp.io
 *.umbe.io
-*.unelma.io
 *.untitledone.io
 *.url1.io
 *.urlb.io
@@ -72596,6 +72595,7 @@
 *.dpuplet.net
 *.url.dracomail.net
 *.pro.dragonfans.net
+*.drect.net
 *.proxy.dropem.net
 *.droplr.net
 *.drproxy.net
@@ -77492,6 +77492,7 @@
 *.trs.ovh
 *.urls.ovh
 *.gar.com.pa
+*.biolink.page
 *.bookish.page
 *.cliq.page
 *.fig.page
@@ -78908,7 +78909,6 @@
 *.shortenerurl.site
 *.shortenn.site
 *.shortslinks.site
-*.shortsurl.site
 *.shrinkme.site
 *.shrturl.site
 *.signatureclub.site
