@@ -2247,7 +2247,6 @@
 *.dns.kriswerry.nl
 *.dns.lermer.nl
 *.adguard.lucarius.nl
-*.meganerd.nl
 *.dns.melvin2204.nl
 *.dns.mikopono.nl
 *.rwkdwpwsyv48.mikopono.nl

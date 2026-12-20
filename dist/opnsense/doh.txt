@@ -614,7 +614,6 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
-deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1566,7 +1565,6 @@ dns4.home-albrecht.com
 dns4all.eu
 dns4me.net
 dns5.home-albrecht.com
-dns6.web.id
 dns64.cloudflare-dns.com
 dns64.dns.google
 dns64.dns.yunzheng.space
@@ -1575,12 +1573,10 @@ dns9.quad9.net
 dns9999.duckdns.org
 dnsadguard.destaafif.my.id
 dnsbk.wns.watch
-dnsblock.grisumedia.de
 dnsbunker.org
 dnsbycomodo.com
 dnscache.e-utp.net
 dnscache0.ns71.net
-dnscloud.pp.ua
 dnscrypt-cert.ffmuc.net
 dnscrypt.ca
 dnscrypt.info
@@ -1711,7 +1707,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -2200,6 +2195,7 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
+lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2239,7 +2235,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2368,6 +2363,7 @@ ns.dnsviewer.org
 ns.etalk.ai
 ns.nwps.fi
 ns.ral9005.org
+ns.trcnet.fi
 ns0.fdn.fr
 ns1.4netguides.org
 ns1.fdn.fr
@@ -2778,7 +2774,6 @@ test2.adg.siudzinski.net
 test3.adg.siudzinski.net
 test4.adg.siudzinski.net
 testaghome.meshkov.info
-testguard.meexx.de
 tetra.aeins.at
 th3rd.duckdns.org
 thaibksri.duckdns.org
@@ -2947,7 +2942,6 @@ vps1.rootax.org
 vps2.rootax.org
 vpsus3.pzhg.me
 vserv.wkind.de
-vsrv15195.customer.xenway.de
 vst-sh-se.mooo.com
 vtcuong.site
 vte01.dnscry.pt

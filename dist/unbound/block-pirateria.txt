@@ -1568,6 +1568,7 @@
 *.hdmovieshub.biz
 *.hdsource.biz
 *.heavens-above.biz
+*.heisenberg-lordfilm.biz
 *.himovie.biz
 *.holod-lordfilms.biz
 *.hypeflix.biz
@@ -2194,6 +2195,7 @@
 *.myp2p.biz
 *.nbastreams.biz
 *.netcine.biz
+*.netflix-serials-lordfilm.biz
 *.netmirror.biz
 *.newhdmovie2.biz
 *.kaffee-wellblech.no-ip.biz
@@ -2439,6 +2441,7 @@
 *.lordfilmtrace.blog
 *.lordfilmtrack.blog
 *.lordfilmtrail.blog
+*.lordfilmtwist.blog
 *.lordfilmvolt.blog
 *.lordfilmwatt.blog
 *.lordfilmweb1.blog
@@ -7768,7 +7771,6 @@
 *.lordfilm-ru-z.click
 *.lordfilm-ryw.click
 *.lordfilm-turk.click
-*.lordfilm91.click
 *.lordfilmactor.click
 *.lordfilmage.click
 *.lordfilman.click
@@ -7802,8 +7804,12 @@
 *.lordfilmhall.click
 *.lordfilmhall1.click
 *.lordfilmharmony.click
+*.lordfilmhistory.click
 *.lordfilmhonor.click
 *.lordfilmhour.click
+*.lordfilmice.click
+*.lordfilminstant.click
+*.lordfilmjourney.click
 *.lordfilmkeep.click
 *.lordfilmlane.click
 *.lordfilmlegend.click
@@ -9483,6 +9489,7 @@
 *.batmanpembawarezeki.com
 *.bayernstream.com
 *.bayfiles.com
+*.bayproxy.com
 *.bdflixlive.com
 *.bdiptv.com
 *.bdixbd.com
@@ -10655,6 +10662,7 @@
 *.ebookbb.com
 *.ebookchina.com
 *.ebookdirectory.com
+*.ebookdz.com
 *.ebookee.com
 *.ebookpdf.com
 *.ebooks-gratuit.com
@@ -10695,6 +10703,7 @@
 *.embedwish.com
 *.cemu.emiyl.com
 *.empire-stream.com
+*.empresstorrents.com
 *.emu-warez.com
 *.en123movies.com
 *.encodeking.com
@@ -11944,6 +11953,7 @@
 *.khinsider.com
 *.open.kickasstracker.com
 *.kickassunblock.com
+*.kidsiptv.com
 *.kimoitv.com
 *.kinej395aoo.com
 *.kingdomxxx.com
@@ -11958,6 +11968,7 @@
 *.kinomavic.com
 *.kinomob.com
 *.kinorun.com
+*.kinoshrot.com
 *.kinoukr.com
 *.kinovezha.com
 *.kinoxai.com
@@ -12887,6 +12898,7 @@
 *.nexofutbol.com
 *.nextarcanime.com
 *.nextgenroms.com
+*.nexusmods.com
 *.nflbite.com
 *.nflhunter.com
 *.nfodb.com
@@ -17699,7 +17711,6 @@
 *.eurostreamings.fun
 *.film-pertutti.fun
 *.filmix.fun
-*.filmy-smotret.fun
 *.fmovies-hd.fun
 *.fmovies123.fun
 *.fmovies24.fun
@@ -21422,6 +21433,7 @@
 *.tracker1.520.jp
 *.tracker.bjut.jp
 *.kinox.co.jp
+*.mangaplus.shueisha.co.jp
 *.filmarchives.jp
 *.french-stream.jp
 *.gachanime.jp
@@ -27974,6 +27986,7 @@
 *.123moviesnet.lol
 *.123moviesz.lol
 *.123serials-lordfilm.lol
+*.123streamingcommunity.lol
 *.12megakino.lol
 *.13lordfilm.lol
 *.13megakino.lol
@@ -28002,7 +28015,6 @@
 *.2-lordfilmy.lol
 *.200pelisflix.lol
 *.24chasa-lordfilm.lol
-*.2lordfilm2.lol
 *.321movies.lol
 *.39lordfilm.lol
 *.3lordfilm.lol
@@ -28538,7 +28550,6 @@
 *.lordfilm55e.lol
 *.lordfilm57.lol
 *.lordfilm57i.lol
-*.lordfilm58.lol
 *.lordfilm58t.lol
 *.lordfilm599.lol
 *.lordfilm5c1.lol
@@ -28576,7 +28587,6 @@
 *.lordfilm6jg.lol
 *.lordfilm6r.lol
 *.lordfilm6r0.lol
-*.lordfilm6y.lol
 *.lordfilm700.lol
 *.lordfilm706sx.lol
 *.lordfilm708sx.lol
@@ -32699,6 +32709,7 @@
 *.uenzdey-lordfilm.lol
 *.umnitsa-lordfilm.lol
 *.unbl4you.lol
+*.unblock-torrent.lol
 *.unblocked.lol
 *.v-gryazi-lordfilm.lol
 *.vasha-chest-lordfilm.lol
@@ -34106,6 +34117,7 @@
 *.myflixerz.my
 *.myflixes.my
 *.myflixr.my
+*.netflix-serials-lordfilm.my
 *.netmirror.my
 *.neujazvimyj-lordfilm.my
 *.nhlstreams.my
@@ -38260,6 +38272,7 @@
 *.stargrave.org
 *.steamunlocked.org
 *.stggege.org
+*.tracker.stigalaria.org
 *.stmusic.org
 *.sto-board.org
 *.stoigr.org
@@ -55178,6 +55191,7 @@
 *.edge-of-tomorrow-lordfilm.sbs
 *.egtpgrvh.sbs
 *.egydeadw.sbs
+*.elf-lordfilm.sbs
 *.elio-lordfilm.sbs
 *.elsinore-lordfilm.sbs
 *.elvis-lordfilm.sbs
@@ -55373,9 +55387,6 @@
 *.lordfilm676.sbs
 *.lordfilm76.sbs
 *.lordfilm777.sbs
-*.lordfilm842.sbs
-*.lordfilm84y.sbs
-*.lordfilm9g4.sbs
 *.lordfilmadoption.sbs
 *.lordfilmalm.sbs
 *.lordfilmambush.sbs
@@ -60488,6 +60499,7 @@
 *.torrent.share.net.ua
 *.gabber.od.ua
 *.9anime.org.ua
+*.iptv.org.ua
 *.kinocentral.org.ua
 *.sport-video.org.ua
 *.nagios.tks.sumy.ua
@@ -63378,6 +63390,7 @@
 *.nearbyanime.xyz
 *.neighboranime.xyz
 *.net123movies.xyz
+*.netflix-serials-lordfilm.xyz
 *.neural-warez.xyz
 *.nevskiy-lordfilm.xyz
 *.new-123movies.xyz
