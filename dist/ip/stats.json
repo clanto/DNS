@@ -1,12 +1,12 @@
 {
   "feed": {
-    "doh-v4.txt": 1364,
-    "doh-v6.txt": 735,
-    "tor-v4.txt": 5526,
-    "tor-v6.txt": 2780,
-    "threat-v4.txt": 30055,
+    "doh-v4.txt": 1363,
+    "doh-v6.txt": 734,
+    "tor-v4.txt": 5539,
+    "tor-v6.txt": 2787,
+    "threat-v4.txt": 29563,
     "threat-v6.txt": 0,
-    "c2-v4.txt": 1028,
+    "c2-v4.txt": 1044,
     "c2-v6.txt": 0,
     "vpn-v4.txt": 9589,
     "vpn-v6.txt": 621,
@@ -16,14 +16,14 @@
     "file-sharing-v6.txt": 5,
     "cloud-storage-v4.txt": 4,
     "cloud-storage-v6.txt": 1,
-    "inbound-v4.txt": 86771,
+    "inbound-v4.txt": 88212,
     "inbound-v6.txt": 0,
     "bogon-v4.txt": 14,
     "bogon-v6.txt": 11,
-    "all-v4.txt": 37833,
-    "all-v6.txt": 3515,
-    "all-scuole-v4.txt": 46930,
-    "all-scuole-v6.txt": 4055
+    "all-v4.txt": 37367,
+    "all-v6.txt": 3521,
+    "all-scuole-v4.txt": 46462,
+    "all-scuole-v6.txt": 4060
   },
   "fonti": [
     {
@@ -33,7 +33,7 @@
       "homepage": "https://github.com/dibdot/DoH-IP-blocklists",
       "enabled": true,
       "status": "ok",
-      "entries": 1684,
+      "entries": 1683,
       "detail": ""
     },
     {
@@ -43,7 +43,7 @@
       "homepage": "https://github.com/dibdot/DoH-IP-blocklists",
       "enabled": true,
       "status": "ok",
-      "entries": 1112,
+      "entries": 1113,
       "detail": ""
     },
     {
@@ -52,9 +52,9 @@
       "license": "CC0 (Tor Metrics)",
       "homepage": "https://metrics.torproject.org/",
       "enabled": true,
-      "status": "cache",
+      "status": "ok",
       "entries": 1350,
-      "detail": "urlopen error  Errno 104  Connection reset by peer"
+      "detail": ""
     },
     {
       "id": "tor-relay",
@@ -63,7 +63,7 @@
       "homepage": "https://metrics.torproject.org/onionoo.html",
       "enabled": true,
       "status": "ok",
-      "entries": 10686,
+      "entries": 10707,
       "detail": "Tutti i relay attivi (guard, middle, exit)"
     },
     {
@@ -83,7 +83,7 @@
       "homepage": "https://github.com/ShadowWhisperer/IPs",
       "enabled": true,
       "status": "ok",
-      "entries": 19627,
+      "entries": 19133,
       "detail": "Honeypot propri: exploit, sistemi compromessi, dropper"
     },
     {
@@ -113,7 +113,7 @@
       "homepage": "https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist",
       "enabled": true,
       "status": "ok",
-      "entries": 106705,
+      "entries": 109164,
       "detail": "Sonde e SIEM propri, non aggregatore"
     },
     {
@@ -163,7 +163,7 @@
       "homepage": "https://github.com/0xDanielLopez/TweetFeed",
       "enabled": true,
       "status": "ok",
-      "entries": 1035,
+      "entries": 1051,
       "detail": "IoC degli ultimi 30 giorni condivisi da ricercatori di sicurezza"
     },
     {
@@ -272,15 +272,15 @@
     }
   },
   "allowlist": {
-    "voci": 262,
+    "voci": 210,
     "reti_modificate": 1
   },
   "condivisi": {
     "intervalli": 11076,
-    "voci_escluse": 6623
+    "voci_escluse": 7621
   },
   "protetti": {
-    "ip_risolti": 252,
+    "ip_risolti": 200,
     "voci_escluse": [
       "doh: 94.23.71.64/32 usato da dns.clanto.cloud"
     ]

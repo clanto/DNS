@@ -84,7 +84,6 @@ adblockersite.com
 addns.jpr.space
 addns.jujuland.net
 addns.ovalie.ovh
-addns1.m-it.ro
 adevwatkin.com
 adf-118.neta.otrofda.nl
 adfight.ru
@@ -614,6 +613,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -1304,6 +1304,7 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
+dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1573,10 +1574,12 @@ dns9.quad9.net
 dns9999.duckdns.org
 dnsadguard.destaafif.my.id
 dnsbk.wns.watch
+dnsblock.grisumedia.de
 dnsbunker.org
 dnsbycomodo.com
 dnscache.e-utp.net
 dnscache0.ns71.net
+dnscloud.pp.ua
 dnscrypt-cert.ffmuc.net
 dnscrypt.ca
 dnscrypt.info
@@ -1754,8 +1757,6 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2235,6 +2236,7 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2774,6 +2776,7 @@ test2.adg.siudzinski.net
 test3.adg.siudzinski.net
 test4.adg.siudzinski.net
 testaghome.meshkov.info
+testguard.meexx.de
 tetra.aeins.at
 th3rd.duckdns.org
 thaibksri.duckdns.org
@@ -2942,6 +2945,7 @@ vps1.rootax.org
 vps2.rootax.org
 vpsus3.pzhg.me
 vserv.wkind.de
+vsrv15195.customer.xenway.de
 vst-sh-se.mooo.com
 vtcuong.site
 vte01.dnscry.pt

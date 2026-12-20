@@ -43255,6 +43255,7 @@
 *.smetrics.talkaboutlaminitis.co.uk
 *.stats.tekin.co.uk
 *.analytics.eip.telegraph.co.uk
+*.analytics-v2.eip.telegraph.co.uk
 *.metrics.telegraph.co.uk
 *.smetrics.telegraph.co.uk
 *.axpjcp.tennis-point.co.uk

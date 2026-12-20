@@ -13075,6 +13075,7 @@
 *.6urls.com
 *.tunnel.700megs.com
 *.71hy.com
+*.733s.com
 *.access-myspace.741.com
 *.777proxy.com
 *.77url.com
@@ -32447,7 +32448,6 @@
 *.fanny-girl.uw.hu
 *.panxxx.uw.hu
 *.webproxy.hu
-*.cloudfare.icu
 *.linkin.icu
 *.oo0oo.icu
 *.puhli.icu
@@ -60232,6 +60232,7 @@
 *.urgentes.info
 *.urgentunblocker.info
 *.urhiding.info
+*.url-shortener.info
 *.url-unblocker.info
 *.urlbrowse.info
 *.urlbypass.info

@@ -168,7 +168,6 @@
 ||beurl.app^
 ||biolinkr.app^
 ||bitl.app^
-||biturl.app^
 ||bovi.app^
 ||breverie.app^
 ||capmetro.app^
@@ -8974,7 +8973,6 @@
 ||tovgo.cc^
 ||tuning.tr.cc^
 ||twurl.cc^
-||txtr.cc^
 ||ub0.cc^
 ||uich.cc^
 ||uke.cc^
@@ -67447,6 +67445,7 @@
 ||yayin.la^
 ||thelegends.land^
 ||add.lat^
+||buu.lat^
 ||fuuad.lat^
 ||kua.lat^
 ||mv88.lat^
@@ -78784,6 +78783,7 @@
 ||dub.sh^
 ||dwz.sh^
 ||earl.sh^
+||envs.sh^
 ||fll.sh^
 ||gbc.sh^
 ||gym.sh^
