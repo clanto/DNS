@@ -2657,7 +2657,6 @@
 *.streamm4u.bond
 *.tanti-film.bond
 *.tantifilmz.bond
-*.thepiratebay.bond
 *.unblocked.bond
 *.vegamovies3.bond
 *.vegamoviess.bond
@@ -8421,6 +8420,7 @@
 *.sportsurgee.club
 *.strcloud.club
 *.streaming-communityz.club
+*.streamingcommunityz.club
 *.streamingita.club
 *.streamkiste.club
 *.stresser.club
@@ -9440,6 +9440,7 @@
 *.apkcunk.com
 *.apkdlmod.com
 *.apkdone.com
+*.apkfuture.com
 *.apkgw.com
 *.apkhouse.com
 *.apkilimitado.com
@@ -10053,7 +10054,6 @@
 *.cuevanaserie.com
 *.cuevanathree.com
 *.cuevanatvseries.com
-*.cutercounter.com
 *.cx7y2ypn.com
 *.cxtvlive.com
 *.cyamidpulverulence530.com
@@ -10946,6 +10946,7 @@
 *.filmyshout.com
 *.filmyvap.com
 *.filmywape.com
+*.filmyzillatv.com
 *.filmzevkim.com
 *.filmzie.com
 *.findmyvideos.com
@@ -11396,7 +11397,6 @@
 *.gostreamlinedlaw.com
 *.gostreamlinedsymplelending.com
 *.gostreamlinemedia.com
-*.gostreamlinesolution.com
 *.gostreamlinesped.com
 *.gostreamlinesymplelending.com
 *.gostreamplayer.com
@@ -12983,7 +12983,6 @@
 *.nexofutbol.com
 *.nextarcanime.com
 *.nextgenroms.com
-*.nexusmods.com
 *.nflbite.com
 *.nflhunter.com
 *.nfodb.com
@@ -18283,7 +18282,6 @@
 *.solarmovietv.guru
 *.sportsurges.guru
 *.streaming-community.guru
-*.streamingcommunityz.guru
 *.vegamovies.guru
 *.vegamovies2.guru
 *.vegamovies3.guru
@@ -21419,7 +21417,6 @@
 *.fmovies.ir
 *.git.ir
 *.hdmovie.ir
-*.himovies.ir
 *.mlb24all.ir
 *.nhl24all.ir
 *.soft98.ir
@@ -22157,7 +22154,6 @@
 *.lordfilm3ip.lat
 *.lordfilm3j5.lat
 *.lordfilm3jd.lat
-*.lordfilm432.lat
 *.lordfilm445lo.lat
 *.lordfilm44p.lat
 *.lordfilm488.lat
@@ -28631,7 +28627,6 @@
 *.lordfilm2ni.lol
 *.lordfilm2te.lol
 *.lordfilm2tv.lol
-*.lordfilm2v.lol
 *.lordfilm2wy.lol
 *.lordfilm2xd.lol
 *.lordfilm2zj.lol
@@ -28697,8 +28692,6 @@
 *.lordfilm5c1.lol
 *.lordfilm5cg.lol
 *.lordfilm5e5.lol
-*.lordfilm5j.lol
-*.lordfilm5l.lol
 *.lordfilm5la.lol
 *.lordfilm5o2.lol
 *.lordfilm5qt.lol
@@ -28759,8 +28752,6 @@
 *.lordfilm87m.lol
 *.lordfilm87z.lol
 *.lordfilm89i.lol
-*.lordfilm8a.lol
-*.lordfilm8b.lol
 *.lordfilm8dm.lol
 *.lordfilm8fa.lol
 *.lordfilm8h.lol
@@ -28780,7 +28771,6 @@
 *.lordfilm91q.lol
 *.lordfilm91s.lol
 *.lordfilm93o.lol
-*.lordfilm95.lol
 *.lordfilm956.lol
 *.lordfilm977.lol
 *.lordfilm98x.lol
@@ -33557,7 +33547,6 @@
 *.solarmovie.mobi
 *.solarmovies.mobi
 *.solarmoviez.mobi
-*.streamingcommunityz.mobi
 *.streamm4u.mobi
 *.themoviesmod.mobi
 *.thepiratebay.mobi
@@ -35481,7 +35470,6 @@
 *.pornolab.net
 *.pornotrack.net
 *.poshbd.net
-*.t.ppnow.net
 *.pretorians.net
 *.pro-windows.net
 *.procracks.net
@@ -36541,6 +36529,7 @@
 *.putlocker.onl
 *.putlockertv.onl
 *.skymovieshd.onl
+*.soap2day.onl
 *.solarmovies.onl
 *.sportsurge.onl
 *.streamingcommunity.onl
@@ -37873,7 +37862,6 @@
 *.insmac.org
 *.integratedmed.org
 *.intercambiosvirtuales.org
-*.internationalfutbolembassy.org
 *.iplusfree.org
 *.iptvfinder.org
 *.iptvfrance.org
@@ -55492,7 +55480,6 @@
 *.incredibles-lordfilm.sbs
 *.inglourious-basterds-lordfilm.sbs
 *.ink-lordfilm.sbs
-*.internylordfilm.sbs
 *.interstelar-lordfilms.sbs
 *.invisible-man-lordfilm.sbs
 *.invitation-to-murder-lordfilm.sbs
@@ -55568,7 +55555,6 @@
 *.lordfilm4h.sbs
 *.lordfilm4k.sbs
 *.lordfilm542.sbs
-*.lordfilm61.sbs
 *.lordfilm676.sbs
 *.lordfilm76.sbs
 *.lordfilm777.sbs
@@ -55709,7 +55695,6 @@
 *.lordfilmyrf.sbs
 *.lordfilmyxl.sbs
 *.lordfilmyzy.sbs
-*.lordfilmz2026.sbs
 *.lordfilmzyn.sbs
 *.lose-guy-in-10-days-lordfilm.sbs
 *.losmovies.sbs
@@ -57828,6 +57813,7 @@
 *.kmsauto.su
 *.kmsautoplus.su
 *.la18hd.su
+*.librefutbol.su
 *.lizardstresser.su
 *.lordfilm.su
 *.lucida.su
@@ -64313,6 +64299,7 @@
 *.zlib101.xyz
 *.zlib2g2v.xyz
 *.zlibtracking.xyz
+*.public-tracker.zooki.xyz
 *.zul123movies.xyz
 *.123movies.yachts
 *.123movies4k.yachts

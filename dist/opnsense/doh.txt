@@ -84,6 +84,7 @@ adblockersite.com
 addns.jpr.space
 addns.jujuland.net
 addns.ovalie.ovh
+addns1.m-it.ro
 adevwatkin.com
 adf-118.neta.otrofda.nl
 adfight.ru
@@ -1304,7 +1305,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1710,6 +1710,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1792,7 +1793,6 @@ dovpn.ddns.net
 draco.plan9-ns2.com
 drahonn.pro
 drandrade21.freeddns.org
-droyd.top
 ds.appl.pk
 dstruis.nl
 dtw01.dnscry.pt
@@ -2768,6 +2768,7 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
+tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
@@ -3008,7 +3009,6 @@ xie.ke
 xins.live
 xjpdns.354688.xyz
 xkariak.asuscomm.com
-xlmhzs.com
 xm.ln7371.top
 xpen.ns01.info
 xyz01-srv.unrulycitizen.com
