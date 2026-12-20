@@ -1125,7 +1125,6 @@ dns.luismm2311.com
 dns.luma-medien.com
 dns.lvl-network.de
 dns.lvolland.fr
-dns.lvqing.eu.org
 dns.maciozo.com
 dns.mahiro.online
 dns.maitrekuc.fr
@@ -1283,6 +1282,7 @@ dns.ramsky.my.id
 dns.rawalker.co.nz
 dns.rbn.gr
 dns.redhosting.com.ar
+dns.redroot.cc
 dns.redvau.lt
 dns.reitmeier.me
 dns.renardyre.com
@@ -1758,6 +1758,8 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2236,7 +2238,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org

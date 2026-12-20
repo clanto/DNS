@@ -7318,6 +7318,7 @@
 *.c.albss.com
 *.comtelitalia.alcatel-lucent.com
 *.fvc.alcatel-lucent.com
+*.alchemyjewels.com
 *.marketing.alcopro.com
 *.tr.news.alcyon.com
 *.secure.alda1mure.com
@@ -8918,6 +8919,7 @@
 *.smetrics.bigkidneybigproblem.com
 *.rfk.biglots.com
 *.smetrics.biglots.com
+*.bigpawdesigns.com
 *.bigpicframing.com
 *.dev-deeplink.bigrichstore.com
 *.m.bigroad.com

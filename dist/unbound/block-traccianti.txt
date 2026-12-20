@@ -8481,6 +8481,7 @@
 *.comtelitalia.alcatel-lucent.com
 *.fvc.alcatel-lucent.com
 *.alchemy-utl.com
+*.alchemyjewels.com
 *.alchemymarketresearch.com
 *.alcmpn.com
 *.marketing.alcopro.com
@@ -10696,6 +10697,7 @@
 *.rfk.biglots.com
 *.smetrics.biglots.com
 *.bigmining.com
+*.bigpawdesigns.com
 *.bigpicframing.com
 *.dev-deeplink.bigrichstore.com
 *.m.bigroad.com
