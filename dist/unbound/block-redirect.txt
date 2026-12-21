@@ -20671,7 +20671,6 @@
 *.jahmoney.com
 *.jailbreak99.com
 *.jailproxy.com
-*.jalanpintas4d.com
 *.jalozy.com
 *.jamesok1.com
 *.jamfproxy.com
@@ -21461,6 +21460,7 @@
 *.linksumo.com
 *.linksvid.com
 *.linktgd.com
+*.linktransform.com
 *.linkulb.com
 *.linkunshorten.com
 *.linkurltiny.com
@@ -78883,6 +78883,7 @@
 *.gglink.site
 *.glowin88.site
 *.goday.site
+*.hisweb.site
 *.inan.site
 *.infs.site
 *.islinks.site

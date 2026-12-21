@@ -321,7 +321,6 @@
 ||adguard-dns.com^
 ||adguardaaron.com^
 ||family.adguarddns.com^
-||unfiltered.adguarddns.com^
 ||dns.adnull.com^
 ||dns.adrianlam.com^
 ||dns.aebas.com^
