@@ -30259,6 +30259,7 @@
 *.stats.myherocard.com
 *.axp.myhighplains.com
 *.myhomeweeklyproducts.com
+*.stats.myibtimes.com
 *.0.myikas.com
 *.tp.myikas.com
 *.myip.com

@@ -1,3 +1,4 @@
+||adblock.mask.ad^
 ||extra.mask.ad^
 ||standard.mask.ad^
 ||ns.etalk.ai^
@@ -42,6 +43,7 @@
 ||dnsprivacy.at^
 ||dns.fancyorg.at^
 ||dns.family.fraiss.at^
+||adguard.fraiss-kollmanitsch.at^
 ||dns.kescher.at^
 ||kudns.kescher.at^
 ||cube.neubsi.at^
@@ -74,6 +76,7 @@
 ||dns.schlagheck.berlin^
 ||doh.best^
 ||appart.yoannchappaz.best^
+||dns.rhz.bid^
 ||oracle001.330k.biz^
 ||adguard.aminetwork.biz^
 ||dns.nubecita.biz^
@@ -986,6 +989,7 @@
 ||adghs.de^
 ||adguard-home.de^
 ||agh.alematho.de^
+||dns.alkhateb.de^
 ||midgard.asguardian.de^
 ||nilfheim.asguardian.de^
 ||adguard.bitteeinbyte.de^
@@ -1986,6 +1990,7 @@
 ||adguard.depieri.net^
 ||adguard.lege.despagne.net^
 ||adguard.rennes.despagne.net^
+||dns.deuzenne.net^
 ||dns.isp.dhoho.net^
 ||dns.digitalsize.net^
 ||mikrobill.dns-cloud.net^
@@ -2437,6 +2442,7 @@
 ||rsanchez88.duckdns.org^
 ||sabeendns.duckdns.org^
 ||salvadoserver.duckdns.org^
+||secdnsencr.duckdns.org^
 ||site-2.duckdns.org^
 ||site-3.duckdns.org^
 ||soporte-premium.duckdns.org^
@@ -2451,6 +2457,7 @@
 ||tupah421.duckdns.org^
 ||uhomelab.duckdns.org^
 ||unixfox.duckdns.org^
+||vasya-dns.duckdns.org^
 ||vdskn.duckdns.org^
 ||wanttolearndns3.duckdns.org^
 ||wired-guardian.duckdns.org^
@@ -2578,6 +2585,8 @@
 ||dns1.saferbfc.org^
 ||dns2.saferbfc.org^
 ||moise-et-maurice-gardent-la-maison.schneiderus.org^
+||dns-filter.serverforge.org^
+||dns-filter.fmt-2.serverforge.org^
 ||purpose.shamanlanding.org^
 ||dns.silen.org^
 ||homeguard.sleziona.org^
@@ -2859,6 +2868,7 @@
 ||adns.onlinetools.rocks^
 ||dns.quiet.rocks^
 ||adguard.dbase.in.rs^
+||adguard.0325.ru^
 ||1735r.ru^
 ||dns.24ping.ru^
 ||51576162.ru^
@@ -2951,9 +2961,11 @@
 ||panel.joosh.ru^
 ||juicysalmon.ru^
 ||adguard.k-likhachev.ru^
+||nd.knnomsk.ru^
 ||komo4ek.ru^
 ||kondrcloud.ru^
 ||kopcm.ru^
+||adguard.lubchenkoys.ru^
 ||mak-na.ru^
 ||malanser.ru^
 ||dns.msxnet.ru^
@@ -3057,6 +3069,7 @@
 ||callies-online.site^
 ||cats.charlesaibyvirtuals.site^
 ||adg.delton.site^
+||adg-s1.delton.site^
 ||adg-s2.delton.site^
 ||adg-s3.delton.site^
 ||khome.site^
@@ -3243,6 +3256,7 @@
 ||virga.pp.ua^
 ||dns.xxxxxxxx.pp.ua^
 ||zxcvb.pp.ua^
+||contact.40spb.uk^
 ||dns.airmaxcloud.uk^
 ||adguard.camn.uk^
 ||adguard.aa4.co.uk^
@@ -3314,6 +3328,7 @@
 ||tienpham.id.vn^
 ||dns.dugi.io.vn^
 ||chungocoai.name.vn^
+||adg1.minhtuan.name.vn^
 ||adguard.quydang.name.vn^
 ||phongg.vn^
 ||dns.valbatos.pro.vn^

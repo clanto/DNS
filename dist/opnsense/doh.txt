@@ -4,7 +4,6 @@
 1.dns.noridev.moe
 1.rdnls.ru
 1.rock-review.ru
-10.ln7371.top
 123000123.xyz
 14921004.xyz
 1735r.ru
@@ -78,6 +77,7 @@ adblock.freeddns.org
 adblock.indianets.net
 adblock.krctech.dev
 adblock.leenit.kr
+adblock.mask.ad
 adblock.renedis.nl
 adblocker.institutobancario.edu.mx
 adblockersite.com
@@ -112,6 +112,7 @@ adg.rueiliu.space
 adg.spacework.com.mx
 adg.twilightparadox.com
 adg.yybyy.wiki
+adg1.minhtuan.name.vn
 adgaurd.kazhdom.ir
 adgh-fj73eq29hrgf37278.peterge.de
 adgh.imtsui.com
@@ -128,6 +129,7 @@ adguard-koe.dns64.de
 adguard-server.pp.ua
 adguard-us1.cloudmini.net
 adguard-vn2.cloudmini.net
+adguard.0325.ru
 adguard.134514.xyz
 adguard.19151120.xyz
 adguard.aa4.co.uk
@@ -171,6 +173,7 @@ adguard.exium.net
 adguard.ext.devkon.org
 adguard.eyadmojahed.ddnsgeek.com
 adguard.fam-rodenburg.nl
+adguard.fraiss-kollmanitsch.at
 adguard.gambini.org
 adguard.glbd.fr
 adguard.gonzcid.com
@@ -193,6 +196,7 @@ adguard.kitakitsune.xyz
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
+adguard.lubchenkoys.ru
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
@@ -298,7 +302,6 @@ adhome.2011101.xyz
 adhome.maige.fun
 adk.qcloud.work
 adl.adfilter.net
-adl01.dnscry.pt
 admin-dns.unpak.ac.id
 admir21.ru
 adns.onlinetools.rocks
@@ -432,6 +435,7 @@ at.pzhg.me
 atelier.alica.idv.tw
 atl01.dnscry.pt
 atlantic.dyn1.de
+atris.cyou
 atsilva.link
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
@@ -455,7 +459,6 @@ beacon.dog
 beatquantum.com
 beautifullife.eu.org
 beautifulthings.eu.org
-bei01.dnscry.pt
 bh.wael.name
 biba.ydns.eu
 blackdragon6699.diskstation.me
@@ -473,7 +476,6 @@ blog2.amlegion.org
 blokuj.ujwie.co
 blr01.dnscry.pt
 bluemood.me
-bne01.dnscry.pt
 bobr.netphoenix.ru
 bobrikdobrik.duckdns.org
 bobstrecansky.com
@@ -554,6 +556,7 @@ common.dot.dns.yandex.net
 comss.ru
 connect-with.click
 connectdns.hardon.cc
+contact.40spb.uk
 corancy.ddnsfree.com
 cph01.dnscry.pt
 cpru.dolbankoinc.lol
@@ -613,6 +616,7 @@ de01.dns4me.net
 de51.tcpdoor.net
 decloudus.com
 dedidl.com
+deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 deic-lgb.anycast.censurfridns.dk
@@ -656,6 +660,8 @@ dns-doh.dnsforfamily.com
 dns-dot.dnsforfamily.com
 dns-family.adguard.com
 dns-family.esegece.com
+dns-filter.fmt-2.serverforge.org
+dns-filter.serverforge.org
 dns-free.link
 dns-idx1.itsec.my.id
 dns-idx2.itsec.my.id
@@ -722,6 +728,7 @@ dns.akuma-labs.duckdns.org
 dns.albony.xyz
 dns.alidns.com
 dns.aliyun.com
+dns.alkhateb.de
 dns.alloxr.info
 dns.almir1904.eu
 dns.alvosec.com
@@ -855,6 +862,7 @@ dns.dekedin.me
 dns.deldown.de
 dns.deltain.ru
 dns.demon-inc.tw
+dns.deuzenne.net
 dns.dev-umbrellagov.com
 dns.dewei.dev
 dns.dget.top
@@ -1293,6 +1301,7 @@ dns.reveliq.ai
 dns.rewire.bd
 dns.rgnv.dev
 dns.rhscz.eu
+dns.rhz.bid
 dns.rin.sh
 dns.rinux.win
 dns.rjls.me
@@ -1709,7 +1718,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1757,6 +1765,7 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -1869,7 +1878,6 @@ filya.vpn.i81.ru
 fin1.avalika.pro
 firefox.dns.nextdns.io
 flat.loisy.it
-fnt01.dnscry.pt
 forzalaquila.servebeer.com
 fr-dns1.bancuh.com
 fr.dalockd.net
@@ -1898,7 +1906,6 @@ gamdns.duckdns.org
 gatepro.duckdns.org
 gc.cyberbeta.cn
 gcpddns.duckdns.org
-gdn01.dnscry.pt
 gdns.end.pub
 geg01.dnscry.pt
 genielee.duckdns.org
@@ -1936,12 +1943,10 @@ guard.miracloud.fr
 guard.telesterion.de
 guidetoworld.link
 gustamadh.dynv6.net
-gva01.dnscry.pt
 gw1.dns.haynetwork.id
 h.gjrick.tw
 h.ra3.in
 hades001.spv.gg
-haf01.dnscry.pt
 han01.dnscry.pt
 hanniel.tech
 hard.dnsforge.de
@@ -2071,7 +2076,6 @@ iah01.dnscry.pt
 ibksturm.synology.me
 ibuki.cgnat.net
 ie01.dns4me.net
-iev01.dnscry.pt
 iev02.dnscry.pt
 igor.vpn.i81.ru
 ihctw.synology.me
@@ -2113,7 +2117,6 @@ jax01.dnscry.pt
 jcdns.fun
 jfeoks.duckdns.org
 jhb01.dnscry.pt
-jkt01.dnscry.pt
 jnb01.dnscry.pt
 jnb02.dnscry.pt
 johneldenring.lol
@@ -2195,6 +2198,7 @@ le-mesle.fr
 ledns.eu
 lelux.fi
 lena.vpn.i81.ru
+lesuo.top
 lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr
 libredns.gr
 lifeisa.live
@@ -2256,7 +2260,6 @@ midgard.asguardian.de
 mijoregner.de
 mikatos.de
 mikrobill.dns-cloud.net
-mil01.dnscry.pt
 mimir.magicaobscura.de
 mipelinusa.ddns.net
 mipelinusa.duckdns.org
@@ -2314,6 +2317,7 @@ nat64.tuxis.nl
 naujas123.duckdns.org
 nawala.id
 ncl01.dnscry.pt
+nd.knnomsk.ru
 nd.lgprk.com
 ndns.233py.com
 nelsonleung.org
@@ -2455,11 +2459,9 @@ pdns1.n00b.fr
 pdnssrvagh.online
 pdx01.dnscry.pt
 pebdbvi58gbc.absq.ch
-ped01.dnscry.pt
 penetrator.shurakenas.ru
 pepetio.xyz
 per.adfilter.net
-per01.dnscry.pt
 performance.gosami.xyz
 pers-dns.com
 phantom3c.net
@@ -2591,7 +2593,6 @@ rgnet-iad.anycast.uncensoreddns.org
 ric.openbld.net
 riga91197.mooo.com
 rini.id.vn
-rix01.dnscry.pt
 rjaldorau.com
 rmdns26.co.uk
 ro-bu.foxyfy.net
@@ -2650,6 +2651,7 @@ sdvizhkov.ru
 se-gate.anyhome.fr
 sea01.dnscry.pt
 sec.iamninja.ru
+secdnsencr.duckdns.org
 secondary.dns.yandex.ru
 secondary.family.dns.yandex.ru
 secondary.safe.dns.yandex.ru
@@ -2701,9 +2703,6 @@ sinkdns.nihatkalfazade.com
 sitdns.com
 site-2.duckdns.org
 site-3.duckdns.org
-sjc01.dnscry.pt
-sjc02.dnscry.pt
-skg01.dnscry.pt
 skydragoness.com
 skynet.2bsafe.info
 slc01.dnscry.pt
@@ -2759,13 +2758,11 @@ syd02.dnscry.pt
 sysdev4.duckdns.org
 szyrzyk.pl
 tartanbahn.eu.org
-tbs01.dnscry.pt
 teamspeak.adriason.co.uk
 tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
@@ -2818,7 +2815,6 @@ triton.musor-tko.ru
 trovs.ru
 truta.org
 trytackle.ddns.net
-tsm01.dnscry.pt
 tsr01.dnscry.pt
 ttag.dns.nomu.pw
 tuandns.duckdns.org
@@ -2898,6 +2894,7 @@ v3.passby.eu.org
 v971850.macloud.host
 vadim.online
 vasiliysoldatkin.ru
+vasya-dns.duckdns.org
 vasya-sad.px.i81.ru
 vasya.vpn.i81.ru
 vd.i81.ru
@@ -2999,6 +2996,7 @@ x861g.duckdns.org
 xbcpb668.com
 xbox-dns.ru
 xenergy.cc
+xholgm.top
 xiaoxie.pro
 xiaoxinhui.cn
 xie.ke

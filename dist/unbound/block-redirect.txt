@@ -36640,6 +36640,7 @@
 *.sinyi.in
 *.sitefoo.in
 *.skro.in
+*.skru.in
 *.slas.in
 *.slimu.in
 *.slynk.in
