@@ -962,6 +962,7 @@ dns.fullaccesstointernet.jp.eu.org
 dns.furrix.zone
 dns.futuredns.me
 dns.fxdc.ru
+dns.garymarek.me
 dns.gayanalysing.co.uk
 dns.geohide.ru
 dns.ghost.pm
@@ -1774,8 +1775,6 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2003,7 +2002,6 @@ hkt.kozow.com
 hnsdoh.com
 hockaday.synology.me
 hole.elbschloss.xyz
-home.19981108.xyz
 home.azagra.dev
 home.basthorst.eu
 home.dlinkddns.com

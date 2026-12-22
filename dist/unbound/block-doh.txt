@@ -3532,7 +3532,6 @@
 *.dns.vaioswolke.xyz
 *.securedns.vendorvista.xyz
 *.dns.vinnyp.xyz
-*.dns.vip-kingstore.xyz
 *.dns.vod11.xyz
 *.zhang.wenru.xyz
 *.adguard.x88x.xyz
