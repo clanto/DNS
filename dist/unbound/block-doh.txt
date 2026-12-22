@@ -386,6 +386,7 @@
 *.dns.bezmezhau.com
 *.dns.bgeneto.com
 *.httpdns.bilivideo.com
+*.jp1.dns.biuwk.com
 *.sgp1.dns.biuwk.com
 *.nick.bladeforge.com
 *.blahdns.com
@@ -470,6 +471,7 @@
 *.dns.dns-53.com
 *.dns.dns-heimdall.com
 *.dns.dns-over-https.com
+*.dns.dns214412.com
 *.dnsbycomodo.com
 *.dnsenc.com
 *.doh-lb-atl.dnsflex.com
@@ -919,6 +921,7 @@
 *.dns.wendly.com
 *.whatcaniplay.com
 *.dmithk.whzxc.com
+*.adguard.wildvideozoo.com
 *.adguard.willhotard.com
 *.dns.wincservices.com
 *.dns3.wistarip.com
@@ -957,6 +960,7 @@
 *.xyz2.zmjflow.com
 *.xyz3.zmjflow.com
 *.dns.zmobiletech.com
+*.dns2.zmobiletech.com
 *.cdn.zovcor.com
 *.httpdns.zybang.com
 *.dns.unitech.company
@@ -1385,6 +1389,7 @@
 *.jcdns.fun
 *.x.laoban.fun
 *.adhome.maige.fun
+*.adguardhome.mangowreath.fun
 *.dns.syang.fun
 *.dns.zky666.fun
 *.dns.zyxienn.fun
@@ -1608,6 +1613,7 @@
 *.dns.thouse.qzz.io
 *.dns.yassinserv.qzz.io
 *.zouter.zhang3118.qzz.io
+*.dns.redlinelabs.io
 *.doh.rezhajul.io
 *.adguard.richardapplegate.io
 *.safesurfer.io
@@ -1857,6 +1863,7 @@
 *.antrekot.name
 *.domain.name
 *.dns.therifleman.name
+*.vihoma.name
 *.bh.wael.name
 *.dns.wael.name
 *.dns.0x55.net
@@ -2050,6 +2057,7 @@
 *.pihole3.hoerli.net
 *.pihole4.hoerli.net
 *.isolacje.homeip.net
+*.ts-dns.homeip.net
 *.resolver1.hosting-cloud.net
 *.resolver2.hosting-cloud.net
 *.dns.hostux.net
@@ -2442,6 +2450,7 @@
 *.rsanchez88.duckdns.org
 *.sabeendns.duckdns.org
 *.salvadoserver.duckdns.org
+*.sanopen.duckdns.org
 *.secdnsencr.duckdns.org
 *.site-2.duckdns.org
 *.site-3.duckdns.org
@@ -2459,6 +2468,7 @@
 *.unixfox.duckdns.org
 *.vasya-dns.duckdns.org
 *.vdskn.duckdns.org
+*.voxda-dns2.duckdns.org
 *.wanttolearndns3.duckdns.org
 *.wired-guardian.duckdns.org
 *.workcavestl.duckdns.org
@@ -2981,8 +2991,10 @@
 *.bobr.netphoenix.ru
 *.rockstars.netphoenix.ru
 *.dns.omee4.ru
+*.brazil.one-telecom.ru
 *.dns.pastorov.ru
 *.wg.pastorov.ru
+*.dns2.pc-assist.ru
 *.vendetta.pekoron.ru
 *.dns.petqa.ru
 *.door.plasmadancer.ru
@@ -3038,7 +3050,6 @@
 *.doh.xorlet.ru
 *.dns.yandex.ru
 *.ns6.ygy.ru
-*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.d.zhanchuraevv.ru
@@ -3210,6 +3221,7 @@
 *.agh.xinfeng16m.top
 *.dns.ycode.top
 *.dns.yingroad.top
+*.fei.youtop.top
 *.dns.yyaan.top
 *.zhengkaiyun.top
 *.zulkas.top
@@ -3359,6 +3371,7 @@
 *.ads.hunga1k47.win
 *.agh.kyusang.win
 *.dns.meeo.win
+*.dns.plasx.win
 *.dns.rinux.win
 *.roycom.win
 *.dns.sshub.win
@@ -3491,6 +3504,7 @@
 *.tr.league1.xyz
 *.dns.libost.xyz
 *.us.libost.xyz
+*.nxs.likeoo.xyz
 *.adg.lintasjrg.xyz
 *.lukscasino-542-tr.xyz
 *.dns.maolaohei.xyz

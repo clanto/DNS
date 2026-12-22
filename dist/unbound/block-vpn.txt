@@ -385,7 +385,6 @@
 *.theproxy.bz
 *.freeproxy.ca
 *.quesosrammerhaha.l5.ca
-*.for.my.subscribers.gg.schools.l5.ca
 *.myproxy.ca
 *.ne1.ca
 *.vps-11cf82ff.vps.ovh.ca
@@ -1818,11 +1817,12 @@
 *.m.athislife.bostoncareercounselor.com
 *.brightfuture.bostoncareercounselor.com
 *.scien.ceislife.bostoncareercounselor.com
-*.christianprince.bostoncareercounselor.com
 *.college.bostoncareercounselor.com
 *.bostoncareer-chose.com.bostoncareercounselor.com
+*.mathislif.e.bostoncareercounselor.com
 *.scienceislif.e.bostoncareercounselor.com
 *.scienc.eislife.bostoncareercounselor.com
+*.g.eometryislife.bostoncareercounselor.com
 *.geom.etryislife.bostoncareercounselor.com
 *.mathisli.fe.bostoncareercounselor.com
 *.frittledb.bostoncareercounselor.com
@@ -1842,6 +1842,7 @@
 *.library.bostoncareercounselor.com
 *.geometryis.life.bostoncareercounselor.com
 *.idk.lol-fr.bostoncareercounselor.com
+*.mathislife.bostoncareercounselor.com
 *.geo.metryislife.bostoncareercounselor.com
 *.wwww.o.bostoncareercounselor.com
 *.ge.ometryislife.bostoncareercounselor.com
@@ -4001,6 +4002,7 @@
 *.leidian123.com
 *.leidian88.com
 *.leitingvpn1.com
+*.les-vpn.com
 *.let-vpn.com
 *.lets-connect-kuailian.com
 *.lets-go-connect.com
@@ -6534,6 +6536,7 @@
 *.coolvpn.help
 *.dpivpn.help
 *.durevvpn.help
+*.easy-vpn.help
 *.edgevpn.help
 *.evavpn.help
 *.fixvpn.help
@@ -9599,7 +9602,6 @@
 *.business-integration.online
 *.bv33.online
 *.bxv88.online
-*.cgahwtlh3.online
 *.chatgptspro.online
 *.clashvpn.online
 *.classroomip.online

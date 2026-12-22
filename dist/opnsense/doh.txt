@@ -253,6 +253,7 @@ adguard.vozersky.com
 adguard.wallura.eu
 adguard.where.tf
 adguard.wifri.space
+adguard.wildvideozoo.com
 adguard.willhotard.com
 adguard.workx.dev
 adguard.x88x.xyz
@@ -292,6 +293,7 @@ adguardhome.favrep.ovh
 adguardhome.fr.couli.fr
 adguardhome.ittoolman.top
 adguardhome.lucignano.cloudns.cl
+adguardhome.mangowreath.fun
 adguardhome.softcloud.pe
 adgx.vexnet.ro
 adh.51st.top
@@ -484,6 +486,7 @@ borisov.page
 botclassic.com
 br.lfac.net.br
 br2.lezainski.com
+brazil.one-telecom.ru
 bre01.dnscry.pt
 bt.luoo.cc
 bts01.dnscry.pt
@@ -879,6 +882,7 @@ dns.dns-heimdall.com
 dns.dns-vanhuynh.click
 dns.dns.asovarenko.ru
 dns.dns.tbnk.ca
+dns.dns214412.com
 dns.dnsguard.pub
 dns.dnshome.de
 dns.dnswarden.com
@@ -1257,6 +1261,7 @@ dns.petqa.ru
 dns.phillipjberry.net
 dns.pierzchlewicz.pl
 dns.pine-home.de
+dns.plasx.win
 dns.pleymor.com
 dns.ploshadi.ru
 dns.pnh.my.id
@@ -1289,6 +1294,7 @@ dns.ramsky.my.id
 dns.rawalker.co.nz
 dns.rbn.gr
 dns.redhosting.com.ar
+dns.redlinelabs.io
 dns.redroot.cc
 dns.redvau.lt
 dns.reitmeier.me
@@ -1556,6 +1562,7 @@ dns2.nextdns.io
 dns2.nhgnet.de
 dns2.nordvpn.com
 dns2.nubecita.biz
+dns2.pc-assist.ru
 dns2.porteii.com
 dns2.prima-solusindo.com
 dns2.rhscz.eu
@@ -1566,6 +1573,7 @@ dns2.sarakas.net
 dns2.slowb.ro
 dns2.st4rs.net
 dns2.thylacine.co.nz
+dns2.zmobiletech.com
 dns3.von-ah.com
 dns3.wistarip.com
 dns35.allone.dpdns.org
@@ -1718,6 +1726,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1762,7 +1771,6 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
-doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
@@ -1848,6 +1856,7 @@ f4f.es
 facomunit.ddns.net
 family-filter-dns.cleanbrowsing.org
 family.adguard-dns.com
+family.adguarddns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
 family.dns.dremaxx.com
@@ -1868,6 +1877,7 @@ fdns1.dismail.de
 fdns2.dismail.de
 fee4alpha.win
 feellike.mooo.com
+fei.youtop.top
 fennec.blackyfox.net
 fet02.dnscry.pt
 fezgate.ovh
@@ -1913,7 +1923,6 @@ geg01.dnscry.pt
 genielee.duckdns.org
 geniimisli.duckdns.org
 genscorp.es
-getdnsapi.net
 gigatapbot.top
 ginnungagap.rabenhain.net
 gitea.sukon.idv.tw
@@ -2133,6 +2142,7 @@ jp.559299366.xyz
 jp.95576.app
 jp.hannielzhang.com
 jp01.dns4me.net
+jp1.dns.biuwk.com
 jp193.flyzhouyc.win
 jp2.ooroot.com
 jpdns.cola16.app
@@ -2395,6 +2405,7 @@ nsec.arnor.org
 nsnacho.sytes.net
 nue01.dnscry.pt
 nvi-dns.bitdefender.net
+nxs.likeoo.xyz
 ny.pramanik.com
 nyc01.dnscry.pt
 nz01.dns4me.net
@@ -2639,6 +2650,7 @@ safesurfer.io
 salvadoserver.duckdns.org
 sams.adg.siudzinski.net
 sandbox.opendns.com
+sanopen.duckdns.org
 sao01.dnscry.pt
 sarawut.ddns.net
 sascha-rabold.de
@@ -2818,6 +2830,7 @@ triton.musor-tko.ru
 trovs.ru
 truta.org
 trytackle.ddns.net
+ts-dns.homeip.net
 tsr01.dnscry.pt
 ttag.dns.nomu.pw
 tuandns.duckdns.org
@@ -2908,6 +2921,7 @@ vendetta.pekoron.ru
 veraris.online
 vernikpro.ru
 vie01.dnscry.pt
+vihoma.name
 villi.shurakenas.ru
 vir.accesscam.org
 virmamp33.sytes.net
@@ -2920,6 +2934,7 @@ vorlif.org
 vova.vpn.i81.ru
 vovale.px.i81.ru
 vovale.vpn.i81.ru
+voxda-dns2.duckdns.org
 voyage-s01.cloudku.technology
 voyage-s02.cloudku.technology
 vpn.stroialliance.com

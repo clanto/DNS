@@ -10236,6 +10236,7 @@
 *.bant-marketing.com
 *.smetrics.banter.com
 *.banterx.com
+*.banyanweb.com
 *.somni.banzel.com
 *.logger.baofeng.com
 *.health.info.baptisthealth.com
@@ -10970,6 +10971,7 @@
 *.bloomintelligence.com
 *.bloomreach.com
 *.bloomsend.com
+*.bloomsfair.com
 *.blossomdigitalemailstats.com
 *.blossomforyou.com
 *.blotburn.com
@@ -13380,6 +13382,7 @@
 *.marketing.communityassociationmanagement.com
 *.links.communitycarehelp.com
 *.mdws.communityfirst-cu.com
+*.commzen.com
 *.hbfpvm.comolib.com
 *.somniture.compactappliance.com
 *.tracking.compactappliance.com
@@ -15821,6 +15824,7 @@
 *.info.edriving.com
 *.edshowpigs.com
 *.info.edtrainingcenter.com
+*.educationbyte.com
 *.educationcar.com
 *.et.educationdynamics.com
 *.widget.educationdynamics.com
@@ -40112,6 +40116,7 @@
 *.cgqkhc.trendyol.com
 *.metrics.trendyol.com
 *.smetrics.trendyol.com
+*.metrics.tresorit.com
 *.communication.treston.com
 *.t.treventscomplex.com
 *.marketing.trextape.com
@@ -40439,6 +40444,7 @@
 *.twistloss.com
 *.twistsweater.com
 *.twitstat.com
+*.analytics.twitter.com
 *.twochihuahuas.com
 *.twofishweb.com
 *.twointj.com

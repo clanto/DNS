@@ -29700,6 +29700,7 @@
 *.vipswingclub.com
 *.viraatlabs.com
 *.viralbanner.com
+*.viralblade.com
 *.viralpep.com
 *.viralproxy.com
 *.virginiaproxy.com
@@ -76654,7 +76655,6 @@
 *.newsborg.org
 *.newyorkproxy.org
 *.nfan.org
-*.ngers.org
 *.nicetestimonial.org
 *.nightproxy.org
 *.nimje.org

@@ -1213,7 +1213,6 @@
 *.4url.cc
 *.5or.cc
 *.645.cc
-*.88nb.cc
 *.9o9.cc
 *.adesta.cc
 *.adurly.cc
@@ -109478,6 +109477,7 @@
 *.edm.to
 *.tw.epac.to
 *.escape.to
+*.fanlink.to
 *.fff.to
 *.ffm.to
 *.flx.to
