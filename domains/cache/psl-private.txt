@@ -635,7 +635,6 @@ co.bn
 co.business
 co.ca
 co.com
-co.cv
 co.cz
 co.de
 co.dk
@@ -1793,7 +1792,6 @@ kinghost.net
 kingston.wa.us
 kirara.st
 kk5.uk
-kleap.io
 kliv.site
 knowsitall.info
 knx-server.net
@@ -2001,7 +1999,6 @@ meinforum.net
 mel.cloudlets.com.au
 members.linode.com
 memset.net
-merka.space
 merseine.nu
 messerli.app
 messwithdns.com
@@ -2328,7 +2325,6 @@ onid.ca
 oninferno.net
 online-server.cloud
 online.th
-onmajoriso.com
 onporter.run
 onrender.com
 onstacks.site
@@ -2459,7 +2455,6 @@ preview.site
 preview.vekrunapp.com
 preview.xmit.co
 prg1-zerops.zone
-pride.moe
 primetel.cloud
 priv.at
 priv.instances.scw.cloud
@@ -2963,6 +2958,7 @@ schulplattform.de
 schulserver.de
 scrapper-site.net
 scrapping.cc
+scrysec.com
 scw.site
 sdscloud.pl
 se.eu.org

@@ -13263,6 +13263,7 @@
 *.tracking.cognyte.com
 *.track.coherentpath.com
 *.cohesionapps.com
+*.cohesivemind.com
 *.ingest.coincodex.com
 *.mixpanel-proxy.coingecko.com
 *.invite.coinmine.com
@@ -53408,6 +53409,7 @@
 *.dm-event.net
 *.dmanalytics1.net
 *.dmtrk.net
+*.doghunter.net
 *.www.domainanalytics.net
 *.dotmetrics.net
 *.googleads.g.doubleclick.net

@@ -10851,6 +10851,7 @@
 ||curious.cognyte.com^
 ||tracking.cognyte.com^
 ||track.coherentpath.com^
+||cohesivemind.com^
 ||ingest.coincodex.com^
 ||mixpanel-proxy.coingecko.com^
 ||invite.coinmine.com^
@@ -38337,6 +38338,7 @@
 ||www.discovertrail.net^
 ||dlxpix.net^
 ||dm-event.net^
+||doghunter.net^
 ||www.domainanalytics.net^
 ||td.doubleclick.net^
 ||sp.dpgmedia.net^

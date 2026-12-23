@@ -1271,7 +1271,6 @@ dns.polatarasan.com.tr
 dns.pondokngunut.ponpes.id
 dns.porteii.com
 dns.powerbs.net
-dns.practicallyunhackable.com
 dns.prajwolbikramadhikari.com.np
 dns.privateservices.pro
 dns.proprietarypenguin.com
@@ -1346,7 +1345,6 @@ dns.shecan.ir
 dns.shiza.foo
 dns.shrike.ru
 dns.sildom.me
-dns.simplylinux.ch
 dns.sindominio.net
 dns.sinhrofazotron.de
 dns.skous.dedyn.io
@@ -1775,6 +1773,7 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
