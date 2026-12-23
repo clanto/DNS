@@ -68185,7 +68185,6 @@
 ||shrnk.link^
 ||shrtme.link^
 ||shrtq.link^
-||sicepat.link^
 ||sidji.link^
 ||siguiente.link^
 ||simpleurl.link^
@@ -78878,7 +78877,6 @@
 ||elx.site^
 ||empukjeru.site^
 ||eranmoney.site^
-||fastslinks.site^
 ||firstcontact.site^
 ||free-proxy.site^
 ||freememoryapp.site^
@@ -79132,6 +79130,7 @@
 ||proxy.skc.su^
 ||sku.su^
 ||suo.su^
+||tri.su^
 ||unblock.su^
 ||vrv.su^
 ||yal.su^
@@ -117886,7 +117885,6 @@
 ||techysarefat.co.uk^
 ||teenhubs.co.uk^
 ||teh-best.co.uk^
-||thekb.co.uk^
 ||thesyn.co.uk^
 ||thewebproxy.co.uk^
 ||thingsinlifearefree.co.uk^

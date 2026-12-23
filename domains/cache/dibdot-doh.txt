@@ -355,7 +355,6 @@ dns.dyn1.de
 dns.dynx.pro
 dns.easyhns.com
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -404,7 +403,6 @@ dns.google
 dns.google.com
 dns.grqu.de
 dns.guard.io
-dns.guardmydns.com
 dns.gutwe.in
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
@@ -548,7 +546,6 @@ dns.pierzchlewicz.pl
 dns.pizzari.me
 dns.pnh.my.id
 dns.porteii.com
-dns.practicallyunhackable.com
 dns.psociety.de
 dns.pub
 dns.pumpkinvrar.com
@@ -868,6 +865,7 @@ dot1.appliedprivacy.net
 dotdns.cryptroute.com
 doth.huque.com
 draco.plan9-ns2.com
+droyd.top
 dtw01.dnscry.pt
 dub01.dnscry.pt
 dukun.de
@@ -924,7 +922,6 @@ fuchur.pentament.de
 fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
 geg01.dnscry.pt
-getdnsapi.net
 google-public-dns-a.google.com
 google-public-dns-b.google.com
 goose.buckyfan.net

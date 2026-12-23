@@ -903,7 +903,6 @@ dns.dzkji.cn
 dns.easyhns.com
 dns.echpochmak-club.ru
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edgeworkssystems.ca
 dns.efficientdocuments.com
 dns.ekinao.com
@@ -985,7 +984,6 @@ dns.grinevich.eu
 dns.groupesaintmichel.fr
 dns.grqu.de
 dns.guard.io
-dns.guardmydns.com
 dns.gupthabrothers.in
 dns.gussguss.ovh
 dns.gutwe.in
@@ -1345,6 +1343,7 @@ dns.shecan.ir
 dns.shiza.foo
 dns.shrike.ru
 dns.sildom.me
+dns.simplylinux.ch
 dns.sindominio.net
 dns.sinhrofazotron.de
 dns.skous.dedyn.io
@@ -1544,7 +1543,6 @@ dns19.854000.xyz
 dns2.anuar.me
 dns2.bortus.io
 dns2.cbio.top
-dns2.cybrespace.net
 dns2.digitale-gesellschaft.ch
 dns2.fawz.de
 dns2.feear.se
@@ -1770,10 +1768,10 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
+doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2001,6 +1999,7 @@ hkt.kozow.com
 hnsdoh.com
 hockaday.synology.me
 hole.elbschloss.xyz
+home.19981108.xyz
 home.azagra.dev
 home.basthorst.eu
 home.dlinkddns.com
@@ -2540,7 +2539,6 @@ quangdo92.dynu.net
 quantumpulse.dev
 qucloud.uk
 query.hdns.io
-query.mobyds.com
 quic.lol
 rafi.dynns.com
 rajs.life
@@ -2774,7 +2772,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr

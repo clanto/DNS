@@ -2689,7 +2689,6 @@
 ||dns.dynx.pro^
 ||gl33tch.pro^
 ||httpdns.pro^
-||ntwrkh.pro^
 ||dns.privateservices.pro^
 ||cdn.refined.pro^
 ||adguard.app.sabino.pro^
@@ -3050,6 +3049,7 @@
 ||doh.xorlet.ru^
 ||dns.yandex.ru^
 ||ns6.ygy.ru^
+||doh.yspv.ru^
 ||dns.ytpom.ru^
 ||dns2.ytpom.ru^
 ||d.zhanchuraevv.ru^
