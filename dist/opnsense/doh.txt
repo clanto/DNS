@@ -4,6 +4,7 @@
 1.dns.noridev.moe
 1.rdnls.ru
 1.rock-review.ru
+10.ln7371.top
 123000123.xyz
 14921004.xyz
 1735r.ru
@@ -1772,6 +1773,8 @@ doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2772,6 +2775,7 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
+tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr

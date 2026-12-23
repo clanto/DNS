@@ -28351,6 +28351,7 @@
 *.tinlyy.com
 *.proxy.tinos-tinos.com
 *.unblockism.tinos-tinos.com
+*.tiny-l.com
 *.tiny-links.com
 *.tiny123.com
 *.tiny1z.com
@@ -34079,7 +34080,6 @@
 *.shorter.gg
 *.shorturl.gg
 *.shr.gg
-*.shrink.gg
 *.slot633.gg
 *.thts.gg
 *.tr-boom.tr.gg
@@ -68078,7 +68078,6 @@
 *.lef.link
 *.leit.link
 *.linea.link
-*.link2link.link
 *.linkloom.link
 *.linkthis.link
 *.lite.link
@@ -68389,7 +68388,6 @@
 *.goninja.live
 *.goodnessokparaeke.live
 *.google-meet-join-live-video-chat-invites.live
-*.googleidmaps.live
 *.googleonline.live
 *.groupsexting.live
 *.gskvn.live

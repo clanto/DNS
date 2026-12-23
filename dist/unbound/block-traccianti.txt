@@ -170,6 +170,7 @@
 *.s.imagica.ai
 *.incight.ai
 *.included.ai
+*.innkeepr.ai
 *.inpowered.ai
 *.insent.ai
 *.nlog.instajob.ai
@@ -9858,6 +9859,7 @@
 *.tracking.automotivemastermind.com
 *.autonavi.com
 *.smetrics.autonews.com
+*.autoooze.com
 *.autoowns.com
 *.www2s.autopartsgiant.com
 *.www2.autopartsplace.com
@@ -14257,6 +14259,7 @@
 *.d4insight.com
 *.d8adriven.com
 *.d93ndtrk.com
+*.collect.daangn.com
 *.daasity.com
 *.saa.dabl.com
 *.download.dackinc.com
@@ -17244,6 +17247,7 @@
 *.fico.com
 *.ficoanalyticcloud.com
 *.data.notificaciones.ficohsa.com
+*.fictioncoop.com
 *.app.campaigns.fidelity.com
 *.images.campaigns-qa.fidelity.com
 *.cfa.fidelity.com
@@ -17593,6 +17597,7 @@
 *.app.flykitt.com
 *.app.qa.flykitt.com
 *.k.flynas.com
+*.flyrighttees.com
 *.flystranger.com
 *.flysupercars.com
 *.info.flytevu.com
@@ -17746,6 +17751,7 @@
 *.mktg.forrester.com
 *.fortbeach.com
 *.forthea.com
+*.forthsocial.com
 *.go.fortifybuildingsolutions.com
 *.lantern.fortinet.com
 *.metrics.fortinet.com
@@ -17965,6 +17971,7 @@
 *.friendbuy.com
 *.friendlycrayon.com
 *.friendlyfold.com
+*.friendlylook.com
 *.seniorliving.friendshipvillageaz.com
 *.invitation.friendshipwallet.com
 *.friendwool.com
@@ -18217,6 +18224,7 @@
 *.secure.garm9yuma.com
 *.www.garm9yuma.com
 *.ebreid.garneroarredamenti.com
+*.garterbox.com
 *.images.digital-markets.gartner.com
 *.elqact.gartner.com
 *.fpc.gartner.com
@@ -18692,6 +18700,7 @@
 *.wvrukp.globalcyclingnetwork.com
 *.globaldata.com
 *.marcomauto.globalfoundries.com
+*.globalgloss.com
 *.bdickh.globalgolf.com
 *.metrics.globalgolf.com
 *.globalgridsystems.com
@@ -23965,6 +23974,7 @@
 *.marketing.lystek.com
 *.lystloc.com
 *.t-s.lyticportfolio.com
+*.lytics.com
 *.lyypty8trk.com
 *.lzqoop8trk.com
 *.m-factor.com
@@ -36135,6 +36145,7 @@
 *.os.send2fax.com
 *.link.sendbirdie.com
 *.sendergen.com
+*.sendhark.com
 *.visit.sendheirloom.com
 *.sendinblast.com
 *.sendingpanel.com
@@ -42664,6 +42675,7 @@
 *.metrics.workingadvantage.com
 *.smetrics.workingadvantage.com
 *.starget.workingadvantage.com
+*.workingeagle.com
 *.workoperation.com
 *.workplacelight.com
 *.reg.workspace-connect.com
@@ -48922,6 +48934,7 @@
 *.link.team.bnext.io
 *.boldmetrics.io
 *.stats.boringproxy.io
+*.botnot.io
 *.branch.io
 *.brandlock.io
 *.s.brin.io
@@ -49196,6 +49209,7 @@
 *.campaigns.impactive.io
 *.impel.io
 *.redirect.indacar.io
+*.inflection.io
 *.infoip.io
 *.link.inklusiv.io
 *.inmobi-choice.io
