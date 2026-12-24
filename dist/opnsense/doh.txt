@@ -718,6 +718,7 @@ dns.acezy.top
 dns.adfreedns.org
 dns.adguard-dns.com
 dns.adguard.com
+dns.adguarddns.com
 dns.adnull.com
 dns.adriason.co.uk
 dns.aebas.com
@@ -885,7 +886,6 @@ dns.dns.asovarenko.ru
 dns.dns.tbnk.ca
 dns.dns214412.com
 dns.dnsguard.pub
-dns.dnshome.de
 dns.dnswarden.com
 dns.dobre.pt
 dns.doh.best
@@ -1178,7 +1178,6 @@ dns.moog.sh
 dns.moondip.net
 dns.moonssif.com
 dns.moraes.tech
-dns.moraru.net
 dns.mstolik.org
 dns.mtoo.vip
 dns.muellerstech.de
@@ -1773,8 +1772,6 @@ doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2249,6 +2246,7 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org

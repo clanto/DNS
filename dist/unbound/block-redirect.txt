@@ -18499,7 +18499,6 @@
 *.kitabi.fpimp.com
 *.prooxy.fpimp.com
 *.fpiu.com
-*.fptlink.com
 *.fpum.com
 *.fpx0.com
 *.fr33pr0xy.com
@@ -26806,7 +26805,6 @@
 *.shroudproxy.com
 *.shrten.com
 *.shrtfly.com
-*.shrtlist.com
 *.shrtlnk.com
 *.shrtso.com
 *.shrturl.com
@@ -36627,7 +36625,6 @@
 *.sdhigndesigns.in
 *.sedot.in
 *.seguridad.in
-*.senc.in
 *.poxi.sere.in
 *.sevenpercent.in
 *.shlink.in
@@ -69195,7 +69192,6 @@
 *.moxe.me
 *.mshp.me
 *.mub.me
-*.muj.me
 *.mumy.me
 *.mupf.me
 *.mytat.me

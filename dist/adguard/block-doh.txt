@@ -323,6 +323,7 @@
 ||dns-unfiltered.adguard.com^
 ||adguard-dns.com^
 ||adguardaaron.com^
+||dns.adguarddns.com^
 ||family.adguarddns.com^
 ||dns.adnull.com^
 ||dns.adrianlam.com^
