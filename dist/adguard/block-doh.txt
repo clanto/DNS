@@ -2783,7 +2783,6 @@
 ||phx01.dnscry.pt^
 ||prg01.dnscry.pt^
 ||rdd01.dnscry.pt^
-||rix01.dnscry.pt^
 ||sao01.dnscry.pt^
 ||sea01.dnscry.pt^
 ||sel02.dnscry.pt^
@@ -3202,6 +3201,7 @@
 ||servis4u.top^
 ||s1.srch.top^
 ||adguard.stoian.top^
+||local.sufly.top^
 ||dns.taoday.top^
 ||thenotionplus.top^
 ||dns.thiz.top^

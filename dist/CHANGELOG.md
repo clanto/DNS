@@ -3,6 +3,85 @@
 > Generato da `scripts/changelog.py` a ogni build: aggiunte e rimozioni rispetto alla versione precedente.
 > Ultime voci in alto. Per gli IP è indicata la fonte (`ip/cache/`) o `manuale`.
 
+## 2026-12-24 22:57 UTC
+
+- `dist/ip/all-scuole-v4.txt`: +211 / -203 (totale 47630)
+  - aggiunte: `100.51.43.136` (dibdot-doh-v4), `100.55.104.30` (dibdot-doh-v4), `100.59.147.220` (dibdot-doh-v4), `104.221.109.83` (shadowwhisperer-threats), `104.251.44.94` (shadowwhisperer-threats), `105.107.188.168` (tor-relay), `107.159.10.124` (shadowwhisperer-threats), `108.244.47.41` (tor-relay) e altre 203
+  - rimosse: `100.29.119.37`, `101.96.195.62`, `102.113.72.26`, `102.68.99.63`, `103.187.147.214`, `103.233.206.154`, `103.60.242.169`, `106.13.182.16` e altre 195
+- `dist/ip/all-scuole-v6.txt`: +34 / -52 (totale 3986)
+  - aggiunte: `2001:9e8:4003:9c04:6b4:feff:fe9b:eb1d` (dibdot-doh-v6), `2001:b011:d000:16be:211:32ff:fe79:26cd` (dibdot-doh-v6), `2003:180:2:8100:0:4:0:53` (dibdot-doh-v6), `2003:180:2::4:0:53` (dibdot-doh-v6), `2400:2410:a8a1:9e00:b465:3554:fb5:91c1` (tor-relay), `2404:2280:180:0:3::c/127` (dibdot-doh-v6), `2408:8207:2691:be60:2f1:f3ff:fe20:3c75` (dibdot-doh-v6), `2600:1702:6e60:b560::44` (tor-relay) e altre 26
+  - rimosse: `2001:19f0:4400:4025:5400:7ff:fe2f:23f1`, `2001:19f0:c800:20f9::1337:c0de`, `2001:41c8:51:490:feff:ff:fe00:3214`, `2001:4ba0:cafe:a28::1`, `2001:550:2:38::28:2`, `2001:67c:fd0:102:9d::a`, `2001:9e8:4003:94cf:6b4:feff:fe9b:eb1d`, `2001:b011:d000:35d5:211:32ff:fe79:26cd` e altre 44
+- `dist/ip/all-v4.txt`: +209 / -197 (totale 38529)
+  - aggiunte: `100.51.43.136` (dibdot-doh-v4), `100.55.104.30` (dibdot-doh-v4), `100.59.147.220` (dibdot-doh-v4), `104.221.109.83` (shadowwhisperer-threats), `104.251.44.94` (shadowwhisperer-threats), `105.107.188.168` (tor-relay), `107.159.10.124` (shadowwhisperer-threats), `108.244.47.41` (tor-relay) e altre 201
+  - rimosse: `100.29.119.37`, `101.96.195.62`, `102.113.72.26`, `102.68.99.63`, `103.187.147.214`, `103.233.206.154`, `103.60.242.169`, `106.13.182.16` e altre 189
+- `dist/ip/all-v6.txt`: +33 / -51 (totale 3472)
+  - aggiunte: `2001:9e8:4003:9c04:6b4:feff:fe9b:eb1d` (dibdot-doh-v6), `2001:b011:d000:16be:211:32ff:fe79:26cd` (dibdot-doh-v6), `2003:180:2:8100:0:4:0:53` (dibdot-doh-v6), `2003:180:2::4:0:53` (dibdot-doh-v6), `2400:2410:a8a1:9e00:b465:3554:fb5:91c1` (tor-relay), `2404:2280:180:0:3::c/127` (dibdot-doh-v6), `2408:8207:2691:be60:2f1:f3ff:fe20:3c75` (dibdot-doh-v6), `2600:1702:6e60:b560::44` (tor-relay) e altre 25
+  - rimosse: `2001:19f0:4400:4025:5400:7ff:fe2f:23f1`, `2001:19f0:c800:20f9::1337:c0de`, `2001:41c8:51:490:feff:ff:fe00:3214`, `2001:4ba0:cafe:a28::1`, `2001:550:2:38::28:2`, `2001:67c:fd0:102:9d::a`, `2001:9e8:4003:94cf:6b4:feff:fe9b:eb1d`, `2001:b011:d000:35d5:211:32ff:fe79:26cd` e altre 43
+- `dist/ip/c2-v4.txt`: +12 / -0 (totale 1259)
+  - aggiunte: `157.20.27.124` (tweetfeed-ip), `172.86.85.187` (tweetfeed-ip), `196.251.102.146` (tweetfeed-ip), `202.170.75.76` (tweetfeed-ip), `212.34.138.33` (tweetfeed-ip), `213.111.149.219` (tweetfeed-ip), `23.94.252.63` (tweetfeed-ip), `39.107.221.6` (tweetfeed-ip) e altre 4
+- `dist/ip/doh-v4.txt`: +35 / -35 (totale 1342)
+  - aggiunte: `100.51.43.136` (dibdot-doh-v4), `100.55.104.30` (dibdot-doh-v4), `100.59.147.220` (dibdot-doh-v4), `109.250.205.250` (dibdot-doh-v4), `123.121.235.134` (dibdot-doh-v4), `129.80.39.60` (dibdot-doh-v4), `147.79.72.230` (dibdot-doh-v4), `152.233.50.2` (dibdot-doh-v4, x4b-vpn-v4) e altre 27
+  - rimosse: `100.29.119.37`, `102.113.72.26`, `109.250.205.121`, `137.220.48.110`, `138.199.149.249`, `148.135.128.224`, `155.102.176.81`, `155.102.176.82/31` e altre 27
+- `dist/ip/doh-v6.txt`: +16 / -16 (totale 717)
+  - aggiunte: `2001:9e8:4003:9c04:6b4:feff:fe9b:eb1d` (dibdot-doh-v6), `2001:b011:d000:16be:211:32ff:fe79:26cd` (dibdot-doh-v6), `2003:180:2:8100:0:4:0:53` (dibdot-doh-v6), `2003:180:2::4:0:53` (dibdot-doh-v6), `2404:2280:180:0:3::c/127` (dibdot-doh-v6), `2408:8207:2691:be60:2f1:f3ff:fe20:3c75` (dibdot-doh-v6), `2600:1f28:60:800:8b20:e5bb:bdc8:2e26` (dibdot-doh-v6), `2600:1f28:60:802:8127:dfcc:d1c9:595b` (dibdot-doh-v6) e altre 8
+  - rimosse: `2001:550:2:38::28:2`, `2001:9e8:4003:94cf:6b4:feff:fe9b:eb1d`, `2001:b011:d000:35d5:211:32ff:fe79:26cd`, `2003:180:2:1000:0:4:0:53`, `2003:180:2:b000:0:4:0:53`, `2404:2280:205:0:3::58/127`, `2600:1f28:60:800:ccaa:1408:fce8:8aa1`, `2600:1f28:60:802:482a:e295:8e47:22c6` e altre 8
+- `dist/ip/inbound-v4.txt`: +3604 / -2596 (totale 92740)
+  - aggiunte: `1.13.9.242` (data-shield), `1.14.1.5` (data-shield), `1.165.15.138` (data-shield), `1.165.191.134` (data-shield), `1.193.63.233` (data-shield), `1.193.63.41` (data-shield), `1.193.63.60` (data-shield), `1.20.101.33` (data-shield) e altre 3596
+  - rimosse: `1.121.220.64`, `1.223.11.69`, `1.24.16.119`, `1.24.16.138`, `1.24.16.153`, `1.24.16.159`, `1.24.16.168`, `1.24.16.181` e altre 2588
+- `dist/ip/threat-v4.txt`: +114 / -111 (totale 30589)
+  - aggiunte: `104.221.109.83` (shadowwhisperer-threats), `104.251.44.94` (shadowwhisperer-threats), `107.159.10.124` (shadowwhisperer-threats), `116.214.114.56` (shadowwhisperer-threats), `129.222.196.25` (shadowwhisperer-threats), `135.126.224.240` (data-shield, shadowwhisperer-threats), `141.193.149.90` (shadowwhisperer-threats), `142.0.246.99` (shadowwhisperer-threats) e altre 106
+  - rimosse: `101.96.195.62`, `103.187.147.214`, `103.233.206.154`, `103.60.242.169`, `106.13.182.16`, `107.150.105.153`, `110.166.87.119`, `113.141.171.139` e altre 103
+- `dist/ip/tor-v4.txt`: +49 / -51 (totale 5521)
+  - aggiunte: `105.107.188.168` (tor-relay), `108.244.47.41` (tor-relay), `108.244.47.44` (tor-relay), `126.79.86.251` (tor-relay), `130.78.184.68` (tor-relay), `142.134.84.3` (tor-relay), `142.93.121.90` (tor-relay), `145.40.199.236` (tor-relay) e altre 41
+  - rimosse: `102.68.99.63`, `128.1.132.6`, `139.180.213.22`, `140.245.28.121`, `146.185.253.53`, `149.210.164.228`, `151.236.24.75`, `151.50.248.165` e altre 43
+- `dist/ip/tor-v6.txt`: +17 / -35 (totale 2755)
+  - aggiunte: `2400:2410:a8a1:9e00:b465:3554:fb5:91c1` (tor-relay), `2600:1702:6e60:b560::44` (tor-relay), `2600:3c01::f03c:91ff:fe79:31dd` (tor-relay), `2600:4040:a2be:3700:3176:6091:f231:442` (tor-relay), `2601:541:400:4c7e:a109:f060:3fea:b46` (tor-relay), `2604:a880:400:d1:0:5:2c51:c001` (tor-relay), `2a01:239:221:2c00::1` (tor-relay), `2a01:239:38c:6600::1` (tor-relay) e altre 9
+  - rimosse: `2001:19f0:4400:4025:5400:7ff:fe2f:23f1`, `2001:19f0:c800:20f9::1337:c0de`, `2001:41c8:51:490:feff:ff:fe00:3214`, `2001:4ba0:cafe:a28::1`, `2001:67c:fd0:102:9d::a`, `2407:3640:2207:8882::1`, `2600:4040:a2be:3700:e077:be2b:6f12:9c47`, `2602:ff16:1:10e7::1` e altre 27
+- `dist/ip/vpn-v4.txt`: +6 / -8 (totale 9596)
+  - aggiunte: `135.136.116.0/23` (x4b-vpn-v4), `135.136.118.0/24` (x4b-vpn-v4), `23.230.125.0/24` (x4b-vpn-v4), `45.38.140.0/24` (x4b-vpn-v4), `46.202.117.0/24` (x4b-vpn-v4), `83.94.88.0/24` (x4b-vpn-v4)
+  - rimosse: `135.136.116.0/24`, `163.245.61.0/24`, `164.138.0.0/24`, `176.53.168.0/24`, `185.140.163.0/24`, `212.107.6.0/24`, `9.247.27.0/24`, `9.247.36.0/24`
+- `dist/ip/vpn-v6.txt`: +1 / -1 (totale 597)
+  - aggiunte: `2a0f:93c1:200::/40` (x4b-vpn-v6)
+  - rimosse: `2a11:8e87::/32`
+- `dist/adguard/block-doh.txt`: +1 / -1 (totale 3550)
+  - aggiunte: `||local.sufly.top^`
+  - rimosse: `||rix01.dnscry.pt^`
+- `dist/adguard/block-malware-strict.txt`: +146 / -109 (totale 86014)
+  - aggiunte: `||0602131.mactv10.xyz^`, `||08227786.kitamuravalves.com^`, `||09203976.4438x13.com^`, `||102015.37appdh.de^`, `||10wu75x8.wangzhizxk6.sbs^`, `||124094_ejxgv4sknak7xe0tzq2q.908hnjb3.top^`, `||186802.xyz^`, `||222415.cc^` e altre 138
+  - rimosse: `||abadit5rckd.com^`, `||aitradingbots-app.com^`, `||app-hyperilquid.org^`, `||aureoncorevix.digital^`, `||babywarepromo.com^`, `||bitcoinplatform.digital^`, `||bk8.click^`, `||blizzerdpro.digital^` e altre 101
+- `dist/adguard/block-malware.txt`: +442 / -399 (totale 149399)
+  - aggiunte: `||0602131.mactv10.xyz^`, `||08227786.kitamuravalves.com^`, `||09203976.4438x13.com^`, `||102015.37appdh.de^`, `||10wu75x8.wangzhizxk6.sbs^`, `||124094_ejxgv4sknak7xe0tzq2q.908hnjb3.top^`, `||186802.xyz^`, `||1cba.uz^` e altre 434
+  - rimosse: `||access.calculations.digital^`, `||acessopj-digital.click^`, `||adroite-capitorc.cfd^`, `||adsdk5.cc^`, `||africapital-ai.online^`, `||afthsrv.bond^`, `||agritechza.com^`, `||aitoolsapp.digital^` e altre 391
+- `dist/adguard/block-pirateria.txt`: +4 / -7 (totale 65110)
+  - aggiunte: `||0123movieson.pro^`, `||lordfilmzombie.lat^`, `||multimovies.online^`, `||streamingcommunityz.ch^`
+  - rimosse: `||aanimeinspiresetsy.online^`, `||katomen.online^`, `||katomen.store^`, `||kinox.codes^`, `||torrentsee88.com^`, `||vidify.top^`, `||yassflix.net^`
+- `dist/adguard/block-porno.txt`: +403 / -13414 (totale 322621)
+  - aggiunte: `||aaditisharma.com^`, `||absolutepenis.com^`, `||adanaescortgercek.com^`, `||adanaescorthaber.com^`, `||adanavipescort.com^`, `||ads.germanfriendfinder.com^`, `||adult66.net^`, `||adultxxxescorts.com^` e altre 395
+  - rimosse: `||00ii.cc^`, `||01hthhl4.cyou^`, `||01mx.cc^`, `||021sex.net^`, `||0274979h.cyou^`, `||02gsviu.cyou^`, `||02hgdz2.autos^`, `||02u0s0h.cyou^` e altre 13406
+- `dist/adguard/block-pubblicita-strict.txt`: +131 / -1 (totale 50956)
+  - aggiunte: `||2vni259j8bj2443.rest^`, `||6lotn37ejt2wr358wq8.cfd^`, `||9tn1u2hrqh282b52e.cfd^`, `||abmafjotb.de^`, `||aegiqdrbiaida.space^`, `||afvjhautdzapm.website^`, `||astreanmontes.cfd^`, `||atipmotet.com^` e altre 123
+  - rimosse: `||jackao.net^`
+- `dist/adguard/block-pubblicita.txt`: +131 / -1 (totale 70083)
+  - aggiunte: `||2vni259j8bj2443.rest^`, `||6lotn37ejt2wr358wq8.cfd^`, `||9tn1u2hrqh282b52e.cfd^`, `||abmafjotb.de^`, `||aegiqdrbiaida.space^`, `||afvjhautdzapm.website^`, `||astreanmontes.cfd^`, `||atipmotet.com^` e altre 123
+  - rimosse: `||jackao.net^`
+- `dist/adguard/block-redirect.txt`: +0 / -1 (totale 119987)
+  - rimosse: `||earnesst.website^`
+- `dist/adguard/block-traccianti-strict.txt`: +10 / -0 (totale 43732)
+  - aggiunte: `||friskyfever.com^`, `||fundguidebook.com^`, `||funnyhobby.com^`, `||log.shortbread.analytics.console.aws.a2z.com^`, `||log.shortbread.console.api.aws^`, `||rotproof.com^`, `||showntour.com^`, `||tools.shortbread.analytics.console.aws.a2z.com^` e altre 2
+- `dist/adguard/block-traccianti.txt`: +8 / -0 (totale 60441)
+  - aggiunte: `||friskyfever.com^`, `||fundguidebook.com^`, `||funnyhobby.com^`, `||log.shortbread.console.api.aws^`, `||rotproof.com^`, `||showntour.com^`, `||tools.shortbread.panorama.console.api.aws^`, `||voidcolor.com^`
+- `dist/adguard/block-vpn.txt`: +3 / -11 (totale 12304)
+  - aggiunte: `||cloudnetcdn.com^`, `||kuailianlvpn.com^`, `||vpvpay.ru^`
+  - rimosse: `||college.bostoncareercounselor.com^`, `||coolvpn.help^`, `||ge.ometryislife.bostoncareercounselor.com^`, `||jobfinder.bostoncareercounselor.com^`, `||lightspeedisass.shop^`, `||lightspeedisgay.cfd^`, `||linewize.broomleigh.org^`, `||raven-new.bostoncareercounselor.com^` e altre 3
+- `dist/opnsense/doh.txt`: +4 / -7 (totale 3066)
+  - aggiunte: `dns.sales-kbr.online`, `doh.niyawe.de`, `local.sufly.top`, `mask-canary.icloud.com`
+  - rimosse: `adguard.meddy94.de`, `atris.cyou`, `deep-henchman-excuse.cfd`, `doh1.b-cdn.net`, `doh2.b-cdn.net`, `e23a.mooo.com`, `xholgm.top`
+- `dist/opnsense/file-sharing.txt`: +0 / -1 (totale 410)
+  - rimosse: `files.to`
+- `dist/opnsense/vpn.txt`: +25 / -34 (totale 4900)
+  - aggiunte: `123torr.com`, `bienna.ru`, `classroom-a.wan64.de`, `classroom-b.wan64.de`, `domiaa.ru`, `en-proxy.com`, `getoutunblock.com`, `getsiteunblocked.com` e altre 17
+  - rimosse: `102-orp-diordna.b-cdn.net`, `114-etilobrut-diordna.b-cdn.net`, `1145145.com`, `401-0506.b-cdn.net`, `401-0507.b-cdn.net`, `401-retsam-swodniw.b-cdn.net`, `bmext1static.b-cdn.net`, `bmqan2static.b-cdn.net` e altre 26
+
 ## 2026-12-24 13:56 UTC
 
 - `dist/ip/all-scuole-v4.txt`: +2764 / -1887 (totale 47622)
@@ -8396,65 +8475,3 @@
 - `dist/opnsense/vpn.txt`: +5 / -10 (totale 5251)
   - aggiunte: `classroom.broomleigh.org`, `otownwiki.online`, `wilway.christmas`, `xf.kg`, `zoog.pro`
   - rimosse: `5.rotate.doge.motorcycles`, `9w9.org`, `mathhelpnow.site`, `o1.doge.motorcycles`, `o2.doge.motorcycles`, `o3.doge.motorcycles`, `pay4app.store`, `vpnsec.com` e altre 2
-
-## 2026-10-13 22:48 UTC
-
-- `dist/ip/all-scuole-v4.txt`: +211 / -128 (totale 42716)
-  - aggiunte: `1.201.176.169` (tor-relay), `1.201.176.176` (tor-relay), `103.170.217.170` (data-shield, shadowwhisperer-threats), `107.175.218.6` (tor-exit, tor-relay), `107.208.159.58` (tor-relay), `109.156.218.238` (tor-relay), `109.192.105.3` (tor-relay), `111.170.6.138` (dibdot-doh-v4) e altre 203
-  - rimosse: `103.63.30.231`, `107.172.157.34`, `113.210.64.89`, `119.18.55.118`, `140.228.24.192/27`, `140.228.24.72/31`, `140.228.24.74`, `146.185.253.130` e altre 120
-- `dist/ip/all-scuole-v6.txt`: +89 / -54 (totale 3494)
-  - aggiunte: `2001:1600:18:100::10c` (tor-relay), `2001:1600:18:20a::3e3` (tor-relay), `2001:19f0:1000:faa7:5400:5ff:feec:6086` (tor-relay), `2001:41d0:305:2100::1:7eeb` (tor-relay), `2001:41d0:601:1100::5b28` (tor-relay), `2001:550:2:dc::5e:2` (dibdot-doh-v6), `2001:67c:89c:702:1ce:1ce:babe:4/126` (tor-relay), `2001:67c:e60:c0c:192:42:116:160/125` (tor-relay) e altre 81
-  - rimosse: `2001:550:2:38::28:2`, `2001:67c:89c:702:1ce:1ce:babe:4/127`, `2001:67c:89c:702:1ce:1ce:babe:6`, `2001:67c:e60:c0c:192:42:116:160/127`, `2001:67c:e60:c0c:192:42:116:162`, `2001:67c:e60:c0c:192:42:116:164/126`, `2001:e68:5414:46::10`, `2003:180:2:4000:0:4:0:53` e altre 46
-- `dist/ip/all-v4.txt`: +170 / -92 (totale 34030)
-  - aggiunte: `1.201.176.169` (tor-relay), `1.201.176.176` (tor-relay), `103.170.217.170` (data-shield, shadowwhisperer-threats), `107.175.218.6` (tor-exit, tor-relay), `107.208.159.58` (tor-relay), `109.156.218.238` (tor-relay), `109.192.105.3` (tor-relay), `111.170.6.138` (dibdot-doh-v4) e altre 162
-  - rimosse: `103.63.30.231`, `107.172.157.34`, `113.210.64.89`, `119.18.55.118`, `146.185.253.130`, `15.204.11.249`, `151.245.151.229`, `151.51.15.188` e altre 84
-- `dist/ip/all-v6.txt`: +91 / -59 (totale 3134)
-  - aggiunte: `2001:1600:18:100::10c` (tor-relay), `2001:1600:18:20a::3e3` (tor-relay), `2001:19f0:1000:faa7:5400:5ff:feec:6086` (tor-relay), `2001:41d0:305:2100::1:7eeb` (tor-relay), `2001:41d0:601:1100::5b28` (tor-relay), `2001:550:2:dc::5e:2` (dibdot-doh-v6), `2001:67c:89c:702:1ce:1ce:babe:4/126` (tor-relay), `2001:67c:e60:c0c:192:42:116:160/125` (tor-relay) e altre 83
-  - rimosse: `2001:550:2:38::28:2`, `2001:67c:89c:702:1ce:1ce:babe:4/127`, `2001:67c:89c:702:1ce:1ce:babe:6`, `2001:67c:e60:c0c:192:42:116:160/127`, `2001:67c:e60:c0c:192:42:116:162`, `2001:67c:e60:c0c:192:42:116:164/126`, `2001:e68:5414:46::10`, `2003:180:2:4000:0:4:0:53` e altre 51
-- `dist/ip/c2-v4.txt`: +3 / -0 (totale 498)
-  - aggiunte: `179.43.175.64` (tweetfeed-ip), `188.246.224.242` (tweetfeed-ip), `194.233.72.68` (tweetfeed-ip)
-- `dist/ip/doh-v4.txt`: +26 / -19 (totale 1334)
-  - aggiunte: `111.170.6.138` (dibdot-doh-v4), `113.210.64.250` (dibdot-doh-v4), `118.89.133.75` (dibdot-doh-v4), `124.220.23.147` (dibdot-doh-v4), `129.80.39.60` (dibdot-doh-v4), `149.28.121.105` (dibdot-doh-v4), `172.234.27.233` (dibdot-doh-v4), `172.239.193.67` (dibdot-doh-v4) e altre 18
-  - rimosse: `113.210.64.89`, `160.250.227.196`, `175.143.238.7`, `178.22.122.100`, `182.8.211.174`, `185.187.152.2`, `213.227.173.235`, `217.0.43.50` e altre 11
-- `dist/ip/doh-v6.txt`: +7 / -6 (totale 697)
-  - aggiunte: `2001:550:2:dc::5e:2` (dibdot-doh-v6), `2001:e68:5414:23d::10` (dibdot-doh-v6), `2003:180:2:b000:0:4:0:53` (dibdot-doh-v6), `2603:c020:4002:be00:780d:ac99:b43f:299a` (dibdot-doh-v6), `2605:6f01:2000:12c::232` (dibdot-doh-v6), `2a01:4f9:c010:d7f4::1` (dibdot-doh-v6), `2a02:168:a002:0:216:3eff:fed4:dc1a` (dibdot-doh-v6)
-  - rimosse: `2001:550:2:38::28:2`, `2001:e68:5414:46::10`, `2003:180:2:4000:0:4:0:53`, `2607:9d00:2000:38::1a6c`, `2a0c:5700:3133:650:ba68:95ff:fe53:3d16`, `2a14:7581:4940::fa:f117:111a`
-- `dist/ip/inbound-v4.txt`: +1130 / -366 (totale 78666)
-  - aggiunte: `1.171.23.107` (data-shield), `1.24.16.29` (data-shield), `102.206.92.138` (data-shield), `102.211.145.133` (data-shield), `102.211.147.1` (data-shield), `102.213.102.20` (data-shield), `102.214.117.49` (data-shield), `102.214.84.4` (data-shield) e altre 1122
-  - rimosse: `111.92.157.248`, `111.92.157.250/31`, `116.179.32.135`, `116.179.32.153`, `116.179.32.40`, `116.179.32.42/31`, `130.12.180.34`, `148.59.129.52/31` e altre 358
-- `dist/ip/social-v4.txt`: +0 / -1 (totale 212)
-  - rimosse: `71.18.55.0/24`
-- `dist/ip/threat-v4.txt`: +24 / -2 (totale 27248)
-  - aggiunte: `103.170.217.170` (data-shield, shadowwhisperer-threats), `121.144.136.34` (data-shield, shadowwhisperer-threats), `125.134.42.214` (data-shield, shadowwhisperer-threats), `132.255.41.181` (shadowwhisperer-threats), `139.64.135.243` (shadowwhisperer-threats), `143.14.168.103` (data-shield, shadowwhisperer-threats), `151.245.151.228/31` (data-shield, shadowwhisperer-threats), `151.245.151.87` (shadowwhisperer-threats) e altre 16
-  - rimosse: `119.18.55.118`, `151.245.151.229`
-- `dist/ip/tor-v4.txt`: +117 / -71 (totale 5142)
-  - aggiunte: `1.201.176.169` (tor-relay), `1.201.176.176` (tor-relay), `107.175.218.6` (tor-exit, tor-relay), `107.208.159.58` (tor-relay), `109.156.218.238` (tor-relay), `109.192.105.3` (tor-relay), `128.112.102.39` (tor-relay), `128.135.164.40` (tor-relay) e altre 109
-  - rimosse: `103.63.30.231`, `107.172.157.34`, `146.185.253.130`, `15.204.11.249`, `151.51.15.188`, `151.59.30.213`, `159.196.205.74`, `167.235.61.89` e altre 63
-- `dist/ip/tor-v6.txt`: +84 / -53 (totale 2437)
-  - aggiunte: `2001:1600:18:100::10c` (tor-relay), `2001:1600:18:20a::3e3` (tor-relay), `2001:19f0:1000:faa7:5400:5ff:feec:6086` (tor-relay), `2001:41d0:305:2100::1:7eeb` (tor-relay), `2001:41d0:601:1100::5b28` (tor-relay), `2001:67c:89c:702:1ce:1ce:babe:4/126` (tor-relay), `2001:67c:e60:c0c:192:42:116:160/125` (tor-relay), `2001:bc8:1640:4ae:dc00:ff:fe67:6df7` (tor-relay) e altre 76
-  - rimosse: `2001:67c:89c:702:1ce:1ce:babe:4/127`, `2001:67c:89c:702:1ce:1ce:babe:6`, `2001:67c:e60:c0c:192:42:116:160/127`, `2001:67c:e60:c0c:192:42:116:162`, `2001:67c:e60:c0c:192:42:116:164/126`, `2403:5809:7215::cafe:cafe`, `2600:3c03::f03c:91ff:fe73:8ad1`, `2600:3c09::2000:57ff:fe09:bd7b` e altre 45
-- `dist/ip/vpn-v4.txt`: +42 / -35 (totale 9117)
-  - aggiunte: `140.228.24.192/30` (x4b-vpn-v4), `140.228.24.196/31` (x4b-vpn-v4), `140.228.24.199` (x4b-vpn-v4), `140.228.24.200/31` (x4b-vpn-v4), `140.228.24.202` (x4b-vpn-v4), `140.228.24.204/30` (x4b-vpn-v4), `140.228.24.208/29` (x4b-vpn-v4), `140.228.24.216/30` (x4b-vpn-v4) e altre 34
-  - rimosse: `140.228.24.192/27`, `140.228.24.72/31`, `140.228.24.74`, `172.216.0.0/16`, `181.214.206.112/31`, `181.214.206.115`, `181.214.206.116/30`, `181.214.206.120/29` e altre 27
-- `dist/adguard/block-malware-strict.txt`: +14 / -0 (totale 238019)
-  - aggiunte: `||179-43-175-64.sslip.io^`, `||1rpc.io^`, `||alohapos-update.com^`, `||app.5tr.org^`, `||basiviro.z1.web.core.windows.net^`, `||data.5tr.org^`, `||fortis-66.com^`, `||instantposupdate.com^` e altre 6
-- `dist/adguard/block-malware.txt`: +15 / -0 (totale 272015)
-  - aggiunte: `||179-43-175-64.sslip.io^`, `||1rpc.io^`, `||alohapos-update.com^`, `||app.5tr.org^`, `||basiviro.z1.web.core.windows.net^`, `||data.5tr.org^`, `||instantposupdate.com^`, `||minha-maga-online.com^` e altre 7
-- `dist/adguard/block-phishing-strict.txt`: +0 / -2 (totale 451171)
-  - rimosse: `||cluetivity.com^`, `||saldo.link^`
-- `dist/adguard/block-phishing.txt`: +0 / -2 (totale 451175)
-  - rimosse: `||cluetivity.com^`, `||saldo.link^`
-- `dist/adguard/block-pubblicita-strict.txt`: +126 / -0 (totale 48040)
-  - aggiunte: `||3kin8remefmhwq.cfd^`, `||abkargentesnate.qpon^`, `||acetousaminish.cyou^`, `||acwyersovfsaj.site^`, `||aholdpuranasjobsite.qpon^`, `||amarineobeys.cyou^`, `||amselvex.com^`, `||annualunion.com^` e altre 118
-- `dist/adguard/block-pubblicita.txt`: +133 / -0 (totale 65608)
-  - aggiunte: `||3kin8remefmhwq.cfd^`, `||abkargentesnate.qpon^`, `||acetousaminish.cyou^`, `||acwyersovfsaj.site^`, `||aholdpuranasjobsite.qpon^`, `||amarineobeys.cyou^`, `||amselvex.com^`, `||annualunion.com^` e altre 125
-- `dist/adguard/block-traccianti-strict.txt`: +2 / -0 (totale 43210)
-  - aggiunte: `||commitlogs.com^`, `||duetcode.com^`
-- `dist/adguard/block-traccianti.txt`: +6 / -0 (totale 58950)
-  - aggiunte: `||blmat001.com^`, `||chord.co^`, `||commitlogs.com^`, `||duetcode.com^`, `||fg6nh6rixy.com^`, `||fgh2eef9aii.com^`
-- `dist/opnsense/doh.txt`: +7 / -3 (totale 2817)
-  - aggiunte: `adguard.johanliebert.top`, `dns.dyn1.de`, `mask-canary.icloud.com`, `mask-h2.icloud.com`, `mask.apple-dns.net`, `mask.icloud.com`, `vm.delfini.online`
-  - rimosse: `dns.edgeburnmedia.com`, `tecdrive.site`, `tuskythehusky.tech`
-- `dist/opnsense/vpn.txt`: +2 / -5 (totale 5256)
-  - aggiunte: `otownwiki.info`, `pay4app.store`
-  - rimosse: `createssh.net`, `guardianvpn.net`, `trueproxy.com`, `xf.kg`, `zoog.pro`

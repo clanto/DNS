@@ -1231,6 +1231,8 @@
 *.tracking.coact.org.au
 *.app.2cents.audio
 *.utiq.renew.auto
+*.tools.shortbread.panorama.console.api.aws
+*.log.shortbread.console.api.aws
 *.dsj4qf77pyncykf2dki6isfcuy0orwhc.lambda-url.eu-west-1.on.aws
 *.ip7prksb2muxvmmh25t6rxl2te0tfulc.lambda-url.eu-west-1.on.aws
 *.stats.robotika.ax
@@ -3620,6 +3622,8 @@
 *.marketing.a2btracking.com
 *.tr.news.a2micile.com
 *.prod.tahoe-analytics.publishers.advertising.a2z.com
+*.log.shortbread.analytics.console.aws.a2z.com
+*.tools.shortbread.analytics.console.aws.a2z.com
 *.a3kvau184uea.com
 *.a47b.com
 *.a8723.com
@@ -14409,6 +14413,7 @@
 *.invitation.friendshipwallet.com
 *.metrics.friskies.com
 *.smetrics.friskies.com
+*.friskyfever.com
 *.secure.frog9alea.com
 *.www.frog9alea.com
 *.frogator.com
@@ -14466,6 +14471,7 @@
 *.yummylink.funcapital.com
 *.functionalcrown.com
 *.functionalfeather.com
+*.fundguidebook.com
 *.stats.fundimmo.com
 *.plans.fundtherebuild.com
 *.app-link.funfull.com
@@ -14473,6 +14479,7 @@
 *.marketing.funmobility.com
 *.video.funnelbox.com
 *.analytics.app.funnelish.com
+*.funnyhobby.com
 *.funoverbored.com
 *.funoverflow.com
 *.funtoyplanet.com
@@ -24063,6 +24070,7 @@
 *.caknmq.rotita.com
 *.metrics.rotorooter.com
 *.ijaabm.rotoworld.com
+*.rotproof.com
 *.rottenray.com
 *.kgqzgj.rougegorge.com
 *.routebug.com
@@ -24950,6 +24958,7 @@
 *.rjjynf.showcase-tv.com
 *.txt.showings.com
 *.smetrics.ott.showmax.com
+*.showntour.com
 *.app.showroomprive.com
 *.showsteel.com
 *.metrics.showtickets.com
@@ -28705,6 +28714,7 @@
 *.voicepins.com
 *.email.voices.com
 *.voicewinds.com
+*.voidcolor.com
 *.voidgoo.com
 *.johannes.voith.com
 *.app.response.volarisgroup.com

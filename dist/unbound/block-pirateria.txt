@@ -7691,6 +7691,7 @@
 *.serienstream.ch
 *.solarmovie.ch
 *.streameast.ch
+*.streamingcommunityz.ch
 *.streamsports99.ch
 *.sukinox.ch
 *.t411.ch
@@ -8961,7 +8962,6 @@
 *.cineblog01.codes
 *.filmoflix.codes
 *.fmovies.codes
-*.kinox.codes
 *.multicanaishd.codes
 *.mycima.codes
 *.sdmoviespoint.codes
@@ -14817,7 +14817,6 @@
 *.torrentsee44.com
 *.torrentsee47.com
 *.torrentsee48.com
-*.torrentsee88.com
 *.torrentseeker.com
 *.torrentserver.com
 *.torrentservice.com
@@ -26083,6 +26082,7 @@
 *.lordfilmzmc.lat
 *.lordfilmzmnv.lat
 *.lordfilmzncr.lat
+*.lordfilmzombie.lat
 *.lordfilmzone0.lat
 *.lordfilmzop.lat
 *.lordfilmzow.lat
@@ -36269,7 +36269,6 @@
 *.yalladown.net
 *.yallane7lm.net
 *.yarrlist.net
-*.yassflix.net
 *.yeshd.net
 *.yesmovies.net
 *.yesmovies1.net
@@ -36979,7 +36978,6 @@
 *.720pmovies.online
 *.7movierulzfree.online
 *.911-odynokaya-zvezda-lordfilm.online
-*.aanimeinspiresetsy.online
 *.ajda-lordfilm.online
 *.all123movies.online
 *.altadefinizione-01.online
@@ -37208,7 +37206,6 @@
 *.katmoviehd.online
 *.katmoviehdd.online
 *.katmovieshd.online
-*.katomen.online
 *.keepvid.online
 *.kingmovie.online
 *.kinoger-to.online
@@ -37339,6 +37336,7 @@
 *.multicanaistv.online
 *.multicanaisw.online
 *.multimovie.online
+*.multimovies.online
 *.multimoviesapp.online
 *.my-soap2day.online
 *.my123movies.online
@@ -39477,6 +39475,7 @@
 *.yomovies.press
 *.zone-telechargement.press
 *.0123moviesfree.pro
+*.0123movieson.pro
 *.1-lordfilm.pro
 *.123movies-hd.pro
 *.123movies-online.pro
@@ -58046,7 +58045,6 @@
 *.hdmovieshub.store
 *.hdmoviespoint.store
 *.ilgeniodellostreaming.store
-*.katomen.store
 *.kinoxelura.store
 *.kkiste-io.store
 *.laroza.store
@@ -60900,7 +60898,6 @@
 *.vhd-lordfilm.top
 *.vhs-mixtape-lordfilm.top
 *.victorian-psycho-lordfilm.top
-*.vidify.top
 *.vikingi-lordfilm.top
 *.violent-night-2-lordfilm.top
 *.violent-night-lordfilm.top

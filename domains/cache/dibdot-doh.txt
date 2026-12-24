@@ -117,7 +117,6 @@ armorrush.eu.org
 asia.tri-dns.net
 at.pzhg.me
 atl01.dnscry.pt
-atris.cyou
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
 au01.dns4me.net
@@ -197,7 +196,6 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
-deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -346,6 +344,7 @@ dns.dns-53.com
 dns.dns-53.uk
 dns.dns-53.us
 dns.dnsguard.pub
+dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
@@ -510,7 +509,6 @@ dns.nas-server.ru
 dns.neeb.it
 dns.neilzone.co.uk
 dns.netraptor.com.au
-dns.netvpn.net
 dns.neubsi.at
 dns.nextdns.io
 dns.nguyendn.com
@@ -790,7 +788,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -1023,6 +1020,7 @@ lis01.dnscry.pt
 lis02.dnscry.pt
 llk01.dnscry.pt
 loadlow.me
+local.sufly.top
 lon01.dnscry.pt
 los02.dnscry.pt
 lukscasino-542-tr.xyz
@@ -1365,7 +1363,6 @@ www.unasw.eu
 wyx.cloud
 xbcpb668.com
 xenergy.cc
-xholgm.top
 xn--durhre-yxa.de
 xyz01-srv.unrulycitizen.com
 yhz01.dnscry.pt

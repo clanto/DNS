@@ -119063,7 +119063,6 @@
 *.20browsethe.website
 *.20usevpn.website
 *.cryptoguide.website
-*.earnesst.website
 *.easy-fast-proxy.website
 *.eproxy.website
 *.fastproxy.website
