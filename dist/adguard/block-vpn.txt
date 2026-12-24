@@ -724,7 +724,6 @@
 ||vanya.click^
 ||vepean.click^
 ||vepen.click^
-||tg.veter-vpn.click^
 ||vstkp.click^
 ||vvppnn.click^
 ||vvvpppnnn.click^
@@ -1187,7 +1186,6 @@
 ||uraniferous.luminiferous.abrdns.com^
 ||yarak.luminiferous.abrdns.com^
 ||anything.mathhomework.abrdns.com^
-||mohsen.mci.abrdns.com^
 ||candle.registration.abrdns.com^
 ||car.registration.abrdns.com^
 ||carry.registration.abrdns.com^
@@ -1869,8 +1867,12 @@
 ||alderlake.brenktech.com^
 ||aldermeadow.brenktech.com^
 ||alderridge.brenktech.com^
+||amberdawn.brenktech.com^
 ||aurora.brenktech.com^
 ||auroravalley.brenktech.com^
+||blossomdune.brenktech.com^
+||kite.brenktech.com^
+||mist.brenktech.com^
 ||oasissapphire.brenktech.com^
 ||sun.brenktech.com^
 ||vacation.briaquaticcabinets.com^
@@ -2268,8 +2270,6 @@
 ||gpthinker.donghaiji.com^
 ||doniuniu.com^
 ||donpv.com^
-||cdn.donttouchmeon.com^
-||max.donttouchmeon.com^
 ||donwloda.com^
 ||doomshadow.com^
 ||doonion.com^
@@ -2284,8 +2284,8 @@
 ||doquickq.com^
 ||doriyanetwork.com^
 ||amber.dornavolt.com^
-||autumn.dornavolt.com^
 ||birchpath.dornavolt.com^
+||brookcrystal.dornavolt.com^
 ||dorusuo.com^
 ||doshadowsocks.com^
 ||doshandian.com^
@@ -4000,7 +4000,6 @@
 ||letsbvpn.com^
 ||letsconn.com^
 ||letsconnectkuailianvpn.com^
-||letscpvpn.com^
 ||letslian.com^
 ||letslvpn.com^
 ||letsvpn-hd.com^
@@ -4577,11 +4576,9 @@
 ||photonsecure.com^
 ||phpbido.com^
 ||physicsbutfun.com^
-||haemolytic.semiquaver.tragedian.pilipinoteleserye.com^
 ||pingbeehive.com^
 ||pinguproxy.com^
 ||pingvpn.com^
-||enthusiastic.escapism.zonation.pinoywebtv.com^
 ||pipesynth.com^
 ||piplvpn.com^
 ||piproxies.com^
@@ -5249,6 +5246,7 @@
 ||takomc.com^
 ||talesfiction.com^
 ||tanzcloud.com^
+||ash.tarvenlogic.com^
 ||tasknivol.com^
 ||tbjr6.com^
 ||tbunet.com^
@@ -5261,6 +5259,8 @@
 ||techvaso.com^
 ||techvpnpro.com^
 ||tejiass.com^
+||prater.shoeblack.sunny.teleseryepinoytv.com^
+||distributary.realistic.sit-up.teleseryeshd.com^
 ||tellmar.com^
 ||telopc.com^
 ||tempoproxy.com^
@@ -5534,6 +5534,7 @@
 ||embercrystal.valencaroast.com^
 ||galaxy.valencaroast.com^
 ||harvestlunar.valencaroast.com^
+||mistpath.valencaroast.com^
 ||mistridge.valencaroast.com^
 ||orbitdune.valencaroast.com^
 ||reed.valencaroast.com^
@@ -6102,6 +6103,7 @@
 ||syiscool.cool^
 ||vpnschool.courses^
 ||blancvpn.cv^
+||api.com.mur-mur.cv^
 ||satnet.cv^
 ||bebra.cx^
 ||e0f.cx^
@@ -6188,7 +6190,6 @@
 ||thjk.srv64.de^
 ||remballtriedthis.srvdns.de^
 ||uniub.srvdns.de^
-||konnektor.stratipharm.de^
 ||khajujawegifwqaiugwa.tcp64.de^
 ||tcpghe.tcp64.de^
 ||v2ny.de^
@@ -6508,7 +6509,6 @@
 ||amvpn.help^
 ||archervpn.help^
 ||archvpn.help^
-||aviravpn.help^
 ||beenvpn.help^
 ||bestvpn.help^
 ||bettervpn.help^
@@ -6564,7 +6564,6 @@
 ||psiphonvpn.help^
 ||rayvpn.help^
 ||safevpn.help^
-||satoshivpn.help^
 ||seed4me.help^
 ||sigmavpn.help^
 ||slovovpn.help^
@@ -6835,6 +6834,7 @@
 ||hxn.info^
 ||hxp.info^
 ||hxs.info^
+||iaub.iaubpanel.info^
 ||ipspeed.info^
 ||itranslator.info^
 ||ivpn.info^
@@ -6852,15 +6852,17 @@
 ||lurk.info^
 ||mailproxy.info^
 ||mangom-kangom.info^
+||0746.ir.ir.ir.meli-n12.info^
+||0974gv.ir.ir.ir.meli-n12.info^
 ||0b03.ir.ir.ir.meli-n12.info^
-||0o03.ir.ir.ir.meli-n12.info^
-||3333.ir.ir.ir.meli-n12.info^
+||h03.ir.ir.ir.meli-n12.info^
 ||s47n.ir.ir.ir.meli-n12.info^
 ||s7n.ir.ir.ir.meli-n12.info^
 ||sn.ir.ir.ir.meli-n12.info^
 ||21.mmd1.meli-n12.info^
 ||236f1.mmd1.meli-n12.info^
 ||3621.mmd1.meli-n12.info^
+||0418.ir.meli-n13.info^
 ||44418.ir.meli-n13.info^
 ||56634.ir.meli-n13.info^
 ||j4y7nf.ir.meli-n13.info^
@@ -6872,6 +6874,7 @@
 ||mojie.info^
 ||mtp-roto.info^
 ||api.my-miner.info^
+||web.my-miner.info^
 ||myip-proxy.info^
 ||mzhlhrfr8z.info^
 ||naiyun.info^
@@ -6880,6 +6883,7 @@
 ||nerwo.info^
 ||nexitally.info^
 ||njtzzrvg0lwj3bsn.info^
+||terial.nofex-co.info^
 ||novayjr9g.info^
 ||official-vpn.info^
 ||onconnect.info^
@@ -7284,7 +7288,6 @@
 ||xvpn.io^
 ||yiyo.io^
 ||zorrovpn.io^
-||8.89-bar.ir^
 ||atvsh.ir^
 ||avaaaal.ir^
 ||azerbaycanresanemiz.ir^
@@ -7299,19 +7302,19 @@
 ||justforher.ir^
 ||masthisis.ir^
 ||milanopuma.ir^
+||mio.mizan23.ir^
 ||karen.mrdatac.ir^
 ||niazpro.ir^
 ||www-yt.nikooo.ir^
-||nle1.orangesms.ir^
 ||parsazr.ir^
 ||persianreserve.ir^
 ||pouyatx.ir^
 ||ryanprojects.ir^
+||soyt.seterehshahr.ir^
 ||www-8.shaammy.ir^
 ||shakhle.ir^
 ||studebaker.ir^
 ||xqnetwork.ir^
-||proxy.zabuza.ir^
 ||use.star.is^
 ||whox.is^
 ||www-proxy.dariomingio.it^
@@ -7432,7 +7435,6 @@
 ||packetline.live^
 ||piro.live^
 ||privado.live^
-||proxtstar.live^
 ||quiz25.live^
 ||redshieldvpn.live^
 ||speedstream.live^
@@ -7488,7 +7490,6 @@
 ||rt.http3.lol^
 ||iproxy.lol^
 ||itop-vpn.lol^
-||kakaduvpn.lol^
 ||latiao.lol^
 ||mathisawesome.lol^
 ||mexi.lol^
@@ -7743,7 +7744,6 @@
 ||www-p.reaper.mx^
 ||glock.my^
 ||hyperbea.my^
-||digiai.maheno.my^
 ||plus.maheno.my^
 ||my52.my^
 ||vapor.my^
@@ -9617,6 +9617,7 @@
 ||ionvpn.online^
 ||iosequence.online^
 ||js72dh.online^
+||bogatyr.kemerovo.online^
 ||kvas.kemerovo.online^
 ||parts.kemerovo.online^
 ||valenki.kemerovo.online^
@@ -10502,7 +10503,6 @@
 ||surfshark.ph^
 ||xixi.ph^
 ||bigbang.pics^
-||csqpud.pics^
 ||gmsmedia.pics^
 ||hintz.pics^
 ||mouse.pics^
@@ -10710,8 +10710,10 @@
 ||vpn.geshido.ru^
 ||gulaaron.ru^
 ||happ-on.ru^
+||0745.masi.ir.he6fhd.ru^
 ||17fh.masi.ir.he6fhd.ru^
 ||4475.masi.ir.he6fhd.ru^
+||731.masi.ir.he6fhd.ru^
 ||dh1.masi.ir.he6fhd.ru^
 ||hellohiro.ru^
 ||hexmoria.ru^
@@ -10930,7 +10932,6 @@
 ||soverin.shop^
 ||star-vpn.shop^
 ||tianhang.shop^
-||ultraproxy.shop^
 ||wssss.shop^
 ||wzqy.shop^
 ||x-zy.shop^
@@ -11084,7 +11085,6 @@
 ||platovpn.space^
 ||quickcache.space^
 ||realvpn.space^
-||broxy.saatchi.space^
 ||safebit.space^
 ||seppeyd.space^
 ||siteunblocked.space^
@@ -11440,12 +11440,13 @@
 ||bo0ji.co.uk^
 ||buystoryapp.co.uk^
 ||clearvpn.co.uk^
-||ir.closcloud.co.uk^
 ||ddelay.co.uk^
 ||im.dumaniltd.co.uk^
+||hadaf.golgoli2.co.uk^
 ||ava.goooalir.co.uk^
 ||baran.goooalir.co.uk^
 ||behtarin.goooalir.co.uk^
+||cr777.goooalir.co.uk^
 ||from.goooalir.co.uk^
 ||joje.goooalir.co.uk^
 ||leomessi.goooalir.co.uk^
@@ -11457,13 +11458,11 @@
 ||one.horizon555.co.uk^
 ||ignify.co.uk^
 ||support.infinityhalo.co.uk^
+||banoo.khooorshid.co.uk^
 ||lamnia.co.uk^
-||mio.mozitop.co.uk^
 ||puot.mozitop.co.uk^
 ||ving.mozitop.co.uk^
-||bimeh.my-moon.co.uk^
 ||my-private-network.co.uk^
-||pishi.nanaz.co.uk^
 ||ninjaproxy.co.uk^
 ||noblocc.co.uk^
 ||nocloudnew.co.uk^
@@ -11473,12 +11472,12 @@
 ||arthi.rajmohan.nowhearthis.co.uk^
 ||proxify.co.uk^
 ||proxywebsite.co.uk^
-||rudmoain.co.uk^
 ||speed.runserver.co.uk^
 ||hide.sincevidaokthen.co.uk^
 ||iphone.sincevidaokthen.co.uk^
 ||melli.sincevidaokthen.co.uk^
 ||pr.sincevidaokthen.co.uk^
+||roto.sincevidaokthen.co.uk^
 ||samecore.sincevidaokthen.co.uk^
 ||dns.speed-benz.co.uk^
 ||surfshark.co.uk^
@@ -12182,6 +12181,7 @@
 ||skytreeapi.xyz^
 ||sohex.xyz^
 ||auroraivory.sorrelbay.xyz^
+||dewmint.sorrelbay.xyz^
 ||fern.sorrelbay.xyz^
 ||lark.sorrelbay.xyz^
 ||reef.sorrelbay.xyz^

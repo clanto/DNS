@@ -4,7 +4,6 @@
 1.dns.noridev.moe
 1.rdnls.ru
 1.rock-review.ru
-10.ln7371.top
 123000123.xyz
 14921004.xyz
 1735r.ru
@@ -886,6 +885,7 @@ dns.dns.asovarenko.ru
 dns.dns.tbnk.ca
 dns.dns214412.com
 dns.dnsguard.pub
+dns.dnshome.de
 dns.dnswarden.com
 dns.dobre.pt
 dns.doh.best
@@ -1597,7 +1597,6 @@ dnscrypt-cert.ffmuc.net
 dnscrypt.ca
 dnscrypt.info
 dnsdoh.art
-dnsenc.com
 dnses.alekberg.net
 dnsforge.de
 dnslow.me
@@ -1723,7 +1722,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1768,10 +1766,11 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
-doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2246,7 +2245,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
