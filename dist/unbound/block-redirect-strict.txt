@@ -62725,6 +62725,7 @@
 *.agbr.ir
 *.az6.ir
 *.b2n.ir
+*.cnz.ir
 *.rasees.coo.ir
 *.drnx.ir
 *.ebbco.ir
@@ -72264,7 +72265,6 @@
 *.vi.tc
 *.ws.tc
 *.douyin.team
-*.b2g.tech
 *.bestproxy.tech
 *.bypassproxy.tech
 *.free-proxy.tech

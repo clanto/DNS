@@ -36033,7 +36033,6 @@
 ||jug.im^
 ||l24.im^
 ||little.im^
-||lnk2.im^
 ||proxy.lop.im^
 ||luis.im^
 ||moo.im^
@@ -77876,6 +77875,7 @@
 ||tinygo.pro^
 ||titly.pro^
 ||tnyurl.pro^
+||u99.pro^
 ||url2go.pro^
 ||urlbit.pro^
 ||urlys.pro^
@@ -78899,7 +78899,6 @@
 ||sbwiki.site^
 ||sdr168.site^
 ||secreet.site^
-||shlinks.site^
 ||shortenerurl.site^
 ||shortenn.site^
 ||shortslinks.site^

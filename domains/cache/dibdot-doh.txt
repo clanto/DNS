@@ -100,7 +100,6 @@ akl01.dnscry.pt
 all.dns.mullvad.net
 alleesph.online
 alpha-dns.quad9.net
-ams01.dnscry.pt
 ams02.dnscry.pt
 ams03.dnscry.pt
 ant.dns.qwer.pw
@@ -582,6 +581,7 @@ dns.shareworx.net
 dns.shecan.ir
 dns.silen.org
 dns.silentlybren.com
+dns.simplylinux.ch
 dns.sindominio.net
 dns.skrep.eu
 dns.skrep.in
@@ -788,6 +788,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -1063,7 +1064,6 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
-myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1266,7 +1266,6 @@ solaxy.live
 spacedns.org
 steering.nextdns.io
 sto01.dnscry.pt
-sto02.dnscry.pt
 stratus.bugz.fr
 sukidayo.eu.org
 sundalandia.pp.ua

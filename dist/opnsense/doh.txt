@@ -388,7 +388,6 @@ amigo.px.i81.ru
 amigo.vpn.i81.ru
 ams.70x4.ru
 ams.core.access.zznet.fun
-ams01.dnscry.pt
 ams02.dnscry.pt
 ams03.dnscry.pt
 an81.ddns.net
@@ -1314,6 +1313,7 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
+dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1719,6 +1719,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
@@ -1768,7 +1769,6 @@ doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2243,6 +2243,7 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2293,7 +2294,6 @@ mx1.laoxiao789.com
 my.8484848.cn
 myadg.ru
 myagh.claptrap.me
-myatris.sbs
 mycactus.duckdns.org
 mycloud-dns.duckdns.org
 mydns.ddns.me
@@ -2742,7 +2742,6 @@ standard.mask.ad
 steering.nextdns.io
 stella.clae.net
 sto01.dnscry.pt
-sto02.dnscry.pt
 stratus.bugz.fr
 stroveer.hopto.org
 studioai.freeddns.org
@@ -2768,7 +2767,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr

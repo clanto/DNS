@@ -3282,6 +3282,7 @@
 ||links.petpartner.co^
 ||stats.piplette.co^
 ||inbound-analytics.pixlee.co^
+||photos.pixlee.co^
 ||fog.pixual.co^
 ||a8cv.postcoffee.co^
 ||prfct.co^
@@ -10734,6 +10735,7 @@
 ||images.learn.cmdgroup.com^
 ||metrics.cmfgroup.com^
 ||analytics.cmn.com^
+||aptimesi.cmsfly.com^
 ||sc.cmt.com^
 ||info.cmworks.com^
 ||metrics.cnb.com^
@@ -15051,6 +15053,7 @@
 ||realize.goldenspiralmarketing.com^
 ||goldfishgrowth.com^
 ||info.goldmine.com^
+||goldrevue.com^
 ||stats.goldsguide.com^
 ||goldstudies.com^
 ||a8clk.golf-kace.com^
@@ -15693,6 +15696,7 @@
 ||fan.info.heat.com^
 ||secure.heat6have.com^
 ||www.heat6have.com^
+||heateon.com^
 ||groups.heatexperience.com^
 ||preferences.heatexperience.com^
 ||rsvp.heatexperience.com^
@@ -15806,6 +15810,7 @@
 ||stats.world.hey.com^
 ||a8cv.heyawari.com^
 ||heycomputers.com^
+||heycrate.com^
 ||lezntf.heydudeshoesusa.com^
 ||heyhotshots.com^
 ||link.heyitsbingo.com^
@@ -16070,6 +16075,7 @@
 ||smetrics.hossintropia.com^
 ||hostchutney.com^
 ||sstats.hostelworld.com^
+||hostwaves.com^
 ||om.hoteis.com^
 ||hotelcloset.com^
 ||analytic.hotelclub.com^
@@ -19563,6 +19569,7 @@
 ||go.mercedesbenzsouthorlando.com^
 ||chanalytics.merchantadvantage.com^
 ||secure.merchantadvantage.com^
+||sst.merchology.com^
 ||tr.info.mercialys.com^
 ||email.everyonesocial.merckgroup.com^
 ||smetrics.mercola.com^
@@ -27455,6 +27462,7 @@
 ||www.trail-web.com^
 ||hello.trailblazers.com^
 ||smetrics.trailer-bodybuilders.com^
+||trailsec.com^
 ||trainingreality.com^
 ||app.trainline.com^
 ||ablink.comms.trainline.com^
@@ -28843,6 +28851,7 @@
 ||smetrics.walgreens.com^
 ||target.walgreens.com^
 ||connect.walkerfirst.com^
+||walkingsmiles.com^
 ||momotaro.walkkumano.com^
 ||ec.walkme.com^
 ||walkourworld.com^
@@ -37048,6 +37057,7 @@
 ||a8clk.tsuchiya-kaban.jp^
 ||rrbaib.tsutsumishop.jp^
 ||analytics.tver.jp^
+||m-tag.tver.jp^
 ||smetrics.twany-hadabae.jp^
 ||woutkw.type.jp^
 ||fgmaal.u-canshop.jp^
@@ -41742,6 +41752,7 @@
 ||invite.supersonic.run^
 ||securetags.esri.rw^
 ||tags.esri.rw^
+||ps.log.rw^
 ||tk.airfrance.sa^
 ||agxwhz.bloomingdales.sa^
 ||engage.3m.com.sa^
