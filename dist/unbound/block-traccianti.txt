@@ -24616,6 +24616,7 @@
 *.data.stagemailing.mcafee.com
 *.mcangelus.com
 *.a8cv.mcc-lazer-hr.com
+*.api.data.pt.mcclatchy.com
 *.info.mccloudservices.com
 *.mccvbqv8trk.com
 *.mcdaltametrics.com
@@ -33565,6 +33566,7 @@
 *.smetrics.privilege.com
 *.events.privy.com
 *.privymktg.com
+*.privyrecords.com
 *.prl40clk.com
 *.communicate.prnewswire.com
 *.pr.prnewswire.com
@@ -35941,6 +35943,7 @@
 *.screechingstove.com
 *.statsapi.screen9.com
 *.stats.screenagers.com
+*.screenandhire.com
 *.conan.screencast-o-matic.com
 *.screenphotos.com
 *.stats.screenwavemedia.com
@@ -53209,6 +53212,7 @@
 *.we-stats.com.cdn.cloudflare.net
 *.d10lpsik1i8c69.cloudfront.net
 *.d11bdev7tcn7wh.cloudfront.net
+*.d142xaskhyz56v.cloudfront.net
 *.d169bbxks24g2u.cloudfront.net
 *.d16fk4ms6rqz1v.cloudfront.net
 *.d16hi2v1mh7lg7.cloudfront.net
@@ -53463,6 +53467,7 @@
 *.tracker.durasite.net
 *.analytics.dvidshub.net
 *.pt.dwcdn.net
+*.ls.dycdn.net
 *.dyndata.net
 *.smetric.e-nichii.net
 *.e-webtrack.net
@@ -54296,6 +54301,7 @@
 *.recipepile.net
 *.plausible.redchamp.net
 *.redcounter.net
+*.redefinethe.net
 *.redintelligence.net
 *.marketing.redlion.net
 *.smetrics.reedbusiness.net

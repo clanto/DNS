@@ -145,7 +145,6 @@
 *.d.hansj.cc
 *.connectdns.hardon.cc
 *.dns.huanmave.cc
-*.d.hxhd.cc
 *.irrelevant.cc
 *.bt.luoo.cc
 *.maxfong.cc
@@ -222,7 +221,6 @@
 *.adguard.jaydub.cloud
 *.dns.krol.cloud
 *.dns.lilith.cloud
-*.adguard.londonwebnerd.cloud
 *.mypdns.cloud
 *.doh.nexen.cloud
 *.regiopolis.cloud
@@ -313,7 +311,6 @@
 *.dns.aaytorr.com
 *.aguard.abcvoltarioltd.com
 *.dns.abhimankolte.com
-*.abluehope.com
 *.vn.dns.abpvn.com
 *.adblockersite.com
 *.adevwatkin.com
@@ -325,6 +322,7 @@
 *.adguardaaron.com
 *.dns.adguarddns.com
 *.family.adguarddns.com
+*.unfiltered.adguarddns.com
 *.dns.adnull.com
 *.dns.adrianlam.com
 *.dns.aebas.com
@@ -968,7 +966,6 @@
 *.noad.kipp.cool
 *.mabuktogel.creditcard
 *.dns.lexnet.cy
-*.atris.cyou
 *.adguard.dantynes.cyou
 *.adguard.eischmann.cz
 *.srv5.jiripocta.cz
@@ -2727,7 +2724,6 @@
 *.fnt01.dnscry.pt
 *.fra01.dnscry.pt
 *.fra02.dnscry.pt
-*.gdn01.dnscry.pt
 *.geg01.dnscry.pt
 *.grr01.dnscry.pt
 *.gva01.dnscry.pt
@@ -2791,7 +2787,6 @@
 *.sin03.dnscry.pt
 *.sjc01.dnscry.pt
 *.sjc02.dnscry.pt
-*.skg01.dnscry.pt
 *.slc01.dnscry.pt
 *.sof01.dnscry.pt
 *.sto01.dnscry.pt
@@ -3044,6 +3039,7 @@
 *.doh.xorlet.ru
 *.dns.yandex.ru
 *.ns6.ygy.ru
+*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.d.zhanchuraevv.ru
@@ -3258,6 +3254,7 @@
 *.dns.ha-dvin.pp.ua
 *.dns.korzhyk.pp.ua
 *.lindung.pp.ua
+*.doh.opzmdns.pp.ua
 *.pad3w.pp.ua
 *.reskah.pp.ua
 *.sundalandia.pp.ua

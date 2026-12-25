@@ -65,7 +65,6 @@ a5135324.csie.io
 abe01.dnscry.pt
 abel.waringer-atg.de
 ablock.fuckit.ovh
-abluehope.com
 abn01.dnscry.pt
 abpvn.org
 abrakadabra.pro
@@ -263,7 +262,6 @@ adguard.landropunk.xyz
 adguard.laurenlaufman.com
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
-adguard.londonwebnerd.cloud
 adguard.lubchenkoys.ru
 adguard.lucarius.nl
 adguard.maison.gifino.fr
@@ -568,7 +566,6 @@ at.pzhg.me
 atelier.alica.idv.tw
 atl01.dnscry.pt
 atlantic.dyn1.de
-atris.cyou
 atsilva.link
 au-syd-w-f-1.nashkan.net
 au-syd.doh.sb
@@ -757,7 +754,6 @@ d.adguard-dns.com
 d.apemlegit.my.id
 d.gametechnet.com
 d.hansj.cc
-d.hxhd.cc
 d.kekew.info
 d.kekew.racing
 d.kisnet.id
@@ -2169,6 +2165,7 @@ doh.nukys.ca
 doh.oco-lae.my.id
 doh.onedns.net
 doh.opendns.com
+doh.opzmdns.pp.ua
 doh.palapa.net.id
 doh.phdns1.lonet.org
 doh.phdns2.lonet.org
@@ -2222,6 +2219,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -2420,7 +2418,6 @@ gatepro.duckdns.org
 gateway.fomichev.cloud
 gc.cyberbeta.cn
 gcpddns.duckdns.org
-gdn01.dnscry.pt
 gdns.end.pub
 geg01.dnscry.pt
 genielee.duckdns.org
@@ -3412,7 +3409,6 @@ site-2.duckdns.org
 site-3.duckdns.org
 sjc01.dnscry.pt
 sjc02.dnscry.pt
-skg01.dnscry.pt
 sky.rethinkdns.com
 skydragoness.com
 skynet.2bsafe.info
@@ -3576,6 +3572,7 @@ uncensored-dot.dnswarden.com
 uncensored.freedns.controld.com
 uncensoreddns.org
 unfiltered.adguard-dns.com
+unfiltered.adguarddns.com
 unfiltered.joindns4.eu
 unicast.censurfridns.dk
 unicast.censurfridns.nu

@@ -1719,13 +1719,13 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nukys.ca
 doh.oco-lae.my.id
 doh.onedns.net
 doh.opendns.com
+doh.opzmdns.pp.ua
 doh.palapa.net.id
 doh.phdns2.lonet.org
 doh.plaawan.uk
@@ -1764,11 +1764,11 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
+doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
 doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2243,10 +2243,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
-mask-h2.icloud.com
-mask.apple-dns.net
-mask.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2601,7 +2597,6 @@ rgnet-iad.anycast.censurfridns.dk
 rgnet-iad.anycast.uncensoreddns.org
 ric.openbld.net
 riga91197.mooo.com
-rini.id.vn
 rjaldorau.com
 rmdns26.co.uk
 ro-bu.foxyfy.net
@@ -2773,6 +2768,7 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
+tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
@@ -2851,6 +2847,7 @@ unasw.eu
 uncensored.freedns.controld.com
 uncensoreddns.org
 unfiltered.adguard-dns.com
+unfiltered.adguarddns.com
 unfiltered.joindns4.eu
 unicast.censurfridns.dk
 unicast.censurfridns.nu
