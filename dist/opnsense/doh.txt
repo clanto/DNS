@@ -201,6 +201,7 @@ adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
 adguard.mcdrifter.de
+adguard.meddy94.de
 adguard.myddns.org
 adguard.nasaud.info
 adguard.neon0404.space
@@ -1061,7 +1062,6 @@ dns.jmore.dev
 dns.joey01245.nl
 dns.johndave.me
 dns.joindns4.in
-dns.jsd.web.id
 dns.juancamos.com
 dns.jucker.engineering
 dns.jundev.org
@@ -1314,7 +1314,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1768,6 +1767,8 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2243,6 +2244,9 @@ man01.dnscry.pt
 maqgie.xyz
 maradns.org
 mask-canary.icloud.com
+mask-h2.icloud.com
+mask.apple-dns.net
+mask.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2769,7 +2773,6 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
-tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr
