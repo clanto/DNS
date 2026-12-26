@@ -1820,7 +1820,6 @@
 *.ddahmed.hi.bostoncareercounselor.com
 *.sc.ienceislife.bostoncareercounselor.com
 *.mathisl.ife.bostoncareercounselor.com
-*.ihaveadream.bostoncareercounselor.com
 *.geometry.islife.bostoncareercounselor.com
 *.science.islife.bostoncareercounselor.com
 *.geometryis.life.bostoncareercounselor.com
@@ -7473,7 +7472,6 @@
 *.nashvps.lol
 *.phantom.lol
 *.playvpn.lol
-*.privadovpn.lol
 *.rainforest.lol
 *.sigmavpn.lol
 *.siteunblocked.lol
@@ -7494,6 +7492,7 @@
 *.vpnid.lol
 *.vpnone.lol
 *.vpnpremium.lol
+*.vpr.lol
 *.vseti.lol
 *.xmrth.lol
 *.unblocked.love
@@ -11032,7 +11031,6 @@
 *.cloudvpnode.space
 *.contentrush.space
 *.cosmohacker.space
-*.demonzero.space
 *.edgeaccelerator.space
 *.glados.space
 *.gsoubgh.space
@@ -11552,7 +11550,6 @@
 *.master-clock.us
 *.metal-masters.us
 *.metalinjection.us
-*.yozoragames.mills-family.us
 *.mzkxz.us
 *.netvpn.us
 *.onlineproxy.us

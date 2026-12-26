@@ -1086,6 +1086,7 @@
 ||blog3.buckinghamsports.ca^
 ||freeway.buckwild.ca^
 ||prox.clanoconnor.ca^
+||clickthru.ca^
 ||cloaker.ca^
 ||ninja.cloverdalecomputers.ca^
 ||digital.dalnet.ca^
@@ -1162,6 +1163,7 @@
 ||2fast.radioquebec.ca^
 ||space.rcrcc.ca^
 ||rebelproxy.ca^
+||redirects.ca^
 ||rosebell.ca^
 ||schoolproxy.ca^
 ||proxy.sendtext.ca^
@@ -12498,7 +12500,6 @@
 ||cden.co^
 ||cisn.co^
 ||clarobr.co^
-||cmon.co^
 ||cndr.co^
 ||cnet.co^
 ||cnvrge.co^
@@ -28035,6 +28036,7 @@
 ||koxy.de^
 ||ku-li.de^
 ||infong601.kundenserver.de^
+||kurzelinks.de^
 ||lagometer.de^
 ||leercasette.de^
 ||limeproxy.de^
@@ -62709,7 +62711,6 @@
 ||vtns.io^
 ||wenk.io^
 ||weworkers.io^
-||wun.io^
 ||ytube.io^
 ||zaya.io^
 ||zcu.io^
@@ -63213,6 +63214,7 @@
 ||onne.link^
 ||orts.link^
 ||osdb.link^
+||ouvaton.link^
 ||packt.link^
 ||page.link^
 ||pchome.link^
@@ -63541,6 +63543,7 @@
 ||drinks.me^
 ||dsre.me^
 ||dumbellexercises.me^
+||l.ead.me^
 ||effekt.me^
 ||eslite.me^
 ||etsy.me^
@@ -63637,6 +63640,7 @@
 ||linkit4.me^
 ||linkjago.me^
 ||links2.me^
+||ln-k.me^
 ||love-proxy.me^
 ||m.me^
 ||mby.me^
@@ -69161,6 +69165,7 @@
 ||lucena.nl^
 ||megaproxy.nl^
 ||myspaceproxy.nl^
+||na5.nl^
 ||netwerkpc.nl^
 ||nlproxy.nl^
 ||nusurfen.nl^
@@ -72252,7 +72257,6 @@
 ||wa.sv^
 ||accessmy.tax^
 ||clr.tax^
-||dwz.tax^
 ||schools.anonymous.tc^
 ||bc.tc^
 ||webproxy.it.tc^
@@ -109482,6 +109486,7 @@
 ||flx.to^
 ||ford.to^
 ||u.g0.to^
+||gat.to^
 ||gf.to^
 ||gmj.to^
 ||gol.to^
@@ -109534,10 +109539,12 @@
 ||profile.to^
 ||pwc.to^
 ||pwgo.to^
+||q-r.to^
 ||blockage.qc.to^
 ||qnap.to^
 ||qut.to^
 ||rip.to^
+||rroll.to^
 ||rzr.to^
 ||sail.to^
 ||sazi.to^

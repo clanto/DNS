@@ -137,7 +137,6 @@ adguard.abd.ong
 adguard.acrobyte.org
 adguard.adrianofrongillo.ovh
 adguard.aenth.com
-adguard.ajinga.net
 adguard.alu.dog
 adguard.aminetwork.biz
 adguard.amscenter.net
@@ -573,7 +572,6 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
-cynntex.fun
 d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
@@ -844,7 +842,6 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
-dns.cybertonic.tech
 dns.d4d.moe
 dns.d94.xyz
 dns.daarrk.tech
@@ -1313,7 +1310,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1768,6 +1764,8 @@ doh.xorlet.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2211,7 +2209,6 @@ link.altapo.ru
 lion.dns.qwer.pw
 lion.yazilimatolye.com
 lis01.dnscry.pt
-lis02.dnscry.pt
 lite.xdp.es
 llk01.dnscry.pt
 local.sufly.top
@@ -2242,7 +2239,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org

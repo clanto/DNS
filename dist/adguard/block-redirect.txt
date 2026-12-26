@@ -151,6 +151,7 @@
 ||pd.am^
 ||proxies.am^
 ||sam.am^
+||vgn.am^
 ||viaja.am^
 ||vl.am^
 ||vvt.am^
@@ -510,6 +511,7 @@
 ||pe8.at^
 ||posted.at^
 ||proxy-server.at^
+||ptix.at^
 ||schmid-landtechnik.at^
 ||seeme.at^
 ||seslichat.at^
@@ -10756,6 +10758,7 @@
 ||zrkte.ch^
 ||lifeandtime.charity^
 ||klik-me.chat^
+||lc.chat^
 ||one-brand.chat^
 ||gacha.christmas^
 ||fields.church^
@@ -13278,6 +13281,7 @@
 ||choply.co^
 ||cisn.co^
 ||clarobr.co^
+||cli.co^
 ||cliks.co^
 ||cliplink.co^
 ||cllab.co^
@@ -13625,6 +13629,7 @@
 ||usaproxy.co^
 ||vanier.co^
 ||vehi.co^
+||vftr.co^
 ||vgnx.co^
 ||viraln.co^
 ||virtualgaming.co^
@@ -21634,6 +21639,7 @@
 ||proxy.loudsoftware.com^
 ||proxy.louis-ip.com^
 ||on.louisvuitton.com^
+||love-url.com^
 ||love2bunk.com^
 ||lovea4.com^
 ||lovebypass.com^
@@ -28711,7 +28717,6 @@
 ||turningout.com^
 ||turninvisible.com^
 ||turtleterror.com^
-||turtlink.com^
 ||tuskqr.com^
 ||tutized.com^
 ||tutorialbook.com^
@@ -30988,6 +30993,7 @@
 ||rapid.000a.de^
 ||021s.de^
 ||0bs.de^
+||0cn.de^
 ||beauty.12n.de^
 ||hiway.13e.de^
 ||fast.17p.de^
@@ -31144,6 +31150,7 @@
 ||nefix.de^
 ||no404.de^
 ||nylon-party.de^
+||ogy.de^
 ||anonymouse.home.pages.de^
 ||yourls.ph-freiburg.de^
 ||proxy01.pl.de^
@@ -31163,6 +31170,7 @@
 ||proxymus.de^
 ||proxyservice.de^
 ||proxyspot.de^
+||qr.de^
 ||qrco.de^
 ||sick.queerline.de^
 ||quick2.de^
@@ -31283,6 +31291,7 @@
 ||url.sae.digital^
 ||sieduc.digital^
 ||lnk.direct^
+||sf.direct^
 ||sub.direct^
 ||urls.direct^
 ||brandedstoragereview.directory^
@@ -32228,7 +32237,6 @@
 ||sikilat.fun^
 ||thelily.fun^
 ||videyx.fun^
-||vidmy.fun^
 ||wcf-apps.fun^
 ||zlink.fun^
 ||23.fyi^
@@ -34096,6 +34104,8 @@
 ||croc.global^
 ||msi.gm^
 ||bitly.gold^
+||govote.gop^
+||txt.gop^
 ||go.nasa.gov^
 ||on.ny.gov^
 ||on.nyc.gov^
@@ -35907,6 +35917,7 @@
 ||fanny-girl.uw.hu^
 ||panxxx.uw.hu^
 ||webproxy.hu^
+||y0.hu^
 ||zsirkacsa.hu^
 ||amz.icu^
 ||short.assleo.icu^
@@ -36766,6 +36777,7 @@
 ||vplink.in^
 ||vpnfree.in^
 ||vprozone.in^
+||vvld.in^
 ||web-proxy.in^
 ||webb.in^
 ||webexcosts.in^
@@ -66525,6 +66537,7 @@
 ||shrinkme.ink^
 ||shrt-l.ink^
 ||siteurl.ink^
+||sliml.ink^
 ||srinkl.ink^
 ||superbl.ink^
 ||tapme.ink^
@@ -67107,6 +67120,7 @@
 ||redd.it^
 ||redu.it^
 ||rickroll.it^
+||rovid.it^
 ||safl.it^
 ||saggiolink.it^
 ||salone.it^
@@ -67289,7 +67303,6 @@
 ||hubs.la^
 ||share.ipv6.la^
 ||surfme.keren.la^
-||krazy.la^
 ||poxi.laaa.la^
 ||surfunlocked.lamer.la^
 ||college.leet.la^
@@ -67888,6 +67901,7 @@
 ||zebous.life^
 ||e.lilly^
 ||122.link^
+||1kb.link^
 ||1to3.link^
 ||2bio.link^
 ||2ly.link^
@@ -67970,6 +67984,7 @@
 ||compact.link^
 ||cpbr.link^
 ||cttr.link^
+||curt.link^
 ||cutdown.link^
 ||cute.link^
 ||cutmy.link^
@@ -68107,6 +68122,7 @@
 ||nin.link^
 ||nkisa.link^
 ||nov.link^
+||nuestro.link^
 ||nxss.link^
 ||ohmy.link^
 ||ok.link^
@@ -68132,6 +68148,7 @@
 ||pino.link^
 ||pixel.link^
 ||pkvg.link^
+||plush.link^
 ||popden.link^
 ||premex.link^
 ||pressthis.link^
@@ -68233,6 +68250,7 @@
 ||unhide.link^
 ||unhideing.link^
 ||unimma.link^
+||unisg.link^
 ||uom.link^
 ||upriserz.link^
 ||ur.link^
@@ -68781,6 +68799,7 @@
 ||nokia.ly^
 ||om.ly^
 ||optimize.ly^
+||oreil.ly^
 ||ow.ly^
 ||ph.ly^
 ||plus.ly^
@@ -68982,6 +69001,7 @@
 ||dsre.me^
 ||duakale.me^
 ||dumbellexercises.me^
+||durl.me^
 ||l.ead.me^
 ||eclink.me^
 ||edch.me^
@@ -69007,6 +69027,7 @@
 ||fav.me^
 ||favory.me^
 ||fb.me^
+||fdsd.me^
 ||fevo.me^
 ||fiberprox.me^
 ||fiberproxy.me^
@@ -69187,6 +69208,7 @@
 ||mub.me^
 ||mumy.me^
 ||mupf.me^
+||mv2.me^
 ||mytat.me^
 ||n-short.me^
 ||n2l.me^
@@ -69259,6 +69281,7 @@
 ||ptxt.me^
 ||t2mio.pulsem.me^
 ||pxlfy.me^
+||pxlme.me^
 ||qcklik.me^
 ||qlynk.me^
 ||qrcc.me^
@@ -69324,6 +69347,7 @@
 ||sindo.me^
 ||skyclad.me^
 ||sl4.me^
+||slate.me^
 ||slk.me^
 ||snaplinks.me^
 ||sneakyfox.me^
@@ -77171,7 +77195,6 @@
 ||tellmenot.org^
 ||proxy.terissawilliams.org^
 ||texas-lands.org^
-||texas88vvip.org^
 ||texasbisa.org^
 ||car.thai-lao.org^
 ||zzzz.thaidark.org^
@@ -77464,6 +77487,7 @@
 ||proxy.zsomb.org^
 ||ztunnel.org^
 ||zunereactor.org^
+||zyva.org^
 ||arcade.zzl.org^
 ||surfman.zzl.org^
 ||unzipped.zzl.org^
@@ -77775,6 +77799,7 @@
 ||mii.pm^
 ||mpl.pm^
 ||tsp.pm^
+||uno.pm^
 ||es.pn^
 ||gr.pn^
 ||ind.pn^
@@ -78347,7 +78372,6 @@
 ||hubu.ru^
 ||z.ibmx.ru^
 ||iioo.ru^
-||inlnk.ru^
 ||ioui.ru^
 ||ipgrabber.ru^
 ||ipgraber.ru^
@@ -78836,6 +78860,7 @@
 ||server.lost.si^
 ||mas.si^
 ||mikgr.si^
+||pep.si^
 ||privacy.si^
 ||pros.si^
 ||prox.si^
@@ -79077,6 +79102,7 @@
 ||https-www.store^
 ||medusa88.store^
 ||pedalhub.store^
+||shortlink.store^
 ||situsslotzeus.store^
 ||ststus.store^
 ||tj-bet88.store^
@@ -116474,7 +116500,6 @@
 ||kata.to^
 ||kave.to^
 ||kko.to^
-||hi.kktv.to^
 ||filters.kuba.to^
 ||kutt.to^
 ||labs.to^
@@ -117463,7 +117488,6 @@
 ||8591.tw^
 ||poxi.a-ok.tw^
 ||prox.a-ok.tw^
-||aptg.tw^
 ||b51.tw^
 ||bfy.tw^
 ||biggo.tw^
@@ -118933,6 +118957,7 @@
 ||1url.vn^
 ||263.vn^
 ||aerocovietnam.vn^
+||s.biz.vn^
 ||24hotc.com.vn^
 ||by.com.vn^
 ||shortener.entrade.com.vn^
