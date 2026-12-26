@@ -25887,6 +25887,7 @@
 ||metrics.startribune.com^
 ||smetrics.startribune.com^
 ||starwinmedia.com^
+||statcatch.com^
 ||statdynamic.com^
 ||marketing.stateandfed.com^
 ||lozjnq.stateandliberty.com^
@@ -38742,6 +38743,7 @@
 ||saccess.hikaritv.net^
 ||a8.hikarix.net^
 ||vatrack.hinet.net^
+||hiteast.net^
 ||tracking.hivecloud.net^
 ||ebis2020.hoiku-job.net^
 ||zftces.hoiku-job.net^
@@ -43562,6 +43564,7 @@
 ||analytics.neoogilvy.uy^
 ||analytics-stamp.confi.com.vc^
 ||a8cv.nigaoe.graphics.vc^
+||pla.uqload.vc^
 ||sanalytics.cartoonnetwork.com.ve^
 ||corporatecommunications.bvifsc.vg^
 ||collector.api.video^

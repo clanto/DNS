@@ -4262,7 +4262,6 @@
 ||ncore.cc^
 ||net20.cc^
 ||net2025.cc^
-||net27.cc^
 ||net51.cc^
 ||nhlstreams.cc^
 ||nmovies.cc^
@@ -5662,7 +5661,6 @@
 ||lordfilmcountless.cfd^
 ||lordfilmcurling.cfd^
 ||lordfilmcypher.cfd^
-||lordfilmdetective.cfd^
 ||lordfilmdisguised.cfd^
 ||lordfilmdrum.cfd^
 ||lordfilmebw.cfd^
@@ -5691,6 +5689,7 @@
 ||lordfilmmark.cfd^
 ||lordfilmmedicine.cfd^
 ||lordfilmmellow.cfd^
+||lordfilmmillion.cfd^
 ||lordfilmmiv.cfd^
 ||lordfilmmurm.cfd^
 ||lordfilmmvr.cfd^
@@ -13905,6 +13904,7 @@
 ||skidrow-games.com^
 ||skidrowcodexgames.com^
 ||skidrowcrack.com^
+||skidrowkey.com^
 ||skidrowreloaded.com^
 ||skidrowrepack.com^
 ||skidrowrepacks.com^
@@ -15954,7 +15954,6 @@
 ||hdfilme.com.cv^
 ||purestream.com.cv^
 ||purstream.com.cv^
-||frenchstreeam.cv^
 ||motchillx.cv^
 ||moviedokan.cv^
 ||tracker.startwork.cv^
@@ -22193,7 +22192,6 @@
 ||laroza-tv.lat^
 ||laroza1.lat^
 ||larozaa.lat^
-||lf-9-lordfilm.lat^
 ||limontorrents.lat^
 ||llordfilmhall22.lat^
 ||lookmovie.lat^
@@ -22205,7 +22203,6 @@
 ||lord-lordfilm.lat^
 ||lordfilm-0-9.lat^
 ||lordfilm-0f-r.lat^
-||lordfilm-0l-b.lat^
 ||lordfilm-0py.lat^
 ||lordfilm-19p.lat^
 ||lordfilm-2026g.lat^
@@ -22380,7 +22377,6 @@
 ||lordfilm-smotret.lat^
 ||lordfilm-smotret1.lat^
 ||lordfilm-supa.lat^
-||lordfilm-t-t.lat^
 ||lordfilm-t-w.lat^
 ||lordfilm-t-w1.lat^
 ||lordfilm-tir.lat^
@@ -27285,6 +27281,8 @@
 ||lordfilmwza.life^
 ||lordfilmwzy.life^
 ||lordfilmx1.life^
+||lordfilmx18.life^
+||lordfilmx20.life^
 ||lordfilmxbp.life^
 ||lordfilmxbu.life^
 ||lordfilmxcf.life^
@@ -28292,6 +28290,7 @@
 ||rarbg-official.live^
 ||realstation.live^
 ||redditmlbstreams.live^
+||rivestream.live^
 ||rojadirectaenhd.live^
 ||s-flix.live^
 ||sashatanya-lordfilm.live^
@@ -31982,7 +31981,6 @@
 ||lordfilmssil.lol^
 ||lordfilmsss.lol^
 ||lordfilmssw.lol^
-||lordfilmstained.lol^
 ||lordfilmstamped.lol^
 ||lordfilmstar.lol^
 ||lordfilmstar1.lol^
@@ -33232,6 +33230,7 @@
 ||yomovies.lol^
 ||yomovies-com.lol^
 ||yomovies-official.lol^
+||yomovies1.lol^
 ||yomoviescom.lol^
 ||z-library.lol^
 ||zahvachenyy-reys-lordfilm.lol^
@@ -34257,6 +34256,7 @@
 ||lordfilmfbh.monster^
 ||lordfilmfbm.monster^
 ||lordfilmfby.monster^
+||lordfilmfdr.monster^
 ||lordfilmfhj.monster^
 ||lordfilmfhk.monster^
 ||lordfilmfy.monster^
@@ -38379,7 +38379,6 @@
 ||mania-torrent.org^
 ||mbimg.org^
 ||mbopg.org^
-||mbtba.org^
 ||mbwnp.org^
 ||mbwww.org^
 ||mbznp.org^
@@ -38999,6 +38998,7 @@
 ||uniongang.org^
 ||unionpeer.org^
 ||uqload.org^
+||tracker.v6speed.org^
 ||teamspeak.value-wolf.org^
 ||vbooter.org^
 ||vegamix.org^
@@ -39467,7 +39467,6 @@
 ||mycima.plus^
 ||myflixer.plus^
 ||nbastreams.plus^
-||netmirror.plus^
 ||pelisflix.plus^
 ||pelisflix2.plus^
 ||redecanais.plus^
@@ -57821,7 +57820,6 @@
 ||warezturkey.software^
 ||5movierulzto.solar^
 ||gomovies.solar^
-||hdmovie2.solar^
 ||hdmovie2r.solar^
 ||streaming-community.solar^
 ||vegamovies.solar^
@@ -58696,7 +58694,6 @@
 ||mycima.tech^
 ||myflixer.tech^
 ||myflixerz.tech^
-||pelisflix1.tech^
 ||pelisflix200.tech^
 ||piratebay.tech^
 ||pmman.tech^
@@ -59835,7 +59832,6 @@
 ||lookmoviess.top^
 ||lord-of-war-lordfilm.top^
 ||lordfilm-007.top^
-||lordfilm-0l-b.top^
 ||lordfilm-2325.top^
 ||lordfilm-24h.top^
 ||lordfilm-24hd.top^
@@ -60016,7 +60012,6 @@
 ||lordfilmchernila.top^
 ||lordfilmcinema.top^
 ||lordfilmclout.top^
-||lordfilmconduit.top^
 ||lordfilmcourage.top^
 ||lordfilmcoziness.top^
 ||lordfilmcrisp.top^
@@ -61431,6 +61426,7 @@
 ||zalukaj.tv^
 ||zalukaj-pl.tv^
 ||zonatorrent.tv^
+||13377x.tw^
 ||1337x.tw^
 ||4movierulz.tw^
 ||altadefinizione.tw^
@@ -62113,7 +62109,6 @@
 ||movierulz.vip^
 ||moviesmod.vip^
 ||multicanaisfutebol.vip^
-||multimovies.vip^
 ||myflixerz.vip^
 ||myflixtor.vip^
 ||myfreemp3.vip^
@@ -62755,7 +62750,6 @@
 ||movierulz.website^
 ||multicanais.website^
 ||multicanaistv.website^
-||multimovies.website^
 ||myflixer-to.website^
 ||myflixers.website^
 ||myflixertv.website^
@@ -64156,6 +64150,7 @@
 ||lordfilm-anime.xyz^
 ||lordfilm-cinema.xyz^
 ||lordfilm-g.xyz^
+||lordfilm-hd.xyz^
 ||lordfilm-kino.xyz^
 ||lordfilm-netflix.xyz^
 ||lordfilm-rutop.xyz^

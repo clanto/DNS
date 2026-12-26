@@ -37817,6 +37817,7 @@
 *.stat-track.com
 *.stat-track-staging.com
 *.statanalyticscdn.com
+*.statcatch.com
 *.statcounter.com
 *.statcounterfree.com
 *.statdynamic.com
@@ -53879,6 +53880,7 @@
 *.saccess.hikaritv.net
 *.a8.hikarix.net
 *.vatrack.hinet.net
+*.hiteast.net
 *.hitsteps.net
 *.tracking.hivecloud.net
 *.hockeyapp.net
@@ -60107,6 +60109,7 @@
 *.newrelic.com.vc
 *.a8cv.nigaoe.graphics.vc
 *.qc.vc
+*.pla.uqload.vc
 *.sanalytics.cartoonnetwork.com.ve
 *.newrelic.ventures
 *.corporatecommunications.bvifsc.vg

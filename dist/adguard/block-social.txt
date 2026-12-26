@@ -32,6 +32,7 @@
 ||kopiti.am^
 ||me.memories.am^
 ||outcast.am^
+||gay.amsterdam^
 ||hidamari.apartments^
 ||parang.apartments^
 ||key.aoki.app^
@@ -87,11 +88,10 @@
 ||outergod.art^
 ||pixelfed.art^
 ||mastodon.teia.art^
-||veenus.art^
 ||1234.as^
 ||lem.free.as^
 ||slangenettet.pyjam.as^
-||write.as^
+||development.write.as^
 ||barca.dix.asia^
 ||paktodon.asia^
 ||social.uibk.ac.at^
@@ -100,9 +100,9 @@
 ||blog.allpurposem.at^
 ||social.b0t.at^
 ||blat.at^
-||penstagram.bubblec.at^
 ||social.c-moser.at^
 ||mastodon.chaosfield.at^
+||hub.cloudlet.at^
 ||pinterest.co.at^
 ||pixel.cyano.at^
 ||tube.cyano.at^
@@ -126,17 +126,16 @@
 ||opensocial.at^
 ||osttirol-social.at^
 ||pinterest.at^
-||peertube.platta.at^
 ||peertube.researchinstitute.at^
 ||kino.schuerz.at^
 ||soc.schuerz.at^
 ||social.smekal.at^
+||social.vacik.at^
 ||mastodon.vaporghost.at^
 ||mastodon.wurzelmann.at^
 ||ababil.au^
 ||aisocial.au^
 ||mrsjumbo.ucc.asn.au^
-||lemmy.bleh.au^
 ||lemmy.bmck.au^
 ||bsdlab.au^
 ||codec.au^
@@ -170,6 +169,7 @@
 ||alive.bar^
 ||fru.bar^
 ||hades.bar^
+||moppels.bar^
 ||social.pseudo-whiskey.bar^
 ||rhabarberbarbara.bar^
 ||the.voiceover.bar^
@@ -236,7 +236,6 @@
 ||friendica.hagew.blog^
 ||social.inhae.blog^
 ||mustard.blog^
-||pysio.blog^
 ||scoutodon.blog^
 ||macro.shitpost.blog^
 ||simoncrowe.blog^
@@ -273,7 +272,6 @@
 ||mastodon.bot^
 ||mylittle.boutique^
 ||bimbo.blog.br^
-||lemmy.anhanga.com.br^
 ||masto.donte.com.br^
 ||hub.fm32.com.br^
 ||fotos.joaoaguiar.com.br^
@@ -283,7 +281,6 @@
 ||pynews.com.br^
 ||pixelfed.recombo.com.br^
 ||www.twitter.com.br^
-||lemmy.eco.br^
 ||social.museus.gov.br^
 ||lacra.ia.br^
 ||peertube.lhc.net.br^
@@ -337,6 +334,7 @@
 ||write.naln1.ca^
 ||nitter.ca^
 ||o3o.ca^
+||oideion.ca^
 ||pataterie.ca^
 ||piefed.ca^
 ||pinterest.ca^
@@ -394,6 +392,7 @@
 ||vods.moonbunny.cafe^
 ||musain.cafe^
 ||lake.naru.cafe^
+||fedi.omada.cafe^
 ||ordinary.cafe^
 ||owo.cafe^
 ||pari.cafe^
@@ -415,7 +414,6 @@
 ||dice.camp^
 ||ipv6.camp^
 ||news.abolish.capital^
-||burn.capital^
 ||fb.careers^
 ||birb.casa^
 ||social.bloom.casa^
@@ -436,7 +434,6 @@
 ||misskey.canpavon.cat^
 ||masto.casually.cat^
 ||peertube.casually.cat^
-||collapse.cat^
 ||estrogen.cat^
 ||katzenleben.fritz.cat^
 ||is-a.cat^
@@ -473,6 +470,7 @@
 ||fasttext.cc^
 ||lemmy.federate.cc^
 ||fotz.cc^
+||futuregadgetlab.cc^
 ||gluck.cc^
 ||key.ha72ki.cc^
 ||kwkz.ha72ki.cc^
@@ -503,7 +501,6 @@
 ||mi.soda-w-luna.cc^
 ||somerpluvo.cc^
 ||social.stephenson.cc^
-||libreddit.strongthany.cc^
 ||a.sukazyo.cc^
 ||tickler.cc^
 ||misskey.truetone.cc^
@@ -522,6 +519,7 @@
 ||crispsandwi.ch^
 ||nitter.ditler.ch^
 ||dtth.ch^
+||eatzeri.ch^
 ||social.epfl.ch^
 ||existiert.ch^
 ||fbwat.ch^
@@ -530,8 +528,6 @@
 ||666.glitchwit.ch^
 ||gulas.ch^
 ||social.heihei.ch^
-||lemmy.hogru.ch^
-||video.ipng.ch^
 ||kagura.ch^
 ||soc.kvet.ch^
 ||labonneheure.ch^
@@ -612,6 +608,7 @@
 ||pl.slash.cl^
 ||toots.cl^
 ||red.arancia.click^
+||pixelfed.automat.click^
 ||clockcrock.click^
 ||m.eskey.click^
 ||inari.click^
@@ -643,7 +640,6 @@
 ||social.masked.cloud^
 ||mastodon.cloud^
 ||meshed.cloud^
-||mi-k.cloud^
 ||misskey.cloud^
 ||mistodon.cloud^
 ||tablegame.mstdn.cloud^
@@ -662,6 +658,7 @@
 ||usr.cloud^
 ||vltava.cloud^
 ||xarxa.cloud^
+||2done.club^
 ||ajtaci.club^
 ||angelou.club^
 ||ashita.club^
@@ -697,7 +694,6 @@
 ||dustbuster.club^
 ||eattherich.club^
 ||post.ebin.club^
-||tube.ebin.club^
 ||mastodon.ef67daisuki.club^
 ||efdn.club^
 ||eletusk.club^
@@ -719,11 +715,13 @@
 ||glowers.club^
 ||misskey.gothloli.club^
 ||grenzland.club^
+||misskey.haku-kazamaru.club^
 ||handon.club^
 ||happytrpg.club^
 ||himagine.club^
 ||mi.hiyoko.club^
 ||honi.club^
+||coven.hopium.club^
 ||sharkey.hopium.club^
 ||horrorhub.club^
 ||lemmy.jacaranda.club^
@@ -754,7 +752,6 @@
 ||ortensia-moe-moe.club^
 ||lemmy.ourheroandy.club^
 ||oursocial.club^
-||quixote.p4g.club^
 ||patashnik.club^
 ||pensieve.club^
 ||pigeons.club^
@@ -776,6 +773,7 @@
 ||msk.seppuku.club^
 ||shigusegubu.club^
 ||shrike.club^
+||mastodon.sketchwave.club^
 ||snake.club^
 ||sonomu.club^
 ||sopadeletras.club^
@@ -789,8 +787,10 @@
 ||teslapwners.club^
 ||the9thcircle.club^
 ||masto.thefword.club^
+||thelemmy.club^
 ||tincanphone.club^
 ||tinnies.club^
+||gp.tsukimi.club^
 ||txxt.club^
 ||typhy.club^
 ||unstraight.club^
@@ -840,7 +840,6 @@
 ||tnku.co^
 ||tootr.co^
 ||twitter.co^
-||social.ugoday.co^
 ||vine.co^
 ||mastodon.wakoma.co^
 ||yamabi.co^
@@ -864,6 +863,7 @@
 ||1132don.com^
 ||13bells.com^
 ||316room.com^
+||tv.404again.com^
 ||msky.41kg.com^
 ||45sukey.com^
 ||misskey.48maro.com^
@@ -905,7 +905,6 @@
 ||algufr.com^
 ||pstatp.com.m.alikunlun.com^
 ||pstatp.com.w.alikunlun.com^
-||mastodon.allonsve.com^
 ||amadmoon.com^
 ||mi.amari-noa.com^
 ||mastodon.amaseto.com^
@@ -957,7 +956,6 @@
 ||benaristavern.com^
 ||its.bencarneiro.com^
 ||besties.com^
-||mastodon.binarygnome.com^
 ||birdbutt.com^
 ||rela.pc.cdn.bitgravity.com^
 ||lemmy.bitsofsimplicity.com^
@@ -1015,6 +1013,7 @@
 ||bytescm.com^
 ||bytetcdn.com^
 ||p1-dy.bytexservice.com^
+||shkey.cakestwix.com^
 ||caleida.com^
 ||calibra.com^
 ||masto.canadiancivil.com^
@@ -1070,6 +1069,7 @@
 ||lemmy.cnnrduncan.com^
 ||social.coabai.com^
 ||mastodon.cocamserverguild.com^
+||peertube.cocamserverguild.com^
 ||toots.codeenigma.com^
 ||mastodon.codingfield.com^
 ||misskey.codingneko.com^
@@ -1126,7 +1126,6 @@
 ||block-test.developerdan.com^
 ||block-test-facebook.developerdan.com^
 ||devil-children-alitaso.com^
-||social.devilplan.com^
 ||social.devnamic.com^
 ||mastodon.devontechnologies.com^
 ||social.dezinezync.com^
@@ -1165,6 +1164,8 @@
 ||douyinstatic.com^
 ||douyinvod.com^
 ||lemmy.draktis.com^
+||mastodon.drjpdns.com^
+||tarchivist.drjpdns.com^
 ||mastodon.drkirkadams.com^
 ||shop.drumpftweets.com^
 ||msky.dstln.com^
@@ -1177,7 +1178,6 @@
 ||mastodon.eiabea.com^
 ||eight-bamboo.com^
 ||eksisozluk.com^
-||elephantelephantelephant.com^
 ||video.elfhosted.com^
 ||soc.eli173.com^
 ||social.emarhavil.com^
@@ -1490,7 +1490,6 @@
 ||friendfeed-api.com^
 ||friendfeed-media.com^
 ||friendfeedmedia.com^
-||mastodon.from-de.com^
 ||fsacebok.com^
 ||fscebook.com^
 ||fug7.com^
@@ -1549,7 +1548,6 @@
 ||hapyyr.com^
 ||mastodon.hardcoredevs.com^
 ||social.hardlimit.com^
-||video.hardlimit.com^
 ||hawirkitabak.com^
 ||pixelfed.heavyrubberslave.com^
 ||nofed01.heguro.com^
@@ -1592,6 +1590,7 @@
 ||mastodon.indiegamesdevel.com^
 ||mastodon.inferiorlattice.com^
 ||social.infernalerror.com^
+||mastodon.infinitelibraries.com^
 ||journal.infinitenegativeutility.com^
 ||instaadder.com^
 ||instachecker.com^
@@ -1648,6 +1647,7 @@
 ||ixigua.com^
 ||ixiguavideo.com^
 ||m.ixugua.com^
+||jasonames.com^
 ||mastodon.jatlarge.com^
 ||social.jazzbutcher.com^
 ||jazztodon.com^
@@ -1733,14 +1733,12 @@
 ||leaseysocial.com^
 ||lemmigrant.com^
 ||lemmyland.com^
-||sns.lemondouble.com^
 ||lemonkitune.com^
 ||lepoulsdumonde.com^
 ||liberdon.com^
 ||libranigans.com^
 ||journal.librarianofalexandria.com^
 ||mastodon.libre-entreprise.com^
-||mastodon.libresilicon.com^
 ||licdn.com^
 ||light-novels-fr.com^
 ||lightbrd.com^
@@ -1765,6 +1763,7 @@
 ||liteshopads.com^
 ||liverail.com^
 ||peertube.livespotting.com^
+||lmorchard.com^
 ||lnstagram-help.com^
 ||social.lochetfamily.com^
 ||tube.logidroflex.com^
@@ -1834,6 +1833,7 @@
 ||shitpisscum.mooo.com^
 ||troet.mooo.com^
 ||mastodon.mozysswamp.com^
+||mastodon.mr6group.com^
 ||dev-friendica.mrpetovan.com^
 ||pixelfed.mrpetovan.com^
 ||mslink.com^
@@ -1854,6 +1854,7 @@
 ||squawk.mytransponder.com^
 ||mzfvozqybf.com^
 ||naapurinpoika.com^
+||blog.nachitima.com^
 ||nadajemy.com^
 ||mastodon.naiveapps.com^
 ||misskey.nakamurou.com^
@@ -1874,7 +1875,6 @@
 ||nicagram.com^
 ||nicaloro.com^
 ||nicknisi.com^
-||social.nifeeden.com^
 ||nitiasa.com^
 ||nittere.com^
 ||nitterhousemasonry.com^
@@ -1886,6 +1886,7 @@
 ||nodutiesowed.com^
 ||social.noleron.com^
 ||nomenloony.com^
+||social-test.nordlate.com^
 ||fedi.notesbylex.com^
 ||nsinteger.com^
 ||masto.nuteburn.com^
@@ -1906,7 +1907,6 @@
 ||misskey.ogauploader.com^
 ||ohyeahcss.com^
 ||oisaur.com^
-||m.okaprog.com^
 ||lemmy.okr765.com^
 ||omgwars.com^
 ||omikossey.com^
@@ -1929,8 +1929,7 @@
 ||www.osiyuk.com^
 ||otadon.com^
 ||mastodon.otherworldsink.com^
-||video.otiswhitaker.com^
-||libreddit.oxymagnesium.com^
+||ourtribeonline.com^
 ||masto.p-nintendo.com^
 ||panafricanfutures.com^
 ||panic.com^
@@ -1961,7 +1960,6 @@
 ||nitter.privacyredirect.com^
 ||redlib.privacyredirect.com^
 ||redlib.privadency.com^
-||mastodon.promisepending.com^
 ||pronounmail.com^
 ||prorocketeers.com^
 ||prybk.com^
@@ -2001,6 +1999,7 @@
 ||retrofed.com^
 ||retrolemmy.com^
 ||lemmy.reverenddoom.com^
+||video.revlibertaire.com^
 ||social.rickelobe.com^
 ||misskey.rikukimura.com^
 ||mi.riperbool.com^
@@ -2037,7 +2036,6 @@
 ||semisskey.com^
 ||serrebiradio.com^
 ||mastodon.sethb.com^
-||teddit.sethforprivacy.com^
 ||lemmy.sgfault.com^
 ||i.sgnssdk.com^
 ||sgpstatp.com^
@@ -2108,7 +2106,9 @@
 ||tanukitunes.com^
 ||tardigram.com^
 ||lemmy.tauata.com^
+||mstdn.team-rescue.com^
 ||teamfmradio.com^
+||techniclip.com^
 ||techtoots.com^
 ||tellapart.com^
 ||terragraph.com^
@@ -2117,7 +2117,6 @@
 ||thefacebook.com^
 ||thefind.com^
 ||theforkiverse.com^
-||feed.thegamerselite.com^
 ||thejuddkramer.com^
 ||lemmy.thewooskeys.com^
 ||kbin.thicknahalf.com^
@@ -2137,7 +2136,6 @@
 ||tiktokrow-cdn.com^
 ||tiktokv.com^
 ||tilvids.com^
-||timeyak.com^
 ||peertube.tinksic.com^
 ||toot.tinsleyviaduct.com^
 ||lemmy.tjadin.com^
@@ -2146,7 +2144,6 @@
 ||mi.tomadoi.com^
 ||tombraidersocial.com^
 ||tomkahe.com^
-||akkoma.tomkrizan.com^
 ||mstdn.tomokiwakimoto.com^
 ||business.topbuzz.com^
 ||business-sg.topbuzz.com^
@@ -2168,6 +2165,7 @@
 ||tiktokcdn-eu.com.ttdns3.com^
 ||ttlivecdn.com^
 ||mastodon.tucsonsentinel.com^
+||tukika.com^
 ||tumblr.com^
 ||socialnet.turnsys.com^
 ||tvitero.com^
@@ -2193,6 +2191,7 @@
 ||uldegrova.com^
 ||lv.ulikecam.com^
 ||alog.umeng.com^
+||underzsea.com^
 ||unicuskey.com^
 ||universeodon.com^
 ||unknownportal.com^
@@ -2201,6 +2200,7 @@
 ||mi.upa4.com^
 ||social.uprootnutrition.com^
 ||userapi.com^
+||utopist.com^
 ||uttaeruyo.com^
 ||mstdn-g.v-elf.com^
 ||mi.v-shirasu.com^
@@ -2208,6 +2208,7 @@
 ||valkyriecoms.com^
 ||vegancirclejerk.com^
 ||mastodon.versi-tech.com^
+||peertube.videoformes.com^
 ||videohaven.com^
 ||mastodon.vierkantor.com^
 ||viewpointsfromfacebook.com^
@@ -2228,6 +2229,7 @@
 ||fbcallback.wechat.com^
 ||mastodon.well.com^
 ||whatsapp.com^
+||wholeworldcoding.com^
 ||whyfacebook.com^
 ||social.wickedsalem.com^
 ||wisdomhole.com^
@@ -2242,7 +2244,6 @@
 ||worldfcdn.com^
 ||worldhack.com^
 ||worldofvids.com^
-||writeas.com^
 ||pstatp.com.wscdns.com^
 ||tiktokcdn.com.wsdvs.com^
 ||pull-flv-l1-sg01.ttlivecdn.com.wsdvs.com^
@@ -2251,6 +2252,7 @@
 ||pstatp.com.wsglb0.com^
 ||www.wshifen.com^
 ||mastodon.wssmagazine.com^
+||wtfayla.com^
 ||mastodon.wulfsige.com^
 ||m.wulingate.com^
 ||social-md.wunderground.com^
@@ -2267,7 +2269,6 @@
 ||x.xiaoten.com^
 ||mi.xiexianemoxix.com^
 ||social.xinghaizhandui.com^
-||xn--j5r817a.com^
 ||xnologin.com^
 ||lemmy.xoynq.com^
 ||misskey.xuan25.com^
@@ -2275,6 +2276,7 @@
 ||social.xwiki.com^
 ||xzcs3zlph.com^
 ||mastodon.yahniukov.com^
+||zen.yandex.com^
 ||yaplakal.com^
 ||lemmy.yeetpepe.com^
 ||yogalayout.com^
@@ -2382,7 +2384,6 @@
 ||pixelfed.takeko.cyou^
 ||fedinet.waltuh.cyou^
 ||pen.waltuh.cyou^
-||mastodon.1984.cz^
 ||peertube.arch-linux.cz^
 ||cztwitter.cz^
 ||f.cz^
@@ -2410,6 +2411,7 @@
 ||bots.doo.dad^
 ||lemmy.pi4.dad^
 ||leaf.dance^
+||our.unknowing.dance^
 ||it.21stcentury.day^
 ||fluffyshelter.day^
 ||foxes.day^
@@ -2468,9 +2470,8 @@
 ||social.cisnt.de^
 ||social.colectif.de^
 ||mst-staging.collocall.de^
-||libreddit.privacy.com.de^
-||redlib.privacy.com.de^
 ||social.computertruhe.de^
+||community.curiosityunlimited.de^
 ||ls-freunde.d-empires.de^
 ||pub.dakloifarwa.de^
 ||friendica.daniel-siepmann.de^
@@ -2488,14 +2489,12 @@
 ||mastodon.dragonbox.de^
 ||drehspiess-online.de^
 ||duebelwein.de^
-||masto.duxtec.de^
 ||m.efg-ober-ramstadt.de^
 ||tube.eggmoe.de^
 ||pub.ehrengruppe.de^
 ||ein-hub-von-vielen.de^
 ||social.einfach-party-machen.de^
 ||mastodon.einfachmc.de^
-||fediverse.elbehnon.de^
 ||social.elbespace.de^
 ||mk.element82.de^
 ||fedi.enbyinsi.de^
@@ -2504,6 +2503,7 @@
 ||social.fa-fo.de^
 ||social.fabulr.de^
 ||facebook.de^
+||pixelfed.familie-berner.de^
 ||mastodon.fediblue.de^
 ||fedibook.de^
 ||fedifreu.de^
@@ -2530,7 +2530,6 @@
 ||social.g33ky.de^
 ||gehirneimer.de^
 ||blog.gerontopilot.de^
-||teddit.ggc-project.de^
 ||mastodon.ghostdub.de^
 ||tube.gi-it.de^
 ||social.glisco.de^
@@ -2538,6 +2537,7 @@
 ||story.goegelshome.de^
 ||social.grimneko.de^
 ||write.grischa.de^
+||goto.hardwarepunk.de^
 ||peertube.heise.de^
 ||social.heise.de^
 ||social.helios42.de^
@@ -2549,7 +2549,6 @@
 ||video.hoou.de^
 ||toot.houbahouba.de^
 ||mastodon.hs-furtwangen.de^
-||m.it.hs-worms.de^
 ||hub.hubzilla.de^
 ||nitter.iamcord.de^
 ||ibbstagram.de^
@@ -2612,6 +2611,7 @@
 ||social.muenchen.de^
 ||musktodon.de^
 ||mstdn.myifn.de^
+||n0m.de^
 ||nerdculture.de^
 ||reddit.nerdvpn.de^
 ||peertube.netzbegruenung.de^
@@ -2620,13 +2620,12 @@
 ||blog.niklas-meinzer.de^
 ||toot.nimantu.de^
 ||bookwyrm.nimbus-moreti.de^
-||social.niyawe.de^
-||redlib.nornic.de^
 ||lemmy.nrdblg.de^
 ||lemmy.nube-gran.de^
 ||social.obeygravity.de^
 ||social.okoyono.de^
 ||mastodon.oledu.de^
+||outmo.de^
 ||palaver.p3x.de^
 ||mastodon.pathconnect.de^
 ||social.perspective-daily.de^
@@ -2653,7 +2652,7 @@
 ||tube.rbg-l.de^
 ||social.reapers.de^
 ||reparierecke.de^
-||scrum.ring2.de^
+||f.reun.de^
 ||stream.rlp-media.de^
 ||video.rlp-media.de^
 ||mastodon.roessner-online.de^
@@ -2664,8 +2663,6 @@
 ||social.sachsen-anhalt.de^
 ||peertube.sbbz-luise.de^
 ||mastodon.schindlerfamily.de^
-||social.schleswig-holstein.de^
-||follow.schmaller.de^
 ||ibbwstream.schule-bw.de^
 ||scientificnetwork.de^
 ||mastodon.sciphy.de^
@@ -2688,7 +2685,7 @@
 ||blog.stegemann.de^
 ||social.streetcollective-leipzig.de^
 ||nitter.stusta.de^
-||video.stuve-bamberg.de^
+||social.sucb.de^
 ||social.suchtbasis.de^
 ||swg-empire.de^
 ||troet.tay-tec.de^
@@ -2700,9 +2697,8 @@
 ||text.tchncs.de^
 ||tomes.tchncs.de^
 ||treehouse.technopagans.de^
+||techtett.de^
 ||social.tepitus.de^
-||lemmy.teqqy.de^
-||words.tinyhost.de^
 ||jsemholkacz.todon.de^
 ||morph.todon.de^
 ||toot9.de^
@@ -2717,8 +2713,6 @@
 ||word.undeadnetwork.de^
 ||grypstube.uni-greifswald.de^
 ||sparrow.cs.uni-magdeburg.de^
-||mastodon-projekt.uni-muenster.de^
-||social.uni-muenster.de^
 ||jar.informatik.uni-oldenburg.de^
 ||unteraffen.de^
 ||social.vonmanstein.de^
@@ -2739,6 +2733,7 @@
 ||facebook.design^
 ||mastodon.design^
 ||misskey.design^
+||sang.design^
 ||satotsuki.design^
 ||vk.design^
 ||10base2.dev^
@@ -2749,6 +2744,7 @@
 ||mastodon.ameo.dev^
 ||lemmy.ananace.dev^
 ||lemmy.asudox.dev^
+||lemmy.atkion.dev^
 ||bots.automatica.dev^
 ||is.badat.dev^
 ||misskey.bearodactyl.dev^
@@ -2756,8 +2752,10 @@
 ||peertube.boger.dev^
 ||social.boger.dev^
 ||mi.bokukoha.dev^
+||mastodon.bolha.dev^
 ||mstdn-srv1.social.boorloo.dev^
 ||boyslop.dev^
+||lemmy.browntown.dev^
 ||chatsubo.cbrpnk.dev^
 ||misskey.chilitreat.dev^
 ||clanna.dev^
@@ -2769,11 +2767,11 @@
 ||mastodon.dragoncave.dev^
 ||dreamersreality.dev^
 ||lemmy.dryja.dev^
+||masto1.testing.fediversal.dev^
 ||ice.finnley.dev^
 ||flow.dev^
 ||nitter.fpetros.dev^
 ||lr.ggtyler.dev^
-||r.ggtyler.dev^
 ||gochisou.dev^
 ||mi.growthers.dev^
 ||mastodon.gxvwb.dev^
@@ -2787,7 +2785,6 @@
 ||jiskey.dev^
 ||forum.jmklab.dev^
 ||s.ktsn.dev^
-||libreddit.kutay.dev^
 ||kutsuya.dev^
 ||mastodon.kyrus.dev^
 ||social.lfx.dev^
@@ -2820,7 +2817,6 @@
 ||mi.rerac.dev^
 ||rtsn.dev^
 ||peertube.sarg.dev^
-||redlib.seasi.dev^
 ||social.sgf.dev^
 ||mastodon.shbbl.dev^
 ||social.ssbx.dev^
@@ -2831,7 +2827,6 @@
 ||mi.t5n.dev^
 ||m11.t8n.dev^
 ||misskey.tagomori.dev^
-||talking.dev^
 ||techdon.dev^
 ||tempest.dev^
 ||lemmy.tobyvin.dev^
@@ -2841,7 +2836,6 @@
 ||ms.uiro.dev^
 ||reddit.utsav2.dev^
 ||social.external.vdbservices.dev^
-||redlib.vimmer.dev^
 ||social.vlhl.dev^
 ||mi.w477.dev^
 ||misskey.walnuts.dev^
@@ -2859,12 +2853,12 @@
 ||social.zendit.digital^
 ||goose.directory^
 ||lemmy.selina.diy^
+||social.thirdculture.diy^
 ||lemmy.ansico.dk^
 ||feddit.dk^
 ||peertube.hlpnet.dk^
 ||mgolf.homemail.dk^
 ||social.itu.dk^
-||freely.modspil.dk^
 ||mstdn.dk^
 ||peertube.dk^
 ||piefed.dk^
@@ -2903,7 +2897,6 @@
 ||social.kit.edu^
 ||wi2-fediverse.win.kit.edu^
 ||peertube.mit.edu^
-||social.cs.swarthmore.edu^
 ||social.iris.upc.edu^
 ||veterinary.education^
 ||0.0n.ee^
@@ -2925,12 +2918,12 @@
 ||peertube.bgzashtita.es^
 ||blobfox.es^
 ||mastodon.bofhers.es^
+||bookstodon.es^
 ||colorid.es^
 ||computerfairi.es^
 ||coolmathgam.es^
 ||corneill.es^
 ||courgett.es^
-||csictv.csic.es^
 ||dibbelabb.es^
 ||djtv.es^
 ||ferrovipath.es^
@@ -2967,6 +2960,7 @@
 ||xn--les-pluchures-de-claude-ecc.bernigaud.eu^
 ||boitam.eu^
 ||spolu.bucek.eu^
+||declin.eu^
 ||downonthestreet.eu^
 ||redlib.einfachzocken.eu^
 ||espertubo.eu^
@@ -2983,7 +2977,6 @@
 ||peertube.gegeweb.eu^
 ||toot.gnous.eu^
 ||video.greenmycity.eu^
-||gregtech.eu^
 ||photos.grossermensch.eu^
 ||friendica.helvetet.eu^
 ||lemmy.helvetet.eu^
@@ -3010,7 +3003,6 @@
 ||mond-basis.eu^
 ||social.mootech.eu^
 ||teddit.namazso.eu^
-||mastodon.nekohell.eu^
 ||social.netdynamics.eu^
 ||hub.netzgemeinde.eu^
 ||social.ngi.eu^
@@ -3063,7 +3055,6 @@
 ||tkm.eus^
 ||twitter.eus^
 ||mycircle.events^
-||an.exchange^
 ||awa.exchange^
 ||social.diva.exchange^
 ||infosec.exchange^
@@ -3099,7 +3090,6 @@
 ||video.hacklab.fi^
 ||hacks.fi^
 ||mastodontti.fi^
-||libreddit.mha.fi^
 ||misskey.nwps.fi^
 ||live.oldskool.fi^
 ||piipitin.fi^
@@ -3119,19 +3109,19 @@
 ||social.detektor.fm^
 ||douban.fm^
 ||don.kenmo.fm^
+||md.tappedin.fm^
 ||tcp.fm^
 ||mi.tkw.fm^
 ||e.fo^
 ||mastodon.fo^
 ||sigin.fo^
+||misskey.lazyhoge.foo^
 ||morbier.foo^
 ||bolha.forum^
 ||poweruser.forum^
-||revolu.forum^
 ||rollenspiel.forum^
 ||selfhosted.forum^
 ||soccer.forum^
-||comms.gsd.foundation^
 ||joj.foundation^
 ||nitter.mie.foundation^
 ||redlib.mie.foundation^
@@ -3147,6 +3137,7 @@
 ||arc-a-7-cordes.fr^
 ||attreno.fr^
 ||bagarrosphere.fr^
+||mastodon.blankdevaux.fr^
 ||bliry.fr^
 ||actu.blois.fr^
 ||blog.byl.fr^
@@ -3204,7 +3195,6 @@
 ||mastodon.hosnet.fr^
 ||videos-passages.huma-num.fr^
 ||social.humanite.fr^
-||video.imtexed.fr^
 ||indymotion.fr^
 ||francetube.infojournal.fr^
 ||video.infojournal.fr^
@@ -3219,10 +3209,10 @@
 ||tube.koweb.fr^
 ||peertube.laas.fr^
 ||lemmy.labfox.fr^
-||mastodon.labhouse.fr^
 ||nitter.lacontrevoie.fr^
 ||videos.lacontrevoie.fr^
 ||lejournaldesbriques.fr^
+||videos.leslionsfloorball.fr^
 ||mastodon.libreon.fr^
 ||libretic.fr^
 ||mastodon.logilab.fr^
@@ -3247,11 +3237,12 @@
 ||mastodon.mim-libre.fr^
 ||social.mobile-adenum.fr^
 ||video.mobile-adenum.fr^
-||video.mshparisnord.fr^
 ||mstdn.fr^
 ||n00b.fr^
 ||naopix.fr^
 ||pixelfed.ndmissions.fr^
+||pix.netfreaks.fr^
+||pf.nicolastissot.fr^
 ||nileane.fr^
 ||m.nintendojo.fr^
 ||mstdn.nrkn.fr^
@@ -3259,7 +3250,6 @@
 ||astrotube.obspm.fr^
 ||astrotube-ufe.obspm.fr^
 ||mastodon.obspm.fr^
-||syrteplay.obspm.fr^
 ||peertube.openstreetmap.fr^
 ||social.ouest-france.fr^
 ||video.passageenseine.fr^
@@ -3302,11 +3292,9 @@
 ||videotheque.uness.fr^
 ||varwest.fr^
 ||pad.venzano.fr^
-||tube.villejuif.fr^
 ||vulgarisation-informatique.fr^
 ||calckey.warrows.fr^
 ||peertube.we-keys.fr^
-||video.barcelo.ynh.fr^
 ||pix.darfweb.ynh.fr^
 ||writefreely.shultz.ynh.fr^
 ||bouquins.zbeul.fr^
@@ -3325,6 +3313,7 @@
 ||puz.fun^
 ||wug.fun^
 ||teddit.xbdm.fun^
+||lemmy.arch.fyi^
 ||catsocial.fyi^
 ||ffa.fyi^
 ||pixelfed.gostop.fyi^
@@ -3335,7 +3324,6 @@
 ||im.stella.fyi^
 ||lemmy.transrights.fyi^
 ||lemmy.usuck.fyi^
-||r.walkx.fyi^
 ||animalesenfu.ga^
 ||amarinha.gal^
 ||foros.fediverso.gal^
@@ -3400,6 +3388,7 @@
 ||nyanya.gay^
 ||tentacles.gay^
 ||thetransagenda.gay^
+||xenia.gay^
 ||yip.gay^
 ||toot.ale.gd^
 ||dis.gd^
@@ -3439,7 +3428,6 @@
 ||fedi.tilde.green^
 ||homeless.group^
 ||mstdn.isometry.group^
-||orvella.vir.group^
 ||social.vir.group^
 ||woodworking.group^
 ||woof.group^
@@ -3471,6 +3459,7 @@
 ||is.horse^
 ||jorts.horse^
 ||lighttheunicorn.horse^
+||fedi.pregnant.horse^
 ||silence.horse^
 ||slevin.horse^
 ||thicc.horse^
@@ -3478,7 +3467,6 @@
 ||worm.horse^
 ||dimension.host^
 ||fashionsocial.host^
-||mastodon.indie.host^
 ||blog.jink.host^
 ||journa.host^
 ||masto.host^
@@ -3496,7 +3484,6 @@
 ||vtuber.house^
 ||tube.foi.hr^
 ||nitter.dcs0.hu^
-||tube.dcs0.hu^
 ||facebook.hu^
 ||fika.grin.hu^
 ||mastodon.grin.hu^
@@ -3507,7 +3494,7 @@
 ||mastodon.magex.hu^
 ||pinterest.hu^
 ||social.wiredancer.hu^
-||tube.ynm.hu^
+||mastodon.xorp.hu^
 ||b612.icu^
 ||blooming-land.icu^
 ||lm.boing.icu^
@@ -3565,6 +3552,7 @@
 ||news.piaf.im^
 ||tooot.im^
 ||pl.ugh.im^
+||vsc.im^
 ||media.zat.im^
 ||zmi.im^
 ||rl.blitzw.in^
@@ -3622,7 +3610,7 @@
 ||hifacebook.info^
 ||hupel.info^
 ||msk.i-red.info^
-||mstdn.kemono-friends.info^
+||msk.ilnk.info^
 ||sns.kianting.info^
 ||mastodon.kronk.info^
 ||lalomartins.info^
@@ -3634,6 +3622,7 @@
 ||social.makerforums.info^
 ||animal-crossing.mastportal.info^
 ||pokemon.mastportal.info^
+||mastodon.maurovanetti.info^
 ||mastodon.merkel.info^
 ||miwkey.miwpayou0808.info^
 ||mi.nanako-net.info^
@@ -3669,7 +3658,6 @@
 ||sleep.etoile.ink^
 ||fandom.ink^
 ||masto.ink^
-||moggies.ink^
 ||mstd.ink^
 ||read.post-self.ink^
 ||mk.shiro.ink^
@@ -3703,11 +3691,11 @@
 ||lemmy.canthonyscott.io^
 ||mi.cbrx.io^
 ||ohtrmi.cbrx.io^
-||videos.cloudron.io^
 ||lemmy.cringecollective.io^
 ||social.cringecollective.io^
 ||daedal.io^
 ||lemmy.nx.dedyn.io^
+||lemmy.electricmonk.io^
 ||mastodon.experienceadvisors.io^
 ||fbidb.io^
 ||com3065-a26.fedihost.io^
@@ -3726,7 +3714,6 @@
 ||mastodon.linuxserver.io^
 ||m6n.io^
 ||lemmy.mair.io^
-||watch.makearmy.io^
 ||mastodon.makerforce.io^
 ||maly.io^
 ||lemmy.maquis196.io^
@@ -3771,8 +3758,6 @@
 ||blog.entropie.is^
 ||tube.flokinet.is^
 ||lm.inu.is^
-||snoo.ioens.is^
-||redlib.linuxenby.is^
 ||pixelis.luisa.is^
 ||media.nsh.is^
 ||social.oc.is^
@@ -3792,10 +3777,10 @@
 ||video.cnr.it^
 ||mastodon.devnet-local.it^
 ||hubzilla.diaspo.it^
-||lemmy.dodges.it^
 ||pixelfed.dodges.it^
 ||fido.ebash.it^
 ||openmedia.edunova.it^
+||social.eucloud.it^
 ||feddit.it^
 ||social.gl-como.it^
 ||lemmy.grys.it^
@@ -3860,7 +3845,6 @@
 ||misskey.greent.jp^
 ||mstdn.gunma.jp^
 ||misskey.haun.jp^
-||mstdn.hokkaido.jp^
 ||chaosphere.hostdon.jp^
 ||mstdn.hostdon.jp^
 ||mstdn.hyogo.jp^
@@ -3885,7 +3869,6 @@
 ||livers.jp^
 ||a.lufimianet.jp^
 ||mastodon.maho-do.jp^
-||estrella.misskey.masato.jp^
 ||mascodon.jp^
 ||minohdon.jp^
 ||mstdn.jp^
@@ -3903,7 +3886,6 @@
 ||childcare.hostdon.ne.jp^
 ||elevenjpnxi.hostdon.ne.jp^
 ||orc.forest.hostdon.ne.jp^
-||hiryu-yakiniku.hostdon.ne.jp^
 ||menzuesute.hostdon.ne.jp^
 ||narikiri.hostdon.ne.jp^
 ||ps-sw145sd.hostdon.ne.jp^
@@ -3932,7 +3914,6 @@
 ||stodon.saitama.jp^
 ||mastodon.seginus.jp^
 ||mi1.sha0.jp^
-||misskey.sigma-project.jp^
 ||mk.skima.jp^
 ||snowdon.jp^
 ||mastodon.snthtns.jp^
@@ -3998,7 +3979,6 @@
 ||ysd3chi.xsns.jp^
 ||yuuk1.jp^
 ||loquendotv.zsh.jp^
-||moecloud.us.kg^
 ||pleroma.oleg.kim^
 ||mastodon.kitchen^
 ||sci.kiwi^
@@ -4018,6 +3998,7 @@
 ||ff.rainy.kr^
 ||twingyeo.kr^
 ||dreamcatchers.whippy.kr^
+||wolfpaw.kr^
 ||m.bus.la^
 ||griff.la^
 ||mastodon.la^
@@ -4059,7 +4040,6 @@
 ||asso.lgbt^
 ||fluff.avery.lgbt^
 ||bark.lgbt^
-||rl.citw.lgbt^
 ||frogs.lgbt^
 ||gamedev.lgbt^
 ||greifswald.lgbt^
@@ -4092,6 +4072,7 @@
 ||autistics.life^
 ||blackqueer.life^
 ||social.crabs.life^
+||mastodon.jisaba.life^
 ||jubi.life^
 ||krefeld.life^
 ||misskey.life^
@@ -4121,6 +4102,7 @@
 ||nekocwd.link^
 ||m.pcgt.link^
 ||sk.petalgarden.link^
+||m.ryugu.link^
 ||speacqua.link^
 ||talos.link^
 ||vk.link^
@@ -4150,7 +4132,6 @@
 ||pull-hls-w16-va01.tiktokcdn.com.localdomain^
 ||log16-applog-useast5.us.tiktokv.com.localdomain^
 ||social.bkd.lol^
-||redlib.bunk.lol^
 ||masto.cazzo.lol^
 ||cyberpunk.lol^
 ||darkestalleygang.lol^
@@ -4170,7 +4151,6 @@
 ||nyan.lol^
 ||ngl.ergastylia.omg.lol^
 ||pfft.lol^
-||reddit.lol^
 ||skvip.lol^
 ||social.lol^
 ||social.szp.lol^
@@ -4242,17 +4222,13 @@
 ||allav.me^
 ||avone.me^
 ||b612.me^
-||redlib.baczek.me^
 ||baram.me^
 ||bluenoser.me^
 ||bookwyr.me^
 ||misskey.bootjp.me^
 ||brotkru.me^
 ||toot.brsu.me^
-||libreddit.bus-hit.me^
-||teddit.bus-hit.me^
 ||bluefin.catcri.me^
-||catlogic.me^
 ||chunkers.me^
 ||cltverse.me^
 ||compbio.me^
@@ -4290,13 +4266,11 @@
 ||m.jinwei.me^
 ||misskey.joji-ani.me^
 ||misskey.kasu.me^
-||cab.kemomi.me^
 ||mstdn.fedi.kirigiri.me^
 ||klik.me^
 ||mi.kochudaho.me^
 ||md.korako.me^
 ||pf.korako.me^
-||letschatnow.me^
 ||lightparty.me^
 ||line.me^
 ||lsbt.me^
@@ -4317,6 +4291,7 @@
 ||mastodon.my-ant.myds.me^
 ||mzn-potatochips.me^
 ||blog.nanoshinono.me^
+||loop.neok.me^
 ||neurodifferent.me^
 ||nfld.me^
 ||blog.bastii.nohost.me^
@@ -4358,6 +4333,7 @@
 ||seaswallow.me^
 ||lemmy.secnd.me^
 ||lem.serkozh.me^
+||shadowrealm.me^
 ||shevtsov.me^
 ||sharkey.skydevs.me^
 ||sociala.me^
@@ -4376,11 +4352,9 @@
 ||trepa.me^
 ||trumbeta.me^
 ||masto.tstoll.me^
-||tsukihi.me^
 ||masto.twib.me^
 ||mstdn.twst.me^
 ||vk.me^
-||test.vspo.me^
 ||mastodon.vtip.me^
 ||wa.me^
 ||wellduck.me^
@@ -4461,12 +4435,14 @@
 ||dollars.koromo.moe^
 ||key.kubiwa.moe^
 ||kuu.moe^
+||lemmy.kya.moe^
 ||nya.lemonade.moe^
 ||maidfuku.moe^
 ||makka.moe^
 ||mastodon.mauve.moe^
 ||social.metadata.moe^
 ||meow.miabaka.moe^
+||milu.moe^
 ||miniwa.moe^
 ||misskey.moe^
 ||moe.mitchi.moe^
@@ -4477,7 +4453,6 @@
 ||s.mysw.moe^
 ||nijimiss.moe^
 ||nyanpuppu.moe^
-||player.ojamajo.moe^
 ||paella.moe^
 ||pao.moe^
 ||mk.pibo.moe^
@@ -4500,7 +4475,6 @@
 ||snug.moe^
 ||solarpunk.moe^
 ||stelpolva.moe^
-||m.telecom.moe^
 ||peertube.touhoppai.moe^
 ||social.vgiamp.moe^
 ||wowcool.moe^
@@ -4550,6 +4524,7 @@
 ||plwrtp.moonquake.name^
 ||nixie.name^
 ||qua.name^
+||mastodon.thewarrens.name^
 ||social.wohlfarth.name^
 ||s.zholnay.name^
 ||0x15lab.net^
@@ -4642,10 +4617,12 @@
 ||mastodon.arabipro.net^
 ||masto.archous.net^
 ||social.arnaus.net^
+||pire.artisanlogiciel.net^
 ||mi.ashimitsu.net^
 ||askfacebook.net^
 ||mastodon.atikoro.net^
 ||peertube.aukfood.net^
+||mstdn.authapex.net^
 ||xxx.azyobuzi.net^
 ||xxx-stg.azyobuzi.net^
 ||assets-cologne.b-cdn.net^
@@ -4672,7 +4649,9 @@
 ||mk2.beretsky.net^
 ||bgempire.net^
 ||lemmy.billiam.net^
+||tube.blackneon.net^
 ||blackshuck.net^
+||comunidad.blasterradio.net^
 ||mi.blindalley.net^
 ||blindgaming.net^
 ||bluearchitough.net^
@@ -4729,12 +4708,11 @@
 ||write.croustifed.net^
 ||lemmy.cryonex.net^
 ||tv.cuates.net^
+||masto.cubicchaos.net^
 ||cubnuuy.net^
-||cummunists.net^
 ||lemmy.curiana.net^
 ||l.cypherworld.net^
 ||m.d3bu.net^
-||sharkey.daddelwerk.net^
 ||social.dairydemon.net^
 ||darkwitch.net^
 ||video.davduf.net^
@@ -4747,10 +4725,12 @@
 ||social.del-c.net^
 ||social.deltayeet.net^
 ||masto.destructatron.net^
+||mastodon.devinecreations.net^
 ||mstdn.di-do.net^
 ||social.diachron.net^
 ||video.diachron.net^
 ||discordapp.net^
+||disobey.net^
 ||blog.djiko.net^
 ||videos.domainepublic.net^
 ||dotfacebook.net^
@@ -4868,7 +4848,6 @@
 ||fishki.net^
 ||beep.flawbee.net^
 ||o.floccus.net^
-||flooftube.net^
 ||social.fohte.net^
 ||tiktok.com.c.footprint.net^
 ||tiktok.com.c.secure.footprint.net^
@@ -4921,11 +4900,9 @@
 ||mi.hk-shuttle.net^
 ||mastodon.hnaportal.net^
 ||mi.hobymour.net^
-||mstdn.hokkaidosm.net^
 ||mastodon.hopbox.net^
 ||l.hostux.net^
 ||lemmy.hostux.net^
-||teddit.hostux.net^
 ||houshindai.net^
 ||hubns.net^
 ||hunterlife.net^
@@ -4941,7 +4918,6 @@
 ||impreg.net^
 ||terra.incognita.net^
 ||mastodon.incognitus.net^
-||redlib.incogniweb.net^
 ||blog.information-superhighway.net^
 ||instafops.net^
 ||instagram-press.net^
@@ -4949,10 +4925,10 @@
 ||instagramtakipcisatinal.net^
 ||instaplayer.net^
 ||inuh.net^
+||home.irumina.net^
 ||iwatedon.net^
 ||janogdon.net^
 ||mastodon.jeckyll.net^
-||tube.jeena.net^
 ||lemmy.jelliefrontier.net^
 ||social.jelliefrontier.net^
 ||social.jesuislibre.net^
@@ -4978,6 +4954,7 @@
 ||misskey.kknt.net^
 ||hub.kliklak.net^
 ||knse.net^
+||kodow.net^
 ||kokagenotes.net^
 ||kopitalk.net^
 ||kotikoff.net^
@@ -4988,7 +4965,6 @@
 ||redlib.kuuro.net^
 ||pleroma.kwe-private.net^
 ||e21.kyent.net^
-||kyspace.net^
 ||l-0005.l-dc-msedge.net^
 ||l-0005.l-msedge.net^
 ||l-0015.l-msedge.net^
@@ -5058,6 +5034,7 @@
 ||mi.mushus.net^
 ||radio.mutebot.net^
 ||books.mxhdr.net^
+||gts.mxhdr.net^
 ||pxl.mxhdr.net^
 ||my0.net^
 ||mk.mzww.net^
@@ -5069,10 +5046,12 @@
 ||misskey.nekosake.net^
 ||mastodon.neometropolis.net^
 ||nerd.net^
+||nerdica.net^
 ||shork.nerdmusic.net^
 ||mastodon.nether.net^
 ||mastodon.nicochristmann.net^
 ||misskey.nicovrc.net^
+||lemmy.nikore.net^
 ||nitter.net^
 ||nonexiste.net^
 ||nitter.noodlemaps.net^
@@ -5107,6 +5086,7 @@
 ||sac-h-ct-m-fbx.fbsbx.com.online-metrix.net^
 ||opencoaster.net^
 ||links.openriver.net^
+||mastodon.openriver.net^
 ||video.openriver.net^
 ||pixel.orgdup.net^
 ||fish.otagao.net^
@@ -5229,6 +5209,7 @@
 ||mstdn.strafpla.net^
 ||misskey6.subaseka.net^
 ||mi.suiteru-space.net^
+||sulejmani.net^
 ||mi.sunset0916.net^
 ||superneko.net^
 ||videos.supertuxkart.net^
@@ -5237,7 +5218,6 @@
 ||tube.systerserver.net^
 ||tacobelllabs.net^
 ||mi.takaion.net^
-||takusuki.net^
 ||mstdn.takuya-a.net^
 ||toots.tangoit.net^
 ||misskey.tarohouse.net^
@@ -5249,6 +5229,7 @@
 ||techfieldday.net^
 ||teddit.net^
 ||mastodon.tejat.net^
+||telefant.net^
 ||video.telemillevaches.net^
 ||mastodon.tetaneutral.net^
 ||tfbnw.net^
@@ -5258,7 +5239,6 @@
 ||s.thenautilus.net^
 ||tube.theplattform.net^
 ||mastodon.theqonline.net^
-||mk.therwi.net^
 ||social.thetaits.net^
 ||threads.net^
 ||yuzzzkey.tiekayo.net^
@@ -5266,7 +5246,6 @@
 ||misskey.tiff-38.net^
 ||tiksi.net^
 ||tiktokcdn-eu.net^
-||teddit.tinfoil-hat.net^
 ||toasskey.net^
 ||misskey.tobitti.net^
 ||m.toutiaocdn.net^
@@ -5289,6 +5268,7 @@
 ||lab.under-cherrytree.net^
 ||uninformation.net^
 ||wf.unixcat.net^
+||usuarix.net^
 ||utaskey.net^
 ||uwyn.net^
 ||varishangout.net^
@@ -5312,6 +5292,7 @@
 ||social.walnutquacks.net^
 ||warpday.net^
 ||web-instagram.net^
+||peertube.weidensees.net^
 ||welldn.net^
 ||peertube.wesensstern.net^
 ||whatsapp.net^
@@ -5330,6 +5311,7 @@
 ||apub.xn--w8jhy7fte.net^
 ||mastodon.xolus.net^
 ||md.xps2.net^
+||misskey.xstal.net^
 ||xuha.net^
 ||lemmy.xurxia.net^
 ||yakyudon.net^
@@ -5367,11 +5349,11 @@
 ||t.sneed.network^
 ||sociale.network^
 ||mstdn.starnix.network^
-||pl.starnix.network^
 ||stellaria.network^
 ||social.themoto.network^
 ||ttrpg.network^
 ||tuebingen.network^
+||ukrainian.network^
 ||venner.network^
 ||weatherishappening.network^
 ||zug.network^
@@ -5401,6 +5383,7 @@
 ||r.nf^
 ||social.citad.org.ng^
 ||games.ngo^
+||pixels.brunner.ninja^
 ||blog.kahvi.ninja^
 ||ostatni.ninja^
 ||teddit.rawbit.ninja^
@@ -5454,6 +5437,7 @@
 ||pinterest.nl^
 ||publicvideo.nl^
 ||peer.pvddhhnk.nl^
+||video.rijnijssel.nl^
 ||blog.ronnylam.nl^
 ||social.sargasso.nl^
 ||sha1.nl^
@@ -5472,7 +5456,6 @@
 ||vitaulium.nl^
 ||video.wakkeren.nl^
 ||social.woefdram.nl^
-||mastodon.woosting.nl^
 ||tube.xrtv.nl^
 ||teddit.zaggy.nl^
 ||zegheteens.nl^
@@ -5493,7 +5476,6 @@
 ||peertube.ra.no^
 ||snabelen.no^
 ||tutoteket.no^
-||midcentury.now^
 ||twitter.now^
 ||social.laaw.nrw^
 ||tube.lab.nrw^
@@ -5534,7 +5516,6 @@
 ||pixelfed.nz^
 ||mastodon.schle.nz^
 ||social.ursa.nz^
-||social.c0d3.observer^
 ||fediverse.observer^
 ||geostationary.orbiting.observer^
 ||discuss.voxpop.observer^
@@ -5555,7 +5536,6 @@
 ||mi.kyanos.one^
 ||larkspur.one^
 ||social.librem.one^
-||miki.live4you.one^
 ||madost.one^
 ||marctodon.marci.one^
 ||masost.one^
@@ -5577,6 +5557,7 @@
 ||saronno.one^
 ||senigallia.one^
 ||lemmy.shir.one^
+||talk.stayas.one^
 ||tkz.one^
 ||uneune.one^
 ||mkultra.x27.one^
@@ -5595,7 +5576,6 @@
 ||bostonmusic.online^
 ||celestialscribe.online^
 ||hydaelyn.coerthansnowstorm.online^
-||crazylab.online^
 ||crazypeople.online^
 ||cville.online^
 ||nitter.darlopvil-hub.online^
@@ -5619,7 +5599,6 @@
 ||indigenousgulf.online^
 ||mastodon.is-hardly.online^
 ||mastodon.j-makoto.online^
-||lemmy.killtime.online^
 ||laterracita.online^
 ||lemmit.online^
 ||linuxrocks.online^
@@ -5642,7 +5621,6 @@
 ||mastodon.ozioso.online^
 ||patriot.online^
 ||social.pearqueendom.online^
-||lr.quitaxd.online^
 ||radbloxia.online^
 ||retrochat.online^
 ||rpvortex.online^
@@ -5656,6 +5634,7 @@
 ||submarin.online^
 ||twincities.online^
 ||tv.volktech.online^
+||vrnd.online^
 ||social.yu-ling.online^
 ||lemmy.grey.ooo^
 ||hal9.ooo^
@@ -5772,13 +5751,11 @@
 ||fediverse.distantfuture.org^
 ||social.doomtrain.org^
 ||masto.dopiaza.org^
-||alicia.dpdns.org^
 ||draftjs.org^
 ||dragonchat.org^
 ||duuckzz.duckdns.org^
 ||forestson.duckdns.org^
 ||funkwhale.duckdns.org^
-||video.genky.duckdns.org^
 ||pixelfed.noobatron.duckdns.org^
 ||lemmy.scotchandsawdust.duckdns.org^
 ||sekai-biyori.duckdns.org^
@@ -5880,6 +5857,7 @@
 ||mastodon.girino.org^
 ||videos.globenet.org^
 ||mastodon.gnomos.org^
+||social.gnuweeb.org^
 ||tv.gravitons.org^
 ||video.gresille.org^
 ||community.growregen.org^
@@ -5933,6 +5911,7 @@
 ||h.kokuda.org^
 ||kompektiva.org^
 ||toot.kotocoop.org^
+||krabb.org^
 ||masto.krashboyz.org^
 ||media.krashboyz.org^
 ||pic.krashboyz.org^
@@ -5951,6 +5930,7 @@
 ||friends.librescrum.org^
 ||videos.librescrum.org^
 ||libroj.org^
+||linuxexpert.org^
 ||lab.liteyuki.org^
 ||lnrs.org^
 ||writefreely.lokean.org^
@@ -5958,13 +5938,13 @@
 ||obradoirodaresonancia.lostrego.org^
 ||video.lowtechlab.org^
 ||luzeed.org^
+||video.macver.org^
 ||malison.org^
 ||social.maschinendeck.org^
 ||mastocomm.org^
 ||mastodon-swiss.org^
 ||mastodon.matrix.org^
 ||fed.mavzer.org^
-||sosyal.mavzer.org^
 ||esquite.mazorca.org^
 ||mcrouter.org^
 ||mastodon.mediafaro.org^
@@ -5978,6 +5958,7 @@
 ||mendeddrum.org^
 ||videos.mgnosv.org^
 ||blog.michaeldileo.org^
+||lemmy.michaelsasser.org^
 ||milpamerica.org^
 ||videos.miolo.org^
 ||misp-community.org^
@@ -6148,10 +6129,8 @@
 ||toplap.org^
 ||nuku.trabun.org^
 ||trashbrain.org^
-||blog.troch.org^
 ||lm.tros.org^
 ||vid.ttwsyfree.org^
-||tubedu.org^
 ||tubefree.org^
 ||tuohy.org^
 ||tutter.org^
@@ -6167,7 +6146,6 @@
 ||utsukta.org^
 ||m.v-mem.org^
 ||vargar.org^
-||veedeo.org^
 ||social.vocedemos.org^
 ||vss365mast.org^
 ||tube.waag.org^
@@ -6178,18 +6156,17 @@
 ||blog.wellgedacht.org^
 ||wikify.org^
 ||video.windfluechter.org^
-||social.wisepoint.org^
 ||wistodon.org^
-||redlib.xn--hackerhhle-kcb.org^
 ||mstdn.y-zu.org^
 ||misskey.y2e.org^
 ||yiny.org^
 ||mastodon.yshi.org^
 ||social.zentonic.org^
+||zknt.org^
 ||zombienet.org^
 ||mk.peg.osaka^
 ||key.dokodare.ovh^
-||lemmy.fedi.ovh^
+||mastodon.expect.ovh^
 ||lez.ovh^
 ||social.nerdnet.ovh^
 ||masto.neuille.ovh^
@@ -6199,7 +6176,6 @@
 ||atsuchan.page^
 ||c64.page^
 ||cerulean.page^
-||lemmy.freewilltiger.page^
 ||mastodon.hurley.page^
 ||mastoxiv.page^
 ||misskey.polyhymnia.page^
@@ -6225,7 +6201,6 @@
 ||mstdn.party^
 ||hub.mtf.party^
 ||mskey.nekomimi.party^
-||redlib.nezumi.party^
 ||peertube.party^
 ||poky.party^
 ||puntarella.party^
@@ -6244,7 +6219,6 @@
 ||evy.pet^
 ||lea.pet^
 ||sk.meowing.pet^
-||social-staging.thea.pet^
 ||peertube.lyclpg.itereva.pf^
 ||hom.ph^
 ||hol.ogra.ph^
@@ -6310,10 +6284,12 @@
 ||pixelfed.pl^
 ||tech.pr0n.pl^
 ||ravefmpoland.pl^
+||social.teb.sex.pl^
 ||types.pl^
 ||writefreely.pl^
 ||aoharu.place^
 ||awkward.place^
+||clip.place^
 ||fedi.eepycats.place^
 ||mastodon.gamedev.place^
 ||infosec.place^
@@ -6325,6 +6301,7 @@
 ||union.place^
 ||social.security.plumbing^
 ||estrogen.plus^
+||hivemind.plus^
 ||mstdn.plus^
 ||pxlfd.plus^
 ||lemmy.963.pm^
@@ -6337,7 +6314,9 @@
 ||misskey.edel-ornstein.pro^
 ||watchdog.energized.pro^
 ||freedomtv.pro^
+||henryland.hexplr.pro^
 ||micro.lifeblog.pro^
+||ligma.pro^
 ||orcacruises.pro^
 ||peertube.semweb.pro^
 ||mi.tsubasa.pro^
@@ -6379,14 +6358,13 @@
 ||amble.quest^
 ||lemmy.beagle.quest^
 ||milkiyatelier.quest^
-||redlib.nirn.quest^
 ||fedi.pathsecho.quest^
 ||vid.pathsecho.quest^
 ||hollow.raccoon.quest^
 ||tube.raccoon.quest^
 ||vex.quest^
+||endurance.racing^
 ||mastd.racing^
-||teddit.nautolan.racing^
 ||puppykitty.racing^
 ||lemmy.radio^
 ||mastodon.radio^
@@ -6395,14 +6373,12 @@
 ||peertube3.cpy.re^
 ||pixel.desord.re^
 ||donotsta.re^
-||pl.eragon.re^
 ||tube.fede.re^
 ||snoo.habedieeh.re^
 ||mastodon.hach.re^
 ||happytobehe.re^
 ||lemmy.imagisphe.re^
 ||mastodon.imagisphe.re^
-||redlib.kittywi.re^
 ||mastodon.re^
 ||social.nah.re^
 ||palewi.re^
@@ -6486,10 +6462,9 @@
 ||anekdot.ru^
 ||fed.bashinform.ru^
 ||tiktok.cdnvideo.ru^
-||dedinit.ru^
-||lemmy.drath.ru^
 ||dtf.ru^
 ||dzen.ru^
+||dzeninfra.ru^
 ||misskey.ellidaf.ru^
 ||end0.ru^
 ||entropysource.ru^
@@ -6497,7 +6472,6 @@
 ||video.ggalenko.ru^
 ||imgsmail.ru^
 ||insideok.ru^
-||kamtube.ru^
 ||kommuverse.ru^
 ||kub-rus.ru^
 ||sp.kub2091.ru^
@@ -6509,7 +6483,6 @@
 ||mirtesen.ru^
 ||mirtube.ru^
 ||mt.ru^
-||mastodon.nashitut.ru^
 ||ok.ru^
 ||okcdn.ru^
 ||oktech.ru^
@@ -6524,7 +6497,6 @@
 ||planetaoz.ru^
 ||mst.ramsdr.ru^
 ||rossgram.ru^
-||fedi.rubikoid.ru^
 ||lemmy.salutok.ru^
 ||mast.shbbl.ru^
 ||x.mxteam.spb.ru^
@@ -6537,6 +6509,7 @@
 ||wibes.ru^
 ||woman.ru^
 ||mastodon.xsxx.ru^
+||zen.yandex.ru^
 ||peertube.zveronline.ru^
 ||transparent.ruhr^
 ||allships.run^
@@ -6572,7 +6545,7 @@
 ||peertube.eqver.se^
 ||social.eqver.se^
 ||facebook.se^
-||mastodon.flyingmou.se^
+||flyingmou.se^
 ||video.folkdata.se^
 ||imperialba.se^
 ||kushaldas.se^
@@ -6603,7 +6576,6 @@
 ||epicboobs.sex^
 ||send.sex^
 ||mastodon.sg^
-||social.bnk.sh^
 ||social.catboy.sh^
 ||r.darklab.sh^
 ||dev-null.sh^
@@ -6615,7 +6587,6 @@
 ||misskey.kyu.sh^
 ||linuxlab.sh^
 ||lor.sh^
-||redlib.mask.sh^
 ||parenti.sh^
 ||fedi.rrr.sh^
 ||reddit.simo.sh^
@@ -6635,6 +6606,7 @@
 ||lajna.si^
 ||video.na-prostem.si^
 ||reddit.owo.si^
+||pixelfed.si^
 ||prt.si^
 ||toot.si^
 ||toot.tux.si^
@@ -6656,7 +6628,6 @@
 ||mastodon.louisematic.site^
 ||mi.mashiro.site^
 ||social.mastodon.site^
-||redlib.minihoot.site^
 ||missiletest.site^
 ||mstdn-jp.site^
 ||misskey.neka.site^
@@ -6730,6 +6701,7 @@
 ||aschaffenburg.social^
 ||akkoma.ascyltos.social^
 ||asozialesnetzwerk.social^
+||asstodon.social^
 ||astrian.social^
 ||astronomy.social^
 ||async.social^
@@ -6762,6 +6734,7 @@
 ||beatles.social^
 ||belastodon.social^
 ||belgae.social^
+||bemrose.social^
 ||bergamot.social^
 ||mastodon.bergen.social^
 ||berlin.social^
@@ -6769,7 +6742,6 @@
 ||bertshouse.social^
 ||bewegung.social^
 ||beyondgender.social^
-||bien-etre.social^
 ||bigrat.social^
 ||bihar.social^
 ||bildung.social^
@@ -6830,7 +6802,7 @@
 ||chablis.social^
 ||changelog.social^
 ||chaos.social^
-||pixelfeed.chaos-gp.social^
+||chaos-gp.social^
 ||chaosfurs.social^
 ||chroma.social^
 ||churchofjesuschrist.social^
@@ -6888,7 +6860,6 @@
 ||darmstadt.social^
 ||datasci.social^
 ||datavis.social^
-||dea42.social^
 ||peertube.debian.social^
 ||pixelfed.debian.social^
 ||pleroma.debian.social^
@@ -6937,7 +6908,6 @@
 ||ebooks.social^
 ||echoingdusk.social^
 ||ecoevo.social^
-||ecologie.social^
 ||econgood.social^
 ||edi.social^
 ||edmontonian.social^
@@ -6958,6 +6928,7 @@
 ||equestrian.social^
 ||escritura.social^
 ||esq.social^
+||esslingen.social^
 ||est.social^
 ||etalenta.social^
 ||eupolicy.social^
@@ -7016,6 +6987,7 @@
 ||freiburg.social^
 ||freiewaehler.social^
 ||freifunk.social^
+||friendhyve.social^
 ||friendsofdesoto.social^
 ||front-end.social^
 ||fsmi.social^
@@ -7141,13 +7113,13 @@
 ||ipv6.social^
 ||ischool.social^
 ||ist.social^
-||iu.social^
 ||jbo.social^
 ||jena.social^
 ||jit.social^
 ||joomla.social^
 ||jornalismo.social^
 ||josa.social^
+||justabit.social^
 ||k8s.social^
 ||kafeneio.social^
 ||kaji.social^
@@ -7282,6 +7254,7 @@
 ||nahetown.social^
 ||lemmy.nathalie.social^
 ||naturschutz.social^
+||navi.social^
 ||neander.social^
 ||nekos.social^
 ||nekton.social^
@@ -7328,7 +7301,6 @@
 ||nycr.social^
 ||oak.social^
 ||obeya.social^
-||oceanplayground.social^
 ||ocw.social^
 ||odenwald.social^
 ||ohai.social^
@@ -7452,7 +7424,6 @@
 ||ricard.social^
 ||risonchu.social^
 ||rls.social^
-||roanoke.social^
 ||rocha.social^
 ||rollenspiel.social^
 ||rosti.social^
@@ -7461,7 +7432,6 @@
 ||ruby.social^
 ||ruhr.social^
 ||ruhrpott.social^
-||ruz.social^
 ||sachsen-medien.social^
 ||sackheads.social^
 ||sakurajima.social^
@@ -7479,6 +7449,7 @@
 ||tube.schule.social^
 ||schuppentier.social^
 ||schwarm.social^
+||lemmy.science.social^
 ||sciences.social^
 ||scipost.social^
 ||screencastsonline.social^
@@ -7490,6 +7461,7 @@
 ||seeedstudio.social^
 ||segeln.social^
 ||sekai.social^
+||selm.social^
 ||semaphor.social^
 ||semtex.social^
 ||seocommunity.social^
@@ -7583,7 +7555,6 @@
 ||texasobserver.social^
 ||theapex.social^
 ||theatl.social^
-||theborg.social^
 ||thebristolcable.social^
 ||thecanadian.social^
 ||thecave.social^
@@ -7605,6 +7576,7 @@
 ||tokonatsu.social^
 ||tokoyo.social^
 ||toon.social^
+||tooter.social^
 ||toots.social^
 ||topspicy.social^
 ||transfem.social^
@@ -7656,6 +7628,7 @@
 ||varese.social^
 ||varis.social^
 ||veganism.social^
+||vellap.social^
 ||verbraucherzentrale.social^
 ||vhs.social^
 ||virup.social^
@@ -7681,6 +7654,7 @@
 ||whitesmokebbq.social^
 ||wiesbaden.social^
 ||wikimedia.social^
+||wired.social^
 ||wireless-iot.social^
 ||wirksamen.social^
 ||wisskomm.social^
@@ -7706,6 +7680,7 @@
 ||zebras.social^
 ||zechub.social^
 ||sk.zehnvorne.social^
+||social.blind.software^
 ||mastodon.pub.solar^
 ||airhorn.solutions^
 ||bigbeans.solutions^
@@ -7736,7 +7711,6 @@
 ||x.continuity.space^
 ||social.controlnet.space^
 ||coretalk.space^
-||tube.cosmicflow.space^
 ||crabsin.space^
 ||cress.space^
 ||cuddly.space^
@@ -7778,6 +7752,7 @@
 ||tube.interhacker.space^
 ||interlace.space^
 ||iosdev.space^
+||social.jakob.space^
 ||kaliex.space^
 ||lemmy.keimai.space^
 ||mk.keimai.space^
@@ -7792,6 +7767,7 @@
 ||lgbtqia.space^
 ||my.lono.space^
 ||note.lono.space^
+||lostpod.space^
 ||tv.lumbung.space^
 ||fedi.lynnesbian.space^
 ||pl.m0e.space^
@@ -7801,7 +7777,7 @@
 ||lemmy.mlaga97.space^
 ||moonwater.space^
 ||mosslawn.space^
-||muppetsin.space^
+||myhm.space^
 ||nba.space^
 ||lemmy.neko-in.space^
 ||nitter.space^
@@ -7885,13 +7861,13 @@
 ||dragon.style^
 ||normal.style^
 ||video.383.su^
+||peertube.cif.su^
 ||fabler.su^
 ||mstdn.forfun.su^
 ||fosstodon.su^
 ||kommunity.su^
 ||tube.kx-home.su^
 ||mi.starlamp.su^
-||xn--80aaid7au.su^
 ||nitter.yjb.su^
 ||bloom.surf^
 ||artemisia.systems^
@@ -7908,7 +7884,6 @@
 ||treehouse.systems^
 ||unstable.systems^
 ||mstdn.wopr.systems^
-||social.wopr.systems^
 ||pet.tax^
 ||cn.tc^
 ||butts.team^
@@ -7936,7 +7911,6 @@
 ||m6n.onsen.tech^
 ||peertube.tech^
 ||psychocloud.tech^
-||red.randindustries.tech^
 ||video.retroedge.tech^
 ||poptalk.scrubbles.tech^
 ||skunkhollow.tech^
@@ -7950,7 +7924,6 @@
 ||social.technology^
 ||hamradio.tel^
 ||mice.tel^
-||red.ngn.tf^
 ||write.outer.tf^
 ||pix.trom.tf^
 ||rdt.trom.tf^
@@ -7998,13 +7971,11 @@
 ||stream.litera.tools^
 ||wrong.tools^
 ||0fff.top^
-||200hub.top^
 ||alien.top^
-||social.arisnet.top^
 ||furca.top^
 ||nitter.jinvic.top^
-||jugopiksel.top^
 ||wf.lavatech.top^
+||librefeed.top^
 ||mastodon.top^
 ||m.moec.top^
 ||akkoma.moemoekyun.top^
@@ -8014,7 +7985,6 @@
 ||salmon-skin-roll-official.top^
 ||misskey.ssskkk.top^
 ||v4.tamx.top^
-||rl.zorby.top^
 ||awoo.town^
 ||banjo.town^
 ||bdx.town^
@@ -8062,12 +8032,14 @@
 ||vael.town^
 ||villageidiot.town^
 ||whinge.town^
+||bookwyrm.tr^
 ||mastodon.com.tr^
+||yaktube.yakhub.com.tr^
 ||video.bilecik.edu.tr^
 ||pix.internetiseviyorum.tr^
-||misskey.tr^
 ||shitpost.trade^
 ||lebensraum.slavery.trade^
+||rapeskey.slavery.trade^
 ||anarchy.tube^
 ||aperi.tube^
 ||autonomy.tube^
@@ -8091,13 +8063,13 @@
 ||thecool.tube^
 ||cfnumerique.tv^
 ||tube.chaoszone.tv^
-||exatas.tv^
 ||facebook.tv^
 ||facebookmail.tv^
 ||fediverse.tv^
 ||firesky.tv^
 ||friprogramvarusyndikatet.tv^
 ||mediathek.fs1.tv^
+||comunidad.furor.tv^
 ||garr.tv^
 ||masto.hitorino.tv^
 ||homoplaza.tv^
@@ -8139,7 +8111,6 @@
 ||social.zeroplex.tw^
 ||filmly.co.ua^
 ||lemmit.nyc.what.if.ua^
-||peertube.in.ua^
 ||social.kyiv.dcomm.net.ua^
 ||social.lviv.dcomm.net.ua^
 ||social.rivne.dcomm.net.ua^
@@ -8149,7 +8120,6 @@
 ||m.blasteh.uk^
 ||mastodon.cattail.uk^
 ||social.blogpreston.co.uk^
-||lemmy.dougiepeart.co.uk^
 ||mastodon.douvk.co.uk^
 ||duckduckpigeon.co.uk^
 ||toot.dusepo.co.uk^
@@ -8192,6 +8162,7 @@
 ||social.aa.net.uk^
 ||peertube.nomagic.uk^
 ||toot.oar-online.uk^
+||social.apes.org.uk^
 ||pub.communistparty.org.uk^
 ||mastodon.fancy.org.uk^
 ||sharkey.fancy.org.uk^
@@ -8214,18 +8185,17 @@
 ||pixelfed.uno^
 ||social.thelab.uno^
 ||vivere.uno^
-||misskey.artificial-ryan.us^
 ||blog.avner.us^
 ||social.bau-ha.us^
 ||bitlyfool.us^
 ||bolha.us^
 ||connectop.us^
+||social.dn42.us^
 ||social.ds106.us^
 ||facebook.us^
 ||glammr.us^
 ||mastodon.jacobwhite.us^
 ||jiong.us^
-||vid.kinuseka.us^
 ||lsngl.us^
 ||m29.us^
 ||maestas.us^
@@ -8278,7 +8248,6 @@
 ||peertube.s2s.video^
 ||sfba.video^
 ||snipesearch.video^
-||solarsystem.video^
 ||spectra.video^
 ||streamsource.video^
 ||urbanists.video^
@@ -8298,7 +8267,6 @@
 ||pinterest.vn^
 ||toot.wales^
 ||facebook.wang^
-||faf.watch^
 ||fb.watch^
 ||hardware.watch^
 ||peertube.watch^
@@ -8334,6 +8302,7 @@
 ||futen.work^
 ||heislandmine.work^
 ||ingen.work^
+||forum.jameszeng.work^
 ||kiritan.work^
 ||rda.komintern.work^
 ||mastodon.work^
@@ -8343,7 +8312,6 @@
 ||sns.ourt-ai.work^
 ||pomdon.work^
 ||reax.work^
-||misskey.semikoron.work^
 ||mi.shiromaru.work^
 ||rail.siberia.work^
 ||spacetraveler.work^
@@ -8371,6 +8339,7 @@
 ||chunchun.world^
 ||csidnet.world^
 ||denden.world^
+||ebuds.world^
 ||entomophagy.world^
 ||exitmusic.world^
 ||friendica.world^
@@ -8396,6 +8365,7 @@
 ||pictures.veen.world^
 ||pixelfed.veen.world^
 ||vkl.world^
+||philly.vs-the.world^
 ||wetdry.world^
 ||wikis.world^
 ||l.wyatt.world^
@@ -8408,7 +8378,6 @@
 ||valenciapa.ws^
 ||don.wsoft.ws^
 ||fedii.xn--n3haa.ws^
-||c.wtf^
 ||chai.wtf^
 ||dudelike.wtf^
 ||faf.wtf^
@@ -8422,7 +8391,6 @@
 ||natter.wtf^
 ||lmy.ndu.wtf^
 ||ohbear.wtf^
-||peertube.wtf^
 ||taiwan.wtf^
 ||thecooltable.wtf^
 ||l.tta.wtf^
@@ -8442,13 +8410,13 @@
 ||mky.268119.xyz^
 ||338338.xyz^
 ||mstdn.3naly.xyz^
-||lr.4201337.xyz^
 ||social.520212.xyz^
 ||nitter.altgr.xyz^
 ||anyehua.xyz^
 ||artoot.xyz^
 ||verse.averagedood.xyz^
 ||az-social.xyz^
+||lemmy.b0tt0m.xyz^
 ||bakedbean.xyz^
 ||masto.bimbiribase.xyz^
 ||pixel.bimbiribase.xyz^
@@ -8475,7 +8443,6 @@
 ||failbox.xyz^
 ||ifrit.gaia.ff14-mstdn.xyz^
 ||blog.foxylo.xyz^
-||redlib.frontendfriendly.xyz^
 ||genderheretics.xyz^
 ||india.goonj.xyz^
 ||social.goonj.xyz^
@@ -8490,7 +8457,6 @@
 ||kaoism.xyz^
 ||social.kyaru.xyz^
 ||lemmy.kzkr.xyz^
-||misskey.kzkr.xyz^
 ||odin.lanofthedead.xyz^
 ||mi.lapiskey.xyz^
 ||reddit.leptons.xyz^
@@ -8498,7 +8464,6 @@
 ||writeas.madjo.xyz^
 ||maekongtown.xyz^
 ||mastodon.xyz^
-||mastodooooooon.xyz^
 ||mathstodon.xyz^
 ||meltystars.xyz^
 ||mineskey.xyz^
@@ -8510,7 +8475,6 @@
 ||jawsome.nevy.xyz^
 ||nofan.xyz^
 ||sk.nomaakip.xyz^
-||libreddit.northboot.xyz^
 ||misskey.nrps.xyz^
 ||nyaw.xyz^
 ||pixelfed.omnibeans.xyz^
@@ -8519,7 +8483,6 @@
 ||partyon.xyz^
 ||pkteerium.xyz^
 ||polylux.xyz^
-||hub.princeps-poesis.xyz^
 ||prra.xyz^
 ||pullopen.xyz^
 ||pulpunte-chinpun.xyz^
@@ -8536,8 +8499,6 @@
 ||msk.roppongimfg.xyz^
 ||rufusky.xyz^
 ||micro.rzhi.xyz^
-||blog.sanifair.xyz^
-||redlib.scanash.xyz^
 ||videos.scanlines.xyz^
 ||scicomm.xyz^
 ||seediqbale.xyz^
@@ -8567,6 +8528,7 @@
 ||piefed.wjs018.xyz^
 ||wobbl.xyz^
 ||nitter.xnand.xyz^
+||c65.yumeka.xyz^
 ||k.yumeka.xyz^
 ||yumk.xyz^
 ||orcas.enjoying.yachts^
@@ -8618,7 +8580,6 @@
 ||redlib.thebunny.zone^
 ||therian.zone^
 ||tilde.zone^
-||mutual.tls.zone^
 ||ursal.zone^
 ||vixen.zone^
 ||xcloud.zone^

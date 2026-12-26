@@ -388,6 +388,7 @@ amigo.px.i81.ru
 amigo.vpn.i81.ru
 ams.70x4.ru
 ams.core.access.zznet.fun
+ams01.dnscry.pt
 ams02.dnscry.pt
 ams03.dnscry.pt
 an81.ddns.net
@@ -944,7 +945,6 @@ dns.flightspace.net
 dns.floriantinney.de
 dns.flwagners.com
 dns.flymc.cc
-dns.foximao.cn
 dns.foxyfy.net
 dns.freddys.my.id
 dns.freemyemail.com
@@ -1313,7 +1313,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1400,7 +1399,6 @@ dns.tls-data.de
 dns.tomitomix.net
 dns.tonic3.com
 dns.tooizi.eu
-dns.tracker.ink
 dns.tryk.app
 dns.tuankhaiit.com
 dns.tuna.tsinghua.edu.cn
@@ -1769,6 +1767,8 @@ doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -3031,7 +3031,6 @@ ytta.localhostaddr.biz.id
 yuhui.eu.org
 yukito.duanzx.top
 yul01.dnscry.pt
-yundun.icu
 yuno.truckbel.com
 yunyun.is.my.waifu.cz
 yurabezzblr-dns.duckdns.org

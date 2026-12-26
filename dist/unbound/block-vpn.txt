@@ -1472,7 +1472,6 @@
 *.aplusvpn.com
 *.apolloskeep.com
 *.aportvpn.com
-*.app-letsvpn.com
 *.appleiosfree.com
 *.applevpnapp.com
 *.application-vpnzo.com
@@ -1828,7 +1827,6 @@
 *.ihaveadream.bostoncareercounselor.com
 *.geometry.islife.bostoncareercounselor.com
 *.science.islife.bostoncareercounselor.com
-*.learningaboutjob.bostoncareercounselor.com
 *.library.bostoncareercounselor.com
 *.geometryis.life.bostoncareercounselor.com
 *.login.bostoncareercounselor.com
@@ -3071,6 +3069,7 @@
 *.getastr.com
 *.getblancvpn.com
 *.getcloak.com
+*.getdealsteal.com
 *.getflix.com
 *.getfreeproxy.com
 *.gethotspotshield.com
@@ -4581,7 +4580,6 @@
 *.placenetworks.com
 *.plainproxies.com
 *.planet-config.com
-*.planet-vpn-rus.com
 *.planetconfig.com
 *.planetfree-vpn.com
 *.planetvpn-rus.com
@@ -6384,7 +6382,6 @@
 *.vpn.fail
 *.proxydude.faith
 *.nordvpn.fi
-*.tor2web.fi
 *.zgvpn.fit
 *.zoogvpn.fit
 *.void.radio.fm
@@ -6425,7 +6422,6 @@
 *.nordvpn.fr
 *.purevpn.fr
 *.vpn0109.voodonline.fr
-*.wealthify.fr
 *.wez.fr
 *.areas.fun
 *.cdnnetwork.fun
@@ -6496,7 +6492,6 @@
 *.adsvpn.help
 *.airplanevpn.help
 *.amnezia-vpn.help
-*.amvpn.help
 *.archervpn.help
 *.archvpn.help
 *.beenvpn.help
@@ -6509,7 +6504,6 @@
 *.byebyedpivpn.help
 *.byevpn.help
 *.chromeclass.help
-*.coolervpn.help
 *.dpivpn.help
 *.durevvpn.help
 *.easy-vpn.help
@@ -6604,7 +6598,6 @@
 *.vpntype.help
 *.vpnunlimited.help
 *.vvpn.help
-*.werevpn.help
 *.whitevpn.help
 *.wivpn.help
 *.wrongmall.help
@@ -6975,7 +6968,6 @@
 *.anonvpn.io
 *.anyip.io
 *.anyone.io
-*.aoxlink.io
 *.aoxvpn.io
 *.apivpn.io
 *.arisaka.io
@@ -9215,7 +9207,6 @@
 *.planet-free-vpn.net
 *.planet-vpn.net
 *.planet-vpn-free.net
-*.planet-vpn-rus.net
 *.planet-vpnfree.net
 *.planetvpn-free.net
 *.planetvpn-rus.net
