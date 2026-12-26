@@ -7205,6 +7205,7 @@
 *.link-app-dev.agvisorpro.com
 *.link-app-preprod.agvisorpro.com
 *.link-app-staging.agvisorpro.com
+*.ahaphim.com
 *.a8.ahcswiss.com
 *.emails.ahctv.com
 *.links.ahctv.com
@@ -8110,6 +8111,7 @@
 *.marketing.assetstrategy.com
 *.communique.assetzproperty.com
 *.a8cv.assign-inc.com
+*.assistingauto.com
 *.data.account.assurancewireless.com
 *.data.em.assurancewireless.com
 *.metrics.assurancewireless.com

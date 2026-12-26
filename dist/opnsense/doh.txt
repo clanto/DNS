@@ -560,7 +560,6 @@ connect-with.click
 connectdns.hardon.cc
 contact.40spb.uk
 corancy.ddnsfree.com
-cph01.dnscry.pt
 cpru.dolbankoinc.lol
 cpt01.dnscry.pt
 cpt02.dnscry.pt
@@ -945,6 +944,7 @@ dns.flightspace.net
 dns.floriantinney.de
 dns.flwagners.com
 dns.flymc.cc
+dns.foximao.cn
 dns.foxyfy.net
 dns.freddys.my.id
 dns.freemyemail.com
@@ -1313,6 +1313,7 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
+dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1399,6 +1400,7 @@ dns.tls-data.de
 dns.tomitomix.net
 dns.tonic3.com
 dns.tooizi.eu
+dns.tracker.ink
 dns.tryk.app
 dns.tuankhaiit.com
 dns.tuna.tsinghua.edu.cn
@@ -1763,12 +1765,9 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
-doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2767,6 +2766,7 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
+tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr

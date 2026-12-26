@@ -66514,6 +66514,7 @@
 *.njfl.ink
 *.pbs.ink
 *.prel.ink
+*.qurrl.ink
 *.rcl.ink
 *.rool.ink
 *.rpd.ink
@@ -78901,7 +78902,6 @@
 *.secreet.site
 *.shortenerurl.site
 *.shortenn.site
-*.shortslinks.site
 *.shrinkme.site
 *.shrturl.site
 *.signatureclub.site
@@ -117085,7 +117085,6 @@
 *.evkurnakliyat.com.tr
 *.fastlinks.com.tr
 *.siteonizleme.com.tr
-*.xpol.com.tr
 *.e2link.tr
 *.elearning.gau.edu.tr
 *.alora.gen.tr

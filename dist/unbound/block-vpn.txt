@@ -403,7 +403,6 @@
 *.andyvpn.cc
 *.aoxsave.cc
 *.aoxspeed.cc
-*.aoxtech.cc
 *.arbvpesj.cc
 *.ashnet.cc
 *.azzico.cc
@@ -1459,7 +1458,6 @@
 *.aoxlink.com
 *.aoxnetwork.com
 *.aoxquest.com
-*.aoxvnet.com
 *.aoxvpn.com
 *.aoxvpn666.com
 *.aoxvpnapp.com
@@ -1817,8 +1815,6 @@
 *.geom.etryislife.bostoncareercounselor.com
 *.mathisli.fe.bostoncareercounselor.com
 *.freedih.bostoncareercounselor.com
-*.frittledb.bostoncareercounselor.com
-*.frittledsocool.bostoncareercounselor.com
 *.geometryislife.bostoncareercounselor.com
 *.get.bostoncareercounselor.com
 *.ddahmed.hi.bostoncareercounselor.com
@@ -1827,7 +1823,6 @@
 *.ihaveadream.bostoncareercounselor.com
 *.geometry.islife.bostoncareercounselor.com
 *.science.islife.bostoncareercounselor.com
-*.library.bostoncareercounselor.com
 *.geometryis.life.bostoncareercounselor.com
 *.login.bostoncareercounselor.com
 *.mathislife.bostoncareercounselor.com
@@ -1835,7 +1830,6 @@
 *.wwww.o.bostoncareercounselor.com
 *.psecurly-by-void.bostoncareercounselor.com
 *.school.bostoncareercounselor.com
-*.studystuff.bostoncareercounselor.com
 *.thatswhattheywantyoutothink.bostoncareercounselor.com
 *.ma.thislife.bostoncareercounselor.com
 *.ultra.bostoncareercounselor.com
@@ -4604,7 +4598,6 @@
 *.policyedunet.com
 *.pongbeeu.com
 *.poo3m.com
-*.porkssr.com
 *.portionsigh.com
 *.portssh.com
 *.potatoadsupport.com
@@ -6530,7 +6523,6 @@
 *.mikrotikvpn.help
 *.myproxy.help
 *.nahidontneed.help
-*.nekoray.help
 *.newvpn.help
 *.nookenvpn.help
 *.obhodvpn.help
@@ -7865,8 +7857,6 @@
 *.anonymous-proxy-servers.net
 *.anonymox.net
 *.aoxlink.net
-*.aoxnetwork.net
-*.aoxshare.net
 *.aoxspeed.net
 *.aoxvpn.net
 *.apinodes.net
@@ -10895,7 +10885,6 @@
 *.cyberroast.shop
 *.dota2top.shop
 *.fkeyapi.shop
-*.frogierecatontop.shop
 *.geminipro.shop
 *.gooningforever.shop
 *.ip4exordir.shop
@@ -10945,7 +10934,6 @@
 *.auronvpn.site
 *.avovpn.site
 *.c7484e359297.site
-*.kaka3yd.cactostel.site
 *.cdnaccelerate.site
 *.classicoo.site
 *.cloudspacecdn.site

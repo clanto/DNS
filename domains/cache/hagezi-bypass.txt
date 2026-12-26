@@ -1787,15 +1787,11 @@ aoxlink.info
 aoxlink.net
 aoxlite.s3.ap-east-1.amazonaws.com
 aoxnetwork.com
-aoxnetwork.net
 aoxnetwork.org
 aoxquest.com
 aoxsave.cc
-aoxshare.net
 aoxspeed.cc
 aoxspeed.net
-aoxtech.cc
-aoxvnet.com
 aoxvpn.co
 aoxvpn.com
 aoxvpn.io
@@ -5567,7 +5563,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -6925,15 +6920,12 @@ friend.bedro.cloud
 friendlysum.com
 frigginpacketyo.global.ssl.fastly.net
 frigginpaketyo.global.ssl.fastly.net
-frittledb.bostoncareercounselor.com
-frittledsocool.bostoncareercounselor.com
 frkn.frkn.cloud
 frog.dns.qwer.pw
 frog.szvy.win
 froggies.kozow.com
 frogiee1stoolbox.eu.org
 frogieeisback-edu.zone.id
-frogierecatontop.shop
 frogies.global.ssl.fastly.net
 frogiesarcade.com
 frogiesarcade.dev
@@ -8718,7 +8710,6 @@ kaidenhelpzu.info.north-kazakhstan.su.cdn.cloudflare.net
 kaiser.int.eu.org
 kaiwu.xyz
 kaixincloud.top
-kaka3yd.cactostel.site
 kakaduvpn.blog
 kakawka05.duckdns.org
 kakocloud.pro
@@ -9330,7 +9321,6 @@ libertasvpn.org
 libertyvpn.app
 libertyvpn.net
 libertyvpn.org
-library.bostoncareercounselor.com
 libredns.gr
 librevpn.org
 liebaojiasu.net
@@ -10181,7 +10171,6 @@ nebulo.surge.sh
 nectar39.quest
 neibu.911s5.net
 nekobox.tools
-nekoray.help
 nekoray.org
 nelsonleung.org
 nemuinemui-nemui.easterndns.com
@@ -11116,7 +11105,6 @@ popteeeeee-cfcfgcgfchfchfcnnnhgcy.swanndvr.net
 pork.beer
 pork.icu
 pork.immo
-porkssr.com
 portal.app.dontdrinkthekoolaid.duckdns.org
 portal.dont-let-securly-block-this.duckdns.org
 portbj.xyz
@@ -12598,6 +12586,7 @@ speedvpn.homes
 speedycdn.fun
 speedycdn.space
 speedycdn.xyz
+speedyth.com
 spells.myaddr.dev
 spicevpn.com
 spide.network
@@ -12771,7 +12760,6 @@ studioai.freeddns.org
 studioexpresstt.com
 study.englishpapers.online
 study.wiki-edu.xyz.cdn.cloudflare.net
-studystuff.bostoncareercounselor.com
 studysurf.com
 stufy.englishpapers.online
 stun.su
