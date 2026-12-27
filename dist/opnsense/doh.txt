@@ -4,6 +4,7 @@
 1.dns.noridev.moe
 1.rdnls.ru
 1.rock-review.ru
+10.ln7371.top
 123000123.xyz
 14921004.xyz
 1735r.ru
@@ -1715,9 +1716,9 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
+doh.nudns.com
 doh.nukys.ca
 doh.oco-lae.my.id
 doh.onedns.net
@@ -1761,11 +1762,10 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
+doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
-doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2268,7 +2268,6 @@ mnsvless.ikwb.com
 moamao.shop
 moe01.dnscry.pt
 moidns.hopto.org
-moise-et-maurice-gardent-la-maison.schneiderus.org
 morbitzer.de
 morgenegg.duckdns.org
 moto.adg.siudzinski.net
@@ -2511,6 +2510,7 @@ pub.hsuan.ink
 public-dns-a.dns.sb
 public-dns-b.dns.sb
 public-dns.yusaku.uk
+public.deepdns.net
 public.dns.iij.jp
 public.ns.nwps.fi
 publicdnsserver.com
@@ -2762,6 +2762,7 @@ tecworx.at
 teknorota.com
 telex.app
 tenclubamst.ru
+tenmei.casacam.net
 test.143.sh
 test.adg.siudzinski.net
 test.businessconnect.com.tr

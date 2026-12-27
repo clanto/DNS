@@ -8756,6 +8756,7 @@
 *.beancontrol.com
 *.beandelight.com
 *.sswmetrics.bearskinairlines.com
+*.beasthabits.com
 *.marketing.net.beate-uhse-movie.com
 *.stats.beatricew.com
 *.smetrics.beatsbydre.com
@@ -22508,6 +22509,7 @@
 *.stg-data-collector.playbuzz.com
 *.tag-manager.playbuzz.com
 *.somni.playdium.com
+*.playdynamo.com
 *.go.player2app.com
 *.playerhappy.com
 *.playerscache.com
@@ -38344,6 +38346,7 @@
 *.dy2xcjk8s1dbz.cloudfront.net
 *.dzgwautxzdtn9.cloudfront.net
 *.us-central1-markuphero.cloudfunctions.net
+*.cloudroute.net
 *.ca.clubavantages.net
 *.acv.cmf-hikari.net
 *.clickcount.cnool.net

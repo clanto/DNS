@@ -1433,6 +1433,7 @@
 *.amplitude-go.com
 *.amysecure.com
 *.amzsvc.com
+*.rockfordarmy.anallyforced.com
 *.androvpn.com
 *.angdwml6.com
 *.angelvpn.com
@@ -1806,7 +1807,6 @@
 *.boostnet4.com
 *.boostqz.com
 *.boowuu.com
-*.brightfuture.bostoncareercounselor.com
 *.scien.ceislife.bostoncareercounselor.com
 *.mathislif.e.bostoncareercounselor.com
 *.scienc.eislife.bostoncareercounselor.com
@@ -1815,13 +1815,10 @@
 *.mathisli.fe.bostoncareercounselor.com
 *.freedih.bostoncareercounselor.com
 *.geometryislife.bostoncareercounselor.com
-*.get.bostoncareercounselor.com
-*.ddahmed.hi.bostoncareercounselor.com
 *.sc.ienceislife.bostoncareercounselor.com
 *.mathisl.ife.bostoncareercounselor.com
 *.geometry.islife.bostoncareercounselor.com
 *.science.islife.bostoncareercounselor.com
-*.geometryis.life.bostoncareercounselor.com
 *.login.bostoncareercounselor.com
 *.mathislife.bostoncareercounselor.com
 *.geo.metryislife.bostoncareercounselor.com
@@ -1830,8 +1827,6 @@
 *.school.bostoncareercounselor.com
 *.thatswhattheywantyoutothink.bostoncareercounselor.com
 *.ma.thislife.bostoncareercounselor.com
-*.ultra.bostoncareercounselor.com
-*.vcsaxinter.bostoncareercounselor.com
 *.botvpntype.com
 *.lenz.bouncers4rent.com
 *.bqinoiq.com
@@ -4073,6 +4068,7 @@
 *.host.mamadkhatar.com
 *.point.mamadkhatar.com
 *.mamas-garden-market.com
+*.mangavpn.com
 *.mangojiasu.com
 *.maple-leaf-cafe.com
 *.maplecadence.com
@@ -6085,7 +6081,6 @@
 *.vpnschool.courses
 *.blancvpn.cv
 *.api.com.mur-mur.cv
-*.satnet.cv
 *.bebra.cx
 *.e0f.cx
 *.vanya.cx
@@ -6132,6 +6127,7 @@
 *.tools.math.com.de
 *.proxy.com.de
 *.webproxy.com.de
+*.cuckepiso.de
 *.anonymizing-proxy.digitalcourage.de
 *.dns3.digitalcourage.de
 *.aroeuyo.dns64.de
@@ -6488,7 +6484,6 @@
 *.amnezia-vpn.help
 *.archervpn.help
 *.archvpn.help
-*.beenvpn.help
 *.bestvpn.help
 *.bettervpn.help
 *.bexumvpn.help
@@ -6807,6 +6802,7 @@
 *.hxs.info
 *.manager.iaubpanel.info
 *.ariobarzanes.ir.igakwvwa.info
+*.interncloud.info
 *.ipspeed.info
 *.itranslator.info
 *.ivpn.info
@@ -7289,6 +7285,7 @@
 *.www-8.shaammy.ir
 *.shakhle.ir
 *.studebaker.ir
+*.testazad.ir
 *.nl.trapxan.ir
 *.xqnetwork.ir
 *.use.star.is
@@ -7713,6 +7710,7 @@
 *.vpnpremium.mom
 *.vpntv.mom
 *.candytally.monster
+*.linar.monster
 *.nrz.monster
 *.tproxy.monster
 *.vpn.monster
@@ -9678,7 +9676,6 @@
 *.911s5.org
 *.9w9.org
 *.academyfreetutors.org
-*.apexofficial.accesscam.org
 *.bebanndakorou-scandj.accesscam.org
 *.drgd.accesscam.org
 *.idkkilo.accesscam.org
@@ -10901,6 +10898,7 @@
 *.prvd.shop
 *.randomdomain.shop
 *.soverin.shop
+*.sportp.shop
 *.star-vpn.shop
 *.tianhang.shop
 *.ultraproxy.shop

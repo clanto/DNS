@@ -330,7 +330,6 @@
 *.xurl.app
 *.yesb.app
 *.san.aq
-*.annah.ar
 *.digi.00101010.com.ar
 *.brochure.wp.exo.com.ar
 *.hidemyass.com.ar
@@ -19417,6 +19416,7 @@
 *.h-talk.com
 *.h-tunnel.com
 *.h2apz.com
+*.h2mhridayff.com
 *.h2oproxy.com
 *.links.h4stack.com
 *.h5bio.com
@@ -67584,7 +67584,6 @@
 *.rsc.li
 *.saf.li
 *.salo.li
-*.seka.li
 *.shortcm.li
 *.shr.li
 *.soop.li
@@ -68120,6 +68119,7 @@
 *.nov.link
 *.nuestro.link
 *.nxss.link
+*.obio.link
 *.ohmy.link
 *.ok.link
 *.okk.link
@@ -69497,7 +69497,6 @@
 *.zkrat.me
 *.zorox.me
 *.zort.me
-*.zorts.me
 *.ampifire.media
 *.ansg.media
 *.l.daoust.media
@@ -119754,6 +119753,7 @@
 *.onlinebusinessshop.xyz
 *.onlinefriendlygroup.xyz
 *.onlineinternet.xyz
+*.opli.xyz
 *.optical-speed.xyz
 *.opticalzoom.xyz
 *.ordernetwork.xyz

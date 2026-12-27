@@ -735,6 +735,7 @@
 *.x.ns1net.com
 *.ns3.com
 *.nsown.com
+*.doh.nudns.com
 *.dns.numerus.com
 *.dns.nxsyspro.com
 *.qdns02.nymterm.com
@@ -1939,7 +1940,6 @@
 *.ae-agh1.dns.cryptroute.net
 *.dns.crystalyx.net
 *.nanopi.cybergroove.net
-*.dns2.cybrespace.net
 *.dns.cynthialabs.net
 *.fr.dalockd.net
 *.dns.danamas.net
@@ -1990,6 +1990,7 @@
 *.zapacasa.ddns.net
 *.kevinss-us-1.kevinss886.de5.net
 *.dns.deadsec.net
+*.public.deepdns.net
 *.adguard.depieri.net
 *.adguard.lege.despagne.net
 *.adguard.rennes.despagne.net
@@ -2719,7 +2720,6 @@
 *.dus03.dnscry.pt
 *.eyg01.dnscry.pt
 *.fet02.dnscry.pt
-*.fnt01.dnscry.pt
 *.fra01.dnscry.pt
 *.fra02.dnscry.pt
 *.geg01.dnscry.pt
@@ -2755,7 +2755,6 @@
 *.mci01.dnscry.pt
 *.mel01.dnscry.pt
 *.mia01.dnscry.pt
-*.mil01.dnscry.pt
 *.moe01.dnscry.pt
 *.mow01.dnscry.pt
 *.mrs01.dnscry.pt
@@ -3032,6 +3031,7 @@
 *.doh.xorlet.ru
 *.dns.yandex.ru
 *.ns6.ygy.ru
+*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.d.zhanchuraevv.ru

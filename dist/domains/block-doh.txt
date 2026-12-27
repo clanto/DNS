@@ -1916,7 +1916,6 @@ dns2.afastserver.com
 dns2.anuar.me
 dns2.bortus.io
 dns2.cbio.top
-dns2.cybrespace.net
 dns2.digitale-gesellschaft.ch
 dns2.fawz.de
 dns2.feear.se
@@ -2160,6 +2159,7 @@ doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
+doh.nudns.com
 doh.nukys.ca
 doh.oco-lae.my.id
 doh.onedns.net
@@ -2218,6 +2218,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -2378,7 +2379,6 @@ filya.vpn.i81.ru
 fin1.avalika.pro
 firefox.dns.nextdns.io
 flat.loisy.it
-fnt01.dnscry.pt
 forzalaquila.servebeer.com
 fr-dns1.bancuh.com
 fr.dalockd.net
@@ -2857,7 +2857,6 @@ mijoregner.de
 mikatos.de
 mikewaddick.com
 mikrobill.dns-cloud.net
-mil01.dnscry.pt
 mimir.magicaobscura.de
 minilla.store
 mipelinusa.ddns.net
@@ -3177,6 +3176,7 @@ pub.hsuan.ink
 public-dns-a.dns.sb
 public-dns-b.dns.sb
 public-dns.yusaku.uk
+public.deepdns.net
 public.dns.iij.jp
 public.ns.nwps.fi
 publicdnsserver.com

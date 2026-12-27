@@ -10451,6 +10451,7 @@
 *.beasleyemailstats.com
 *.beastbeef.com
 *.beastdatab.com
+*.beasthabits.com
 *.marketing.net.beate-uhse-movie.com
 *.stats.beatricew.com
 *.smetrics.beatsbydre.com
@@ -33101,6 +33102,7 @@
 *.tag-manager.playbuzz.com
 *.playdaili.com
 *.somni.playdium.com
+*.playdynamo.com
 *.go.player2app.com
 *.playerhappy.com
 *.playerscache.com
@@ -53378,6 +53380,7 @@
 *.dzgwautxzdtn9.cloudfront.net
 *.profile.tpe50-c1.cloudfront.net
 *.us-central1-markuphero.cloudfunctions.net
+*.cloudroute.net
 *.cloudsleuth.net
 *.ca.clubavantages.net
 *.acv.cmf-hikari.net
