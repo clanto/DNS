@@ -76,6 +76,7 @@
 *.digital.nl.am
 *.oxf.am
 *.proxies.am
+*.vgn.am
 *.viaja.am
 *.vvt.am
 *.4shorturl.app
@@ -240,6 +241,7 @@
 *.pc-portal.at
 *.pdxint.at
 *.proxy-server.at
+*.ptix.at
 *.schmid-landtechnik.at
 *.seslichat.at
 *.shorturl.at
@@ -12500,6 +12502,7 @@
 *.cden.co
 *.cisn.co
 *.clarobr.co
+*.cli.co
 *.cndr.co
 *.cnet.co
 *.cnvrge.co
@@ -12712,6 +12715,7 @@
 *.urly.co
 *.usaproxy.co
 *.vehi.co
+*.vftr.co
 *.vgnx.co
 *.viraln.co
 *.virtualgaming.co
@@ -27944,6 +27948,7 @@
 *.rapid.000a.de
 *.021s.de
 *.0bs.de
+*.0cn.de
 *.beauty.12n.de
 *.hiway.13e.de
 *.fast.17p.de
@@ -28061,6 +28066,7 @@
 *.nanoproxy.de
 *.nefix.de
 *.nylon-party.de
+*.ogy.de
 *.anonymouse.home.pages.de
 *.proxy01.pl.de
 *.poochie.de
@@ -28078,6 +28084,7 @@
 *.proxymus.de
 *.proxyservice.de
 *.proxyspot.de
+*.qr.de
 *.qrco.de
 *.sick.queerline.de
 *.wowbagger.resolution.de
@@ -28140,6 +28147,7 @@
 *.urlshort.dev
 *.url.sae.digital
 *.lnk.direct
+*.sf.direct
 *.proxy.discount
 *.poxi.azam.dj
 *.beer.dj
@@ -30695,6 +30703,8 @@
 *.croc.global
 *.msi.gm
 *.bitly.gold
+*.govote.gop
+*.txt.gop
 *.0.gp
 *.2.gp
 *.speed.24.gp
@@ -32450,6 +32460,7 @@
 *.fanny-girl.uw.hu
 *.panxxx.uw.hu
 *.webproxy.hu
+*.y0.hu
 *.linkin.icu
 *.oo0oo.icu
 *.puhli.icu
@@ -33052,6 +33063,7 @@
 *.virtualsurf.in
 *.viviendas.in
 *.vpnfree.in
+*.vvld.in
 *.web-proxy.in
 *.webexcosts.in
 *.webfilteringsolutions.in
@@ -62600,6 +62612,7 @@
 *.rool.ink
 *.rpd.ink
 *.shre.ink
+*.sliml.ink
 *.superbl.ink
 *.teratai888.ink
 *.tinyl.ink
@@ -62823,6 +62836,7 @@
 *.proxysite.it
 *.qs1.it
 *.rickroll.it
+*.rovid.it
 *.safl.it
 *.saggiolink.it
 *.wvw.sangiovannello.it
@@ -63144,6 +63158,7 @@
 *.robloxgroup.life
 *.teeny.life
 *.e.lilly
+*.1kb.link
 *.301.link
 *.4d2.link
 *.7news.link
@@ -63168,6 +63183,7 @@
 *.cctor.link
 *.clickurl.link
 *.clipmy.link
+*.curt.link
 *.dl-protect.link
 *.domi.link
 *.dpb.link
@@ -63211,6 +63227,7 @@
 *.natsbee.link
 *.nin.link
 *.nov.link
+*.nuestro.link
 *.onne.link
 *.orts.link
 *.osdb.link
@@ -63222,6 +63239,7 @@
 *.ph88.link
 *.pieceof.link
 *.pixel.link
+*.plush.link
 *.premex.link
 *.propro.link
 *.putar.link
@@ -63263,6 +63281,7 @@
 *.unblockthis.link
 *.unhide.link
 *.unhideing.link
+*.unisg.link
 *.uom.link
 *.ur.link
 *.urlcut.link
@@ -63436,6 +63455,7 @@
 *.nokia.ly
 *.om.ly
 *.optimize.ly
+*.oreil.ly
 *.ow.ly
 *.plus.ly
 *.post.ly
@@ -63543,6 +63563,7 @@
 *.drinks.me
 *.dsre.me
 *.dumbellexercises.me
+*.durl.me
 *.l.ead.me
 *.effekt.me
 *.eslite.me
@@ -63558,6 +63579,7 @@
 *.fatemade.me
 *.fav.me
 *.fb.me
+*.fdsd.me
 *.fevo.me
 *.fiberprox.me
 *.fiberproxy.me
@@ -63653,6 +63675,7 @@
 *.mobilelife.me
 *.moovit.me
 *.mub.me
+*.mv2.me
 *.naver.me
 *.free.nbay.me
 *.newipnow.me
@@ -63700,6 +63723,7 @@
 *.proxywebsite.me
 *.proxywith.me
 *.ptxt.me
+*.pxlme.me
 *.qrisni.me
 *.qutt.me
 *.rapidproxy.me
@@ -63728,6 +63752,7 @@
 *.shorturls.me
 *.short.silex.me
 *.sindo.me
+*.slate.me
 *.sneakyfox.me
 *.z.sodomise.me
 *.sorkale.me
@@ -71395,6 +71420,7 @@
 *.mii.pm
 *.mpl.pm
 *.tsp.pm
+*.uno.pm
 *.es.pn
 *.gr.pn
 *.ind.pn
@@ -72074,6 +72100,7 @@
 *.server.lost.si
 *.mas.si
 *.mikgr.si
+*.pep.si
 *.privacy.si
 *.pros.si
 *.prox.si
@@ -72219,6 +72246,7 @@
 *.pr0xy.xho.st
 *.9splay.store
 *.https-www.store
+*.shortlink.store
 *.pr0ymx14y.faucet.stream
 *.wa.style
 *.surf.2128506.su
@@ -111316,6 +111344,7 @@
 *.rwnt.us
 *.s-i-n.us
 *.s21.us
+*.s23.us
 *.sabackdoor.us
 *.2008.saddlemountainranch.us
 *.safeproxy.us
@@ -111504,7 +111533,6 @@
 *.yanuar.us
 *.yellowproxy.us
 *.yes4me.us
-*.yh6.us
 *.poxi.yond.us
 *.yourcs.us
 *.yourportal.us
@@ -111566,6 +111594,7 @@
 *.thesocial.vip
 *.unblocksites.vip
 *.1url.vn
+*.s.biz.vn
 *.24hotc.com.vn
 *.by.com.vn
 *.proxy.com.vn

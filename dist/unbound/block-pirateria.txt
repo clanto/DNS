@@ -83,6 +83,7 @@
 *.multicanaistv.agency
 *.multimovies.agency
 *.mycima.agency
+*.pelisflix2.agency
 *.solarmovie.agency
 *.sportsurge.agency
 *.streaming-community.agency
@@ -1095,6 +1096,7 @@
 *.netmirror.beauty
 *.pelisflix.beauty
 *.pelisflix1.beauty
+*.pelisflix2.beauty
 *.privatemoviez.beauty
 *.prmovies.beauty
 *.shahiid4u.beauty
@@ -1114,6 +1116,7 @@
 *.yesmovies.beauty
 *.yomovies.beauty
 *.yomovies1.beauty
+*.0gomovies.beer
 *.10moviez.beer
 *.123movies.beer
 *.123movies0.beer
@@ -2588,7 +2591,6 @@
 *.myflixer.boats
 *.pelisflix.boats
 *.pelisflix200.boats
-*.seriesflix.boats
 *.seriesflixhd.boats
 *.seriesflixweb.boats
 *.soap2day-tv.boats
@@ -5701,7 +5703,6 @@
 *.lordfilmconcert.cfd
 *.lordfilmcountless.cfd
 *.lordfilmcurling.cfd
-*.lordfilmcypher.cfd
 *.lordfilmdisguised.cfd
 *.lordfilmdrum.cfd
 *.lordfilmebw.cfd
@@ -11059,7 +11060,6 @@
 *.embedwish.com
 *.cemu.emiyl.com
 *.empire-stream.com
-*.empresstorrents.com
 *.emu-warez.com
 *.en123movies.com
 *.encodeking.com
@@ -13003,7 +13003,6 @@
 *.movierulzhq.com
 *.movierulzi.com
 *.movierulzii.com
-*.movierulzio.com
 *.movierulzk.com
 *.movierulzkannada.com
 *.movierulzlife.com
@@ -14570,7 +14569,6 @@
 *.torlock2.com
 *.tormov.com
 *.toromod.com
-*.torr9.com
 *.torrent-9.com
 *.torrent-anlagholm.com
 *.torrent-bajaj-hatia-ranchi.com
@@ -15688,6 +15686,7 @@
 *.xn--80a4b.com
 *.xn--80aeugjdc1b.com
 *.xn--thepratebay-fcb.com
+*.xpdf4u.com
 *.xplorenetbd.com
 *.xrshellbooter.com
 *.xspdunk8.com
@@ -17518,6 +17517,7 @@
 *.hdcity.es
 *.iptvstream.es
 *.kinokong.es
+*.putlocker.es
 *.rojadirecta.es
 *.streamzone.es
 *.torrentelopez.es
@@ -27396,6 +27396,7 @@
 *.lordfilmwza.life
 *.lordfilmwzy.life
 *.lordfilmx1.life
+*.lordfilmx11.life
 *.lordfilmx18.life
 *.lordfilmx20.life
 *.lordfilmxbp.life
@@ -28449,7 +28450,6 @@
 *.sportsurge-ws.live
 *.sportsurges.live
 *.sportsurgex.live
-*.sportzonline.live
 *.ssoap2day.live
 *.stormfox27.live
 *.stream-zone.live
@@ -28916,6 +28916,7 @@
 *.lookmovie-to.lol
 *.lookmovie-website.lol
 *.lookmovie2.lol
+*.lookmovie2-officia.lol
 *.lookmovie2to.lol
 *.lookmovies-com.lol
 *.lookmovies-gg.lol
@@ -33902,6 +33903,7 @@
 *.multicanais.media
 *.myflixer.media
 *.netmirror.media
+*.pelisflix.media
 *.showbox.media
 *.streaming-community.media
 *.streamingcommunityz.media
@@ -34558,6 +34560,7 @@
 *.vegamovies.movie
 *.watchseries.movie
 *.yesmovies.movie
+*.freestreams-live.mp
 *.as.mr
 *.astalavista.ms
 *.crack.ms
@@ -38511,7 +38514,6 @@
 *.mbopg.org
 *.mbwnp.org
 *.mbwww.org
-*.mbznp.org
 *.mcpedl.org
 *.mdown.org
 *.media-torrent.org
@@ -39283,7 +39285,6 @@
 *.soap2day.party
 *.streamingcommunityz.party
 *.thepiratebay.party
-*.tpb.party
 *.unblocked2.party
 *.vegamovies.party
 *.cpasbien.pe
@@ -45834,7 +45835,6 @@
 *.illyuziay-obmanay-lordfilm.ru
 *.illyuziya-obmana-film-lordfilm.ru
 *.illyuziya-obmana-film-lordfilms.ru
-*.illyuziya-obmana3-lordfilme.ru
 *.illyuziya-obmanas-lordfilm.ru
 *.ilya-muromets-lordfilm.ru
 *.imperatrica-ki-smotret-lordfilm.ru
@@ -59765,6 +59765,7 @@
 *.fmovies0.top
 *.fmovies3.top
 *.fmoviesf.top
+*.fmoviesfree.top
 *.fmoviesgate.top
 *.fmovieshd.top
 *.fmoviesio.top
@@ -60123,8 +60124,6 @@
 *.lordfilm-realm.top
 *.lordfilm-relic.top
 *.lordfilm-repeat.top
-*.lordfilm-ru-b.top
-*.lordfilm-ru-e2.top
 *.lordfilm-ru-p.top
 *.lordfilm-rus.top
 *.lordfilm-sam.top
@@ -61993,6 +61992,7 @@
 *.casacinema.video
 *.cb01.video
 *.cimafree.video
+*.cmovies.video
 *.cuevana3.video
 *.dizipal.video
 *.dood.video
@@ -63311,6 +63311,7 @@
 *.yesmovies.work
 *.yomovies.work
 *.zlibrary.work
+*.zone-telechargement.work
 *.123movie.works
 *.123movies.works
 *.123moviesfree.works
