@@ -41,6 +41,7 @@
 3.local-dns.noridev.moe
 315201.xyz
 388024.vm.spacecore.network
+3dcosas.xyz
 3dns.eu
 3jjxxl.tech
 45-33-113-218.ip.linodeusercontent.com
@@ -1771,7 +1772,6 @@ dns.us-phoenix-1.oraclecloud.com
 dns.usualposts.xyz
 dns.vaguthu.mv
 dns.vaioswolke.xyz
-dns.valbatos.pro.vn
 dns.valconnect.ru
 dns.vancrafter.click
 dns.vault81.de
@@ -2296,7 +2296,6 @@ dus03.dnscry.pt
 duyyen.tk
 dvgarm.com
 dyne.org
-e23a.mooo.com
 e5v4.duckdns.org
 ea-dns.rubyfish.cn
 easyhandshake.com
@@ -2781,7 +2780,6 @@ link.altapo.ru
 lion.dns.qwer.pw
 lion.yazilimatolye.com
 lis01.dnscry.pt
-lis02.dnscry.pt
 lite.xdp.es
 llk01.dnscry.pt
 loadlow.me

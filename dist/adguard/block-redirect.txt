@@ -189,6 +189,7 @@
 ||l-n.app^
 ||lhg.app^
 ||linkfly.app^
+||linktrack.app^
 ||linkutama.app^
 ||maxurl.app^
 ||go-admin.momen.app^
@@ -206,7 +207,6 @@
 ||m.presto.app^
 ||url.procreatebrushes.app^
 ||pyt.app^
-||qrlinky.app^
 ||redirectly.app^
 ||rejoindre.app^
 ||reloptix.app^
@@ -26093,7 +26093,6 @@
 ||ripyou.com^
 ||riquezaz.com^
 ||ritmarket.com^
-||rizchi.com^
 ||rizooox.com^
 ||rjmy.com^
 ||rjnox.com^
@@ -29607,7 +29606,6 @@
 ||vendrehab.com^
 ||vengeanceproxy.com^
 ||venkateswaragases.com^
-||venocards.com^
 ||freeproxy.venturesteps.com^
 ||venusfactoreviews.com^
 ||veonh.com^
@@ -76231,6 +76229,7 @@
 ||frproxy.org^
 ||ftewg.org^
 ||fukasmen.org^
+||full-measure.org^
 ||funblock.org^
 ||myster.my.funpic.org^
 ||proxyss.funpic.org^
@@ -79149,7 +79148,6 @@
 ||freesurf.zastolie.su^
 ||zhx.su^
 ||tkt.support^
-||runi.surf^
 ||me.sv^
 ||tw.sv^
 ||vk.sv^
@@ -119753,7 +119751,6 @@
 ||onlinebusinessshop.xyz^
 ||onlinefriendlygroup.xyz^
 ||onlineinternet.xyz^
-||opli.xyz^
 ||optical-speed.xyz^
 ||opticalzoom.xyz^
 ||ordernetwork.xyz^

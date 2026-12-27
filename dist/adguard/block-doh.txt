@@ -688,7 +688,6 @@
 ||query.mobyds.com^
 ||dns.mochalka.com^
 ||dns.moonssif.com^
-||e23a.mooo.com^
 ||feellike.mooo.com^
 ||helsh0ru5.mooo.com^
 ||riga91197.mooo.com^
@@ -2746,7 +2745,6 @@
 ||lax01.dnscry.pt^
 ||lax02.dnscry.pt^
 ||lis01.dnscry.pt^
-||lis02.dnscry.pt^
 ||llk01.dnscry.pt^
 ||lon01.dnscry.pt^
 ||los02.dnscry.pt^
@@ -3328,7 +3326,6 @@
 ||adg1.minhtuan.name.vn^
 ||adguard.quydang.name.vn^
 ||phongg.vn^
-||dns.valbatos.pro.vn^
 ||dns.vietdns.vn^
 ||kids.vietdns.vn^
 ||adsl.viettel.vn^
@@ -3414,6 +3411,7 @@
 ||dns.333551.xyz^
 ||dns.354688.xyz^
 ||xjpdns.354688.xyz^
+||3dcosas.xyz^
 ||n.5201344.xyz^
 ||adguard2.546413.xyz^
 ||bwg.559299366.xyz^

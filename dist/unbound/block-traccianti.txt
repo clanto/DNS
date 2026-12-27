@@ -10681,6 +10681,7 @@
 *.click.bible.com
 *.app.biblelens.com
 *.bicepsanalytics.com
+*.bidfall.com
 *.bidgear.com
 *.bidgx.com
 *.bidminer.com
@@ -12023,6 +12024,7 @@
 *.tzgurwizule3.app.cardahealth.com
 *.6nwp0r33a71m.app.dev.cardahealth.com
 *.app.cardbaazi.com
+*.cardcoyote.com
 *.link.cardgamesbybicycle.com
 *.cardinalanalytx.com
 *.app.cardiovisual.com
@@ -24273,6 +24275,7 @@
 *.mansempire.com
 *.nid.mansionglobal.com
 *.oms.mansionglobal.com
+*.mansionroar.com
 *.jwvazl.mansurgavriel.com
 *.manthan.com
 *.manthansystems.com
@@ -24423,6 +24426,7 @@
 *.info.marshmsp.com
 *.info.marshpcs.com
 *.marsnextdoor.com
+*.marsnextstop.com
 *.podbooth.martela.com
 *.profiling.martela.com
 *.spaces.martela.com
@@ -30193,6 +30197,7 @@
 *.em6802.musesapp.com
 *.mushroomgods.com
 *.mushywaste.com
+*.musicactivists.com
 *.musicenforcer.com
 *.musicflashcard.com
 *.c.musicradio.com
@@ -30462,6 +30467,7 @@
 *.info.nahealth.com
 *.nahjshb2.com
 *.info.nai-consulting.com
+*.nailcal.com
 *.naillearn.com
 *.naivestatement.com
 *.dl.nalbes.com
@@ -30772,6 +30778,7 @@
 *.logger.nerdwallet.com
 *.nerdworldcon.com
 *.nerdydata.com
+*.nerdyflair.com
 *.metrics.nero.com
 *.nerotrk.com
 *.pine.nervecentral.com
@@ -36451,6 +36458,7 @@
 *.adebis.shinseibank.com
 *.metrics.shinseibank.com
 *.smetrics.shinseibank.com
+*.shinycreated.com
 *.ebis-tracking.shinyokohama-beauty.com
 *.shinypond.com
 *.api.trackship.shipengine.com
