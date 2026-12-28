@@ -348,7 +348,6 @@
 ||ventas-nautica.com.ar^
 ||yourproxy.com.ar^
 ||mercedes.gob.ar^
-||href.ar^
 ||ikhti.ar^
 ||istore.ar^
 ||surf.huapi.net.ar^
@@ -31211,6 +31210,7 @@
 ||unblock.de^
 ||unblock24.de^
 ||unblockproxy.de^
+||underswo.de^
 ||go.unibw.de^
 ||urlenco.de^
 ||urls-short.de^
@@ -66835,7 +66835,6 @@
 ||tinycut.io^
 ||tinyfy.io^
 ||tinyl.io^
-||tinyurll.io^
 ||tinyurls.io^
 ||tinyvid.io^
 ||tlsn.io^
@@ -68055,7 +68054,6 @@
 ||idch.link^
 ||idr108.link^
 ||imboost.link^
-||imlcc.link^
 ||inicio.link^
 ||inshort.link^
 ||ipdc.link^
@@ -69159,7 +69157,6 @@
 ||linkku.me^
 ||linknya.me^
 ||linko.me^
-||linkrjb.me^
 ||links2.me^
 ||linksa.me^
 ||linkscop.me^
@@ -72730,7 +72727,6 @@
 ||fast-box.net^
 ||fast-proxies.net^
 ||fastfreeproxy.net^
-||fastjpeg.net^
 ||fastleak.net^
 ||fastmania.net^
 ||fastp.net^
@@ -78470,6 +78466,7 @@
 ||spys.ru^
 ||sq6.ru^
 ||sr23.ru^
+||srtu.ru^
 ||capital.techbank.ru^
 ||tiplink.ru^
 ||tvoy-link.ru^
@@ -78870,7 +78867,6 @@
 ||abbr.site^
 ||abdn.site^
 ||ace777hitamasik.site^
-||adslinks.site^
 ||alturl.site^
 ||aqrba.site^
 ||as1ansl0t88.site^
@@ -116558,7 +116554,6 @@
 ||shout.to^
 ||skye.to^
 ||smr.to^
-||snapurl.to^
 ||sowl.to^
 ||split.to^
 ||spqr.to^
@@ -119943,7 +119938,6 @@
 ||url-s.xyz^
 ||urlfile.xyz^
 ||urlonline.xyz^
-||urlshort.xyz^
 ||usa-proxies.xyz^
 ||ushort.xyz^
 ||usinc.xyz^

@@ -641,6 +641,7 @@
 *.91vpn02.cfd
 *.bog-bot.cfd
 *.corehaze.cfd
+*.deep-henchman-excuse.cfd
 *.driftvibe.cfd
 *.gscloud.cfd
 *.hazepeak.cfd
@@ -10802,6 +10803,7 @@
 *.xtunnel.ru
 *.yarvio.ru
 *.yexmorio.ru
+*.doh.yspv.ru
 *.zenfario.ru
 *.zentuvia.ru
 *.zorlunet.ru
