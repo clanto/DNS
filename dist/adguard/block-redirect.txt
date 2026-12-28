@@ -183,6 +183,7 @@
 ||findmini.app^
 ||grey-sphere-536600.framer.app^
 ||gacor.app^
+||gosnip.app^
 ||hisc.app^
 ||i-mg.app^
 ||knz.app^
@@ -16337,7 +16338,6 @@
 ||free.centralog.com^
 ||surfme.centralpto.com^
 ||c.centralretail.com^
-||centratag.com^
 ||proxy.centreslinks.com^
 ||wwv.centreslinks.com^
 ||century21listing.com^
@@ -78893,7 +78893,6 @@
 ||gglink.site^
 ||glowin88.site^
 ||goday.site^
-||hisweb.site^
 ||inan.site^
 ||infs.site^
 ||islinks.site^

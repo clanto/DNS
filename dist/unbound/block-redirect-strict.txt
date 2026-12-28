@@ -21677,6 +21677,7 @@
 *.pooxe.com
 *.pop02.com
 *.popeproxy.com
+*.poprl.com
 *.popularpotato.com
 *.popvnn.com
 *.proxy.porksmash.com
@@ -32469,7 +32470,6 @@
 *.tel-u.ac.id
 *.s.ub.ac.id
 *.link.untirta.ac.id
-*.short-url.upr.ac.id
 *.agroforestri.id
 *.bca.id
 *.gjk.id
@@ -63156,7 +63156,6 @@
 *.iyc.life
 *.mainaku.life
 *.myduke.life
-*.nalo.life
 *.robloxgroup.life
 *.teeny.life
 *.e.lilly

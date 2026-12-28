@@ -42,7 +42,6 @@ adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
 adguard.alu.dog
-adguard.beliefanx.cn
 adguard.bitteeinbyte.de
 adguard.bonis.de
 adguard.bonsirven.eu
@@ -785,7 +784,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win

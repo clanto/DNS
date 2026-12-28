@@ -143,7 +143,6 @@ adguard.aminetwork.biz
 adguard.amscenter.net
 adguard.app.sabino.pro
 adguard.arafel.duckdns.org
-adguard.beliefanx.cn
 adguard.bitteeinbyte.de
 adguard.bonis.de
 adguard.bonsirven.eu
@@ -201,6 +200,7 @@ adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.mapor.co
 adguard.mcdrifter.de
+adguard.meddy94.de
 adguard.myddns.org
 adguard.nasaud.info
 adguard.neon0404.space
@@ -304,7 +304,6 @@ adhome.maige.fun
 adk.qcloud.work
 adl.adfilter.net
 admin-dns.unpak.ac.id
-admir21.ru
 adns.onlinetools.rocks
 adrubik.duckdns.org
 ads.hunga1k47.com
@@ -712,7 +711,6 @@ dns.acezy.top
 dns.adfreedns.org
 dns.adguard-dns.com
 dns.adguard.com
-dns.adguarddns.com
 dns.adnull.com
 dns.adriason.co.uk
 dns.aebas.com
@@ -1310,7 +1308,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1337,7 +1334,6 @@ dns.shecan.ir
 dns.shiza.foo
 dns.shrike.ru
 dns.sildom.me
-dns.simplylinux.ch
 dns.sindominio.net
 dns.sinhrofazotron.de
 dns.skous.dedyn.io
@@ -1766,6 +1762,8 @@ doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
+doh1.b-cdn.net
+doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -1845,7 +1843,6 @@ f4f.es
 facomunit.ddns.net
 family-filter-dns.cleanbrowsing.org
 family.adguard-dns.com
-family.adguarddns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
 family.dns.dremaxx.com
@@ -2213,7 +2210,6 @@ llk01.dnscry.pt
 local.sufly.top
 lomoff.spb.ru
 lon01.dnscry.pt
-look.xshentx.org
 lorc17-dns.komeho.info
 lordsalty.com
 los02.dnscry.pt
@@ -2238,7 +2234,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2777,7 +2772,6 @@ thaibksri.duckdns.org
 theadblocksg.duckdns.org
 thefamilypuls.com
 thenotionplus.top
-thxvv.ru
 tia01.dnscry.pt
 tiar.app
 tienpham.id.vn
@@ -2840,7 +2834,6 @@ unasw.eu
 uncensored.freedns.controld.com
 uncensoreddns.org
 unfiltered.adguard-dns.com
-unfiltered.adguarddns.com
 unfiltered.joindns4.eu
 unicast.censurfridns.dk
 unicast.censurfridns.nu
@@ -2903,7 +2896,6 @@ vds2380673.my-ihor.ru
 vdskn.duckdns.org
 vdsn-nl-2.azatmutq.com
 vendetta.pekoron.ru
-veraris.online
 vernikpro.ru
 vie01.dnscry.pt
 vihoma.name
