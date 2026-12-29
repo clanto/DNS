@@ -1786,6 +1786,7 @@
 *.webhop.org
 *.webredirect.org
 *.whyi.org
+*.wificam.org
 *.wifizone.org
 *.xname.org
 *.yi.org

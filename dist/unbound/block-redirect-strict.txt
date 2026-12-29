@@ -28679,7 +28679,6 @@
 *.unblockyoutube.eu
 *.uncensor.eu
 *.unlockthenet.eu
-*.url4.eu
 *.urls-shortener.eu
 *.usaproxy.eu
 *.usproxies.eu
@@ -62615,7 +62614,6 @@
 *.shre.ink
 *.sliml.ink
 *.superbl.ink
-*.teratai888.ink
 *.tinyl.ink
 *.zat.ink
 *.0ln.io
@@ -72296,6 +72294,7 @@
 *.safesurf.ua.tc
 *.vi.tc
 *.ws.tc
+*.antinawala.team
 *.douyin.team
 *.bestproxy.tech
 *.bypassproxy.tech

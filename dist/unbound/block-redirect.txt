@@ -1472,6 +1472,7 @@
 *.iam.builders
 *.proxy.business
 *.klikmodus.buzz
+*.redirectthisclick.buzz
 *.zap.buzz
 *.b.bw
 *.s.bw
@@ -28639,6 +28640,7 @@
 *.tryaiseo.com
 *.trybitly.com
 *.trycatchme.com
+*.tryedesign.com
 *.trymongodb.com
 *.trynggi.com
 *.tryproxy.com
@@ -75794,6 +75796,7 @@
 *.s.apc.org
 *.apecinvest.org
 *.apertibumn.org
+*.apiguinee.org
 *.appleproxy.org
 *.ar7.org
 *.archla.org
@@ -75936,6 +75939,7 @@
 *.cgiproxy.org
 *.chandan.org
 *.c.channelflow.org
+*.link.chanrobotics.org
 *.0blocked.chat-on-line.org
 *.chatyeri.org
 *.credit.cheatsrevolution.org

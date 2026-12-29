@@ -4,7 +4,6 @@
 1.dns.noridev.moe
 1.rdnls.ru
 1.rock-review.ru
-10.ln7371.top
 123000123.xyz
 14921004.xyz
 1735r.ru
@@ -272,9 +271,7 @@ adguard01.zitronen-server.de
 adguard02.dns.infrapod.nl
 adguard02.infrapod.nl
 adguard1.bonis.de
-adguard1.jsanagustin.net
 adguard1.leadmon.net
-adguard1.njy.jsanagustin.net
 adguard1.unima.ac.id
 adguard113.duckdns.org
 adguard2.ayrespace.cc
@@ -391,6 +388,7 @@ ams02.dnscry.pt
 ams03.dnscry.pt
 an81.ddns.net
 an81dns.ru
+ananas-ns2.duckdns.org
 ancv.sytes.net
 andrewnw.xyz
 andryk111.duckdns.org
@@ -1055,6 +1053,7 @@ dns.jmore.dev
 dns.joey01245.nl
 dns.johndave.me
 dns.joindns4.in
+dns.jsd.web.id
 dns.juancamos.com
 dns.jucker.engineering
 dns.jundev.org
@@ -1307,7 +1306,6 @@ dns.rubyfish.cn
 dns.rusmila.top
 dns.safesurfer.co.nz
 dns.sainternet.xyz
-dns.sales-kbr.online
 dns.sarak.as
 dns.sarakas.net
 dns.sarilouis.com
@@ -1711,7 +1709,6 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nudns.com
@@ -2232,10 +2229,6 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
-mask-canary.icloud.com
-mask-h2.icloud.com
-mask.apple-dns.net
-mask.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org
@@ -2278,6 +2271,7 @@ msudom.com
 muc01.dnscry.pt
 muli.stusta.mhn.de
 multeng.ydns.eu
+multi.dns.marbledfennec.net
 muppy.pnamae.com
 muxyuji.ru
 mx1.laoxiao789.com

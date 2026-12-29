@@ -370,7 +370,6 @@
 *.meloo.bond
 *.vcsa.goodfox.com.br
 *.vpn.adrielso.tec.br
-*.bigdihuptheahh.buzz
 *.latiao.buzz
 *.shadowrocket.buzz
 *.unblocked.buzz
@@ -615,7 +614,6 @@
 *.unblocked2.cc
 *.unblocker.cc
 *.uproxy.cc
-*.utube.cc
 *.v2cvipaff.cc
 *.v2ny.cc
 *.v2plus.cc
@@ -639,9 +637,7 @@
 *.yepfast.cc
 *.proxies.center
 *.91vpn02.cfd
-*.bog-bot.cfd
 *.corehaze.cfd
-*.deep-henchman-excuse.cfd
 *.driftvibe.cfd
 *.gscloud.cfd
 *.hazepeak.cfd
@@ -878,6 +874,8 @@
 *.qertcij.cn
 *.qingmangqw.cn
 *.qingtongxiaai.cn
+*.scienceforkids.saahee.cn
+*.pojkldfsdn.sdjkfnm.saahee.cn
 *.smfqhpw.cn
 *.spbyjzu.cn
 *.sqijlpe.cn
@@ -1467,6 +1465,7 @@
 *.api-flowercloud.com
 *.api-gogles.com
 *.apidagecloud.com
+*.apk-kuailian.com
 *.aplusvpn.com
 *.apolloskeep.com
 *.aportvpn.com
@@ -1807,20 +1806,14 @@
 *.boostqz.com
 *.boowuu.com
 *.mathislif.e.bostoncareercounselor.com
-*.scienc.eislife.bostoncareercounselor.com
 *.g.eometryislife.bostoncareercounselor.com
-*.mathisli.fe.bostoncareercounselor.com
 *.freedih.bostoncareercounselor.com
-*.geometryislife.bostoncareercounselor.com
 *.sc.ienceislife.bostoncareercounselor.com
 *.mathisl.ife.bostoncareercounselor.com
-*.science.islife.bostoncareercounselor.com
 *.login.bostoncareercounselor.com
 *.mathislife.bostoncareercounselor.com
 *.school.bostoncareercounselor.com
 *.studystuff.bostoncareercounselor.com
-*.thatswhattheywantyoutothink.bostoncareercounselor.com
-*.ma.thislife.bostoncareercounselor.com
 *.botvpntype.com
 *.lenz.bouncers4rent.com
 *.bqinoiq.com
@@ -2235,7 +2228,6 @@
 *.domogu.com
 *.doneverdrop.com
 *.gpthinker.donghaiji.com
-*.toocoolforschool.donhoo.com
 *.doniuniu.com
 *.donpv.com
 *.donwloda.com
@@ -2329,6 +2321,7 @@
 *.eajigz44.com
 *.earnapp.com
 *.earthvpn.com
+*.httpdns.nie.easebar.com
 *.5656io.easterndns.com
 *.aaaaaaaaaaaaaaaaa.easterndns.com
 *.akadekukimotiiiiii.easterndns.com
@@ -2961,6 +2954,7 @@
 *.fortuitousio.com
 *.fortvpn.com
 *.forwardproxie.com
+*.foxyvpnshop.com
 *.fqmfwhpx.com
 *.fqoqehwib.com
 *.fralcks.com
@@ -4322,6 +4316,7 @@
 *.netdefenderpro.com
 *.files-slickvpn.netdna-ssl.com
 *.luminati-holanetworksltd.netdna-ssl.com
+*.httpdns.nie.netease.com
 *.netexplores.com
 *.netpioneeres.com
 *.gyatt.networkguru.com
@@ -4709,6 +4704,7 @@
 *.proxysocks5.com
 *.proxystride.com
 *.proxysupply.com
+*.proxytea.com
 *.proxytitan.com
 *.proxytoplay.com
 *.proxyts.com
@@ -6095,6 +6091,7 @@
 *.parsaw1.cyou
 *.olamo.rafkado-co.cyou
 *.ropavaporopav.cyou
+*.www-proxy.tykki.cyou
 *.v2rayng.cyou
 *.wavemesh.cyou
 *.ziyun.cyou
@@ -6357,6 +6354,7 @@
 *.proxyvpn.eu
 *.usaip.eu
 *.wayen.eu
+*.wtools.eu
 *.emmett.ydns.eu
 *.endis.ydns.eu
 *.poobungus.ydns.eu
@@ -6527,7 +6525,6 @@
 *.proxymaster.help
 *.psiphonvpn.help
 *.rayvpn.help
-*.safevpn.help
 *.seed4me.help
 *.sigmavpn.help
 *.slovovpn.help
@@ -6568,7 +6565,6 @@
 *.vpnmax.help
 *.vpnnow.help
 *.vpnone.help
-*.vpnpc.help
 *.vpnplus.help
 *.vpnprice.help
 *.vpnproxyspeed.help
@@ -6647,6 +6643,7 @@
 *.bebra.id
 *.akashiro.co.id
 *.hax.co.id
+*.hcpss.keriss.co.id
 *.sammyspawnedhotspot.keriss.co.id
 *.httpdns.seabank.co.id
 *.croxyproxy.id
@@ -6655,6 +6652,7 @@
 *.vpnto.bhadrikais.my.id
 *.croxyproxy.my.id
 *.jagoanip.my.id
+*.jazz-band-goated.malam.or.id
 *.proxycroxyid.id
 *.proxygratis.id
 *.unblocked.id
@@ -6773,7 +6771,6 @@
 *.greatfirevpn.info
 *.greenpass.info
 *.gamgasyoppakuteri-zenttodabi.gslb.info
-*.happydata.info
 *.hdmn.info
 *.hellovpn.info
 *.hide-my-name.info
@@ -9559,6 +9556,7 @@
 *.clashvpn.online
 *.classroomip.online
 *.cordkit.online
+*.counttimes.online
 *.croxproxy.online
 *.digitalproxyagent.online
 *.durev-connect.online
@@ -9649,7 +9647,6 @@
 *.yuyan.online
 *.ywtm5afvcjjihelual.online
 *.zgcon.online
-*.zkcfi3szz.online
 *.zwskk3lczgjwug3hzpd.online
 *.ktm.ooo
 *.kuailian.ooo
@@ -9715,6 +9712,7 @@
 *.brooklyndancefestival.org
 *.blooket.broomleigh.org
 *.goguardian.broomleigh.org
+*.linewize.broomleigh.org
 *.schoolwork.broomleigh.org
 *.bropay.org
 *.browpay.org
@@ -9736,7 +9734,6 @@
 *.canlite.org
 *.cantfindme.org
 *.canvasarts.org
-*.careersandjobs.org
 *.1003957851.rsc.cdn77.org
 *.1007440730.rsc.cdn77.org
 *.1008868842.rsc.cdn77.org
@@ -10803,7 +10800,6 @@
 *.xtunnel.ru
 *.yarvio.ru
 *.yexmorio.ru
-*.doh.yspv.ru
 *.zenfario.ru
 *.zentuvia.ru
 *.zorlunet.ru
@@ -10861,13 +10857,11 @@
 *.vpn-tw.teng.sh
 *.vanyavpn.sh
 *.vpn.sh
-*.2805hammandrive.shop
 *.9sskdjs.shop
 *.adfgawidhioawjd.shop
 *.an-online.shop
 *.ayucloud.shop
 *.beibeicloud.shop
-*.bigdih.shop
 *.chaoyue.shop
 *.corefzl.shop
 *.cyberroast.shop
@@ -11155,6 +11149,7 @@
 *.bolt-backup.binarybrains.today
 *.getapp.today
 *.hmn.today
+*.wilway.today
 *.ehi.tools
 *.expressvpn.tools
 *.algebra.myaddr.tools
