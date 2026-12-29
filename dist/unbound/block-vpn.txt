@@ -642,7 +642,6 @@
 *.gscloud.cfd
 *.hazepeak.cfd
 *.interdoge.cfd
-*.nowgg.cfd
 *.shanhai.cfd
 *.sxkuailian.cfd
 *.ughhhhcuminmedaddypleaseimsofuckingwetaughhh.cfd
@@ -843,6 +842,7 @@
 *.ctkangh.cn
 *.d807c4.cn
 *.dlhkand.cn
+*.effuz.cn
 *.emjay.cn
 *.faxknz.cn
 *.fnjjn.cn
@@ -876,6 +876,7 @@
 *.qingtongxiaai.cn
 *.scienceforkids.saahee.cn
 *.pojkldfsdn.sdjkfnm.saahee.cn
+*.cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
 *.smfqhpw.cn
 *.spbyjzu.cn
 *.sqijlpe.cn
@@ -1805,13 +1806,8 @@
 *.boostnet4.com
 *.boostqz.com
 *.boowuu.com
-*.mathislif.e.bostoncareercounselor.com
-*.g.eometryislife.bostoncareercounselor.com
 *.freedih.bostoncareercounselor.com
-*.sc.ienceislife.bostoncareercounselor.com
-*.mathisl.ife.bostoncareercounselor.com
 *.login.bostoncareercounselor.com
-*.mathislife.bostoncareercounselor.com
 *.school.bostoncareercounselor.com
 *.studystuff.bostoncareercounselor.com
 *.botvpntype.com
@@ -5674,6 +5670,7 @@
 *.vpnunlimited.com
 *.vpnunlimitedapp.com
 *.vpnuse.com
+*.vpnv2ray.com
 *.vpnv6.com
 *.vpnvip.com
 *.antispam.vpnvps.com
@@ -6457,7 +6454,6 @@
 *.ipprotectionauth.goog
 *.onion.gq
 *.unblocked.green
-*.cb.gripe
 *.pancakes.group
 *.statsnet.group
 *.bebra.gs
@@ -6498,7 +6494,6 @@
 *.herovpn.help
 *.hidevpn.help
 *.hit-vpn.help
-*.hotvpn.help
 *.howvpn.help
 *.igenuinelyneed.help
 *.iknowthemethods.help
@@ -6508,7 +6503,6 @@
 *.lastvpn.help
 *.lightspeedsystems.help
 *.lumenvpn.help
-*.mikrotikvpn.help
 *.myproxy.help
 *.nahidontneed.help
 *.newvpn.help
@@ -6648,10 +6642,12 @@
 *.httpdns.seabank.co.id
 *.croxyproxy.id
 *.croxyproxy1.id
+*.dnsbaru.id
 *.howdy.id
 *.vpnto.bhadrikais.my.id
 *.croxyproxy.my.id
 *.jagoanip.my.id
+*.netaver.my.id
 *.jazz-band-goated.malam.or.id
 *.proxycroxyid.id
 *.proxygratis.id
@@ -6669,7 +6665,6 @@
 *.dns-fra.imo.im
 *.dns-sgp.imo.im
 *.dns-sjc.imo.im
-*.kuailian.im
 *.nordvpn.im
 *.supervpn.im
 *.uku.im
@@ -6757,7 +6752,6 @@
 *.fastfetch.info
 *.fasttime.info
 *.fatcatcloud.info
-*.feijicloud.info
 *.flux3ni5o.info
 *.fluxmxd18.info
 *.fortniters.info
@@ -6778,6 +6772,7 @@
 *.hidemyname.info
 *.hidemyurl.info
 *.hidethe.info
+*.hidevpn.info
 *.hidexx.info
 *.hidxmy.info
 *.hixxxx.info
@@ -7269,7 +7264,6 @@
 *.www-yt.nikooo.ir
 *.parsazr.ir
 *.persianreserve.ir
-*.1.petros-m.ir
 *.pouyatx.ir
 *.ryanprojects.ir
 *.www-8.shaammy.ir
@@ -10573,6 +10567,7 @@
 *.ziboard.pro
 *.zoog.pro
 *.dnscry.pt
+*.bore.pub
 *.anonto.pw
 *.azzico.pw
 *.bebra.pw
@@ -12153,7 +12148,6 @@
 *.templevpn.xyz
 *.testdomainname.xyz
 *.testred.xyz
-*.themathoffun.xyz
 *.thesleepineed.xyz
 *.tiptopvpn.xyz
 *.torvexiano.xyz

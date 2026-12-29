@@ -3026,6 +3026,7 @@
 *.doh.xorlet.ru
 *.dns.yandex.ru
 *.ns6.ygy.ru
+*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.d.zhanchuraevv.ru
@@ -3163,7 +3164,6 @@
 *.jimmyshjj.top
 *.ad.kccsl.top
 *.blog.kimiblock.top
-*.lesuo.top
 *.10.ln7371.top
 *.xm.ln7371.top
 *.an.loliconapp.top
@@ -3194,7 +3194,6 @@
 *.wankey.top
 *.bwh.why4free.top
 *.wiqi.top
-*.xholgm.top
 *.agh.xinfeng16m.top
 *.dns.ycode.top
 *.dns.yingroad.top

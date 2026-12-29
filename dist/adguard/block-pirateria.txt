@@ -55,6 +55,7 @@
 ||fzmovies.africa^
 ||guardaserie.africa^
 ||hdmovie2.africa^
+||multicanais.africa^
 ||soap2day.africa^
 ||streamingcommunity.africa^
 ||torrentincubator.africa^
@@ -74,6 +75,7 @@
 ||yts.ag^
 ||123movies.agency^
 ||allmovieshub.agency^
+||cb01one.agency^
 ||cineblog01.agency^
 ||ekinox.agency^
 ||filmoflix.agency^
@@ -154,6 +156,7 @@
 ||dizipal153.app^
 ||dunia21.app^
 ||fdownload.app^
+||filmapik.app^
 ||filmapik21.app^
 ||findmeanime.app^
 ||flemmix.app^
@@ -270,6 +273,8 @@
 ||torrentkitty.app^
 ||torrently.app^
 ||torrentmac.app^
+||torrentpool.app^
+||torrentstreamer.app^
 ||torrentz2.app^
 ||tweakhome.app^
 ||uhdmovies.app^
@@ -452,6 +457,7 @@
 ||moviesleech.art^
 ||multicanaistv.art^
 ||multimovies.art^
+||mycima.art^
 ||myflixer.art^
 ||myflixerz.art^
 ||na-kraju-lordfilm.art^
@@ -887,6 +893,7 @@
 ||skymovieshd.band^
 ||streaming-community.band^
 ||streamingcommunityz.band^
+||watchmovierulz.band^
 ||123movies.bar^
 ||123movies9.bar^
 ||123moviesfree.bar^
@@ -1345,6 +1352,7 @@
 ||multicanaistv.best^
 ||mycima.best^
 ||myflixer.best^
+||myflixerz.best^
 ||rfc5746.mywaifu.best^
 ||tracker.mywaifu.best^
 ||pelisflix.best^
@@ -1379,6 +1387,7 @@
 ||yesmoviestv.best^
 ||yomovies.best^
 ||z-library.best^
+||zonetelechargement.best^
 ||123movies.bet^
 ||123movieshub.bet^
 ||123moviess.bet^
@@ -1448,6 +1457,7 @@
 ||soap2day.bid^
 ||solarmovie.bid^
 ||streamcloud.bid^
+||streaming-communityz.bid^
 ||streamingcommunityz.bid^
 ||torrent9.bid^
 ||torrent911.bid^
@@ -1595,7 +1605,6 @@
 ||french-stream.biz^
 ||french-streams.biz^
 ||frenchstream.biz^
-||futbollibregol.biz^
 ||gangsterllend-lordfilm.biz^
 ||gidonline.biz^
 ||gidonline-hd.biz^
@@ -2560,6 +2569,7 @@
 ||watchmovierulz.blog^
 ||yesmovies.blog^
 ||z-library.blog^
+||zlibrary.blog^
 ||zone-telechargement.blog^
 ||9anime.blue^
 ||coflix.blue^
@@ -2580,6 +2590,7 @@
 ||wawacity.blue^
 ||0123movies.boats^
 ||123movies.boats^
+||123moviesfree.boats^
 ||1moviesfd.boats^
 ||altadefinizione-01.boats^
 ||altadefinizionegratis.boats^
@@ -2669,6 +2680,7 @@
 ||flemmix.bond^
 ||fmoviess.bond^
 ||free-telecharger.bond^
+||free123movies.bond^
 ||gomovies.bond^
 ||guardaserie.bond^
 ||hdlordfilm100.bond^
@@ -2730,6 +2742,7 @@
 ||soccerstreams.bond^
 ||solarmovies.bond^
 ||streaming-community.bond^
+||streaming-communityz.bond^
 ||streamingcommunityz.bond^
 ||streamm4u.bond^
 ||tanti-film.bond^
@@ -3134,6 +3147,7 @@
 ||sled-chikatilo-lordfilm.buzz^
 ||smersh-lordfilm.buzz^
 ||soap2day-1.buzz^
+||soap2day-x.buzz^
 ||soap2day1.buzz^
 ||soap2dayhd.buzz^
 ||soap2days.buzz^
@@ -3260,6 +3274,7 @@
 ||upawg.ca^
 ||yesmovies.ca^
 ||movies.zsw.ca^
+||5movierulz2.cab^
 ||9kmovies.cab^
 ||cineby.cab^
 ||fmovies.cab^
@@ -3282,6 +3297,7 @@
 ||fmovies.cafe^
 ||frenchstream.cafe^
 ||hdfilme.cafe^
+||kkiste.cafe^
 ||megakino.cafe^
 ||motchill.cafe^
 ||motchilltv.cafe^
@@ -3342,6 +3358,7 @@
 ||anna-karenina-lordfilm.cam^
 ||anxious-people-lordfilm.cam^
 ||apex-lordfilm.cam^
+||apocalypse-z-lordfilm.cam^
 ||apocalypto-lordfilm.cam^
 ||aqua-man-lordfilm.cam^
 ||aquaman-lordfilm.cam^
@@ -3351,6 +3368,7 @@
 ||austinpowers-lordfilm.cam^
 ||avatar-lordfilm.cam^
 ||avatars-pandora-lordfilm.cam^
+||avengers-doomsday-lordfilm.cam^
 ||backrooms-lordfilm.cam^
 ||backtothefuture-lordfilm.cam^
 ||bad-day-lordfilm.cam^
@@ -3380,6 +3398,7 @@
 ||bridget-jones-lordfilm.cam^
 ||brother-bear-lordfilm.cam^
 ||brothers-lordfilm.cam^
+||bullet-train-lordfilm.cam^
 ||bunker-lordfilm.cam^
 ||cabin-in-woods-lordfilm.cam^
 ||captain-america-lordfilm.cam^
@@ -3425,6 +3444,7 @@
 ||cop-beverly-hills-lordfilm.cam^
 ||covenant-lordfilm.cam^
 ||coyote-vs-acme-lordfilm.cam^
+||coyotevsacme-lordfilm.cam^
 ||craft-lordfilm.cam^
 ||crawlers-lordfilm.cam^
 ||crazy-stupid-love-lordfilm.cam^
@@ -3485,6 +3505,7 @@
 ||fantastic-four-lordfilm.cam^
 ||fast-and-furious-lordfilm.cam^
 ||ferris-buellers-day-lordfilm.cam^
+||fifth-element-lordfilm.cam^
 ||fifty-shades-grey-lordfilm.cam^
 ||fight-club-lordfilm.cam^
 ||film-pertutti.cam^
@@ -3517,6 +3538,7 @@
 ||frenchstreams.cam^
 ||frenchstreamtv.cam^
 ||frozen-lordfilm.cam^
+||fury-lordfilm.cam^
 ||gabriel-s-inferno-lordfilm.cam^
 ||gallerist-lordfilm.cam^
 ||game-lordfilm.cam^
@@ -3527,6 +3549,7 @@
 ||ghost-soldier-lordfilm.cam^
 ||ghostbusters-lordfilm.cam^
 ||gladiator-lordfilm.cam^
+||glass-lordfilm.cam^
 ||godfather-lordfilm.cam^
 ||godzilla-minus-lordfilm.cam^
 ||gogo-flix.cam^
@@ -3540,6 +3563,7 @@
 ||good-will-hunting-lordfilm.cam^
 ||gophie.cam^
 ||gran-torino-lordfilm.cam^
+||great-wall-lordfilm.cam^
 ||greatest-showman-lordfilm.cam^
 ||green-book-lordfilm.cam^
 ||green-mile-lordfilm.cam^
@@ -3563,6 +3587,7 @@
 ||hdmoviehubs.cam^
 ||hdmovieshub.cam^
 ||heads-of-state-lordfilm.cam^
+||heart-of-the-beast-lordfilm.cam^
 ||heat-lordfilm.cam^
 ||hercule-poirot-lordfilm.cam^
 ||hereditary-lordfilm.cam^
@@ -3579,6 +3604,7 @@
 ||how-to-train-your-dragon-lordfilm.cam^
 ||howlsmovingcastle-lordfilm.cam^
 ||hunger-games-lordfilm.cam^
+||hunger-games-sunrise-reaping-lordfilm.cam^
 ||hungergames-lordfilm.cam^
 ||hunt-lordfilm.cam^
 ||hunting-season-lordfilm.cam^
@@ -3634,6 +3660,7 @@
 ||kung-fu-panda-lordfilm.cam^
 ||kung-fy-panda-lordfilms.cam^
 ||l-on-lordfilm.cam^
+||la-bola-negra-lordfilm.cam^
 ||lady-and-tramp-lordfilm.cam^
 ||land-before-time-lordfilm.cam^
 ||lanterns-lordfilm.cam^
@@ -3643,8 +3670,10 @@
 ||last-samurai-lordfilm.cam^
 ||lastsamurai-lordfilm.cam^
 ||law-abiding-citizen-lordfilm.cam^
+||lawabidingcitizen-lordfilm.cam^
 ||legally-blonde-lordfilm.cam^
 ||legend-2015-lordfilm.cam^
+||leon-professional-lordfilm.cam^
 ||libgen.cam^
 ||life-is-beautiful-lordfilm.cam^
 ||life-lordfilm.cam^
@@ -3675,7 +3704,9 @@
 ||love-actually-lordfilm.cam^
 ||love-hypothesis-lordfilm.cam^
 ||love-me-love-me-lordfilm.cam^
+||lovehypothesis-lordfilm.cam^
 ||lovely-bones-lordfilm.cam^
+||lucy-lordfilm.cam^
 ||luke-skywalker-lordfilm.cam^
 ||m4ufree.cam^
 ||mad-max-lordfilm.cam^
@@ -3686,6 +3717,7 @@
 ||mamma-mia-lordfilm.cam^
 ||man-on-fire-lordfilm.cam^
 ||man-with-the-bag-lordfilm.cam^
+||martian-lordfilm.cam^
 ||marvel-avengers-lordfilm.cam^
 ||maserati-brothers-lordfilm.cam^
 ||mask-lordfilm.cam^
@@ -3735,6 +3767,7 @@
 ||mycima.cam^
 ||myflixer.cam^
 ||myflixers.cam^
+||naked-gun-lordfilm.cam^
 ||narnia-lordfilm.cam^
 ||netmirror.cam^
 ||neverending-story-lordfilm.cam^
@@ -3759,15 +3792,20 @@
 ||one-night-only-lordfilm.cam^
 ||only-pickpocket-lordfilm.cam^
 ||ono-derry-lordfilm.cam^
+||onslaught-lordfilm.cam^
 ||onward-lordfilm.cam^
 ||open-season-lordfilm.cam^
 ||operationnapoleon-lordfilm.cam^
 ||oppenheimer-lordfilm.cam^
 ||other-mommy-lordfilm.cam^
+||othermommy-lordfilm.cam^
 ||pacany-lordfilm.cam^
 ||pacific-rim-lordfilm.cam^
 ||paper-tiger-lordfilm.cam^
+||papillon-lordfilm.cam^
 ||parasite-lordfilm.cam^
+||passengers-lordfilm.cam^
+||peeta-mellark-lordfilm.cam^
 ||pelisflix1.cam^
 ||pelisflix20.cam^
 ||pelisflix200.cam^
@@ -3787,6 +3825,7 @@
 ||prestige-lordfilm.cam^
 ||pretty-woman-lordfilm.cam^
 ||pride-prejudice-lordfilm.cam^
+||primetime-lordfilm.cam^
 ||princess-and-frog-lordfilm.cam^
 ||prisoners-lordfilm.cam^
 ||prmovies.cam^
@@ -3812,6 +3851,7 @@
 ||requiem-dream-lordfilm.cam^
 ||resident-evil-2002-lordfilm.cam^
 ||resident-evil-lordfilm.cam^
+||residentevil-lordfilm.cam^
 ||ripd-lordfilm.cam^
 ||river-lordfilm.cam^
 ||road-house-lordfilm.cam^
@@ -3822,6 +3862,7 @@
 ||runaway-bride-lordfilm.cam^
 ||runner-lordfilm.cam^
 ||rush-hour-lordfilm.cam^
+||rush-lordfilm.cam^
 ||santa-clause-lordfilm.cam^
 ||saving-ryan-lordfilm.cam^
 ||saw-lordfilm.cam^
@@ -3877,6 +3918,7 @@
 ||streamingcommunitys.cam^
 ||streamingcommunityz.cam^
 ||street-fighter-lordfilm.cam^
+||streetfighter-lordfilm.cam^
 ||suicide-squad-lordfilm.cam^
 ||super-8-lordfilm.cam^
 ||super-mario-lordfilm.cam^
@@ -3897,25 +3939,31 @@
 ||the-2012-lordfilm.cam^
 ||the-300-lordfilm.cam^
 ||the-accountant-lordfilm.cam^
+||the-clayface-lordfilm.cam^
 ||the-conjuring-lordfilm.cam^
 ||the-foreigner-lordfilm.cam^
 ||the-godfather-lordfilm.cam^
 ||the-housemaid-lordfilm.cam^
 ||the-ink-lordfilm.cam^
+||the-mayday-lordfilm.cam^
 ||the-mummy-lordfilm.cam^
 ||the-patriot-lordfilm.cam^
 ||the-physician-lordfilm.cam^
+||the-shining-lordfilm.cam^
 ||the-witch-lordfilm.cam^
 ||themoviesmod.cam^
 ||thing-lordfilm.cam^
 ||thor-lordfilm.cam^
 ||three-billboards-lordfilm.cam^
+||thunderbolts-lordfilm.cam^
 ||tinker-bell-lordfilm.cam^
 ||titanic-lordfilm.cam^
 ||tomorrow-war-lordfilm.cam^
 ||top-gun-lordfilm.cam^
 ||topgun-lordfilm.cam^
+||torrent.cam^
 ||torrent9.cam^
+||torrent911.cam^
 ||torrentkitty.cam^
 ||torrentpharma.cam^
 ||totalsportek.cam^
@@ -3935,6 +3983,7 @@
 ||uidzhi-lordfilm.cam^
 ||ukroschenie-stroptivogo-lordfilm.cam^
 ||unblockit.cam^
+||up-lordfilm.cam^
 ||uprising-lordfilm.cam^
 ||us-lordfilm.cam^
 ||usual-suspects-lordfilm.cam^
@@ -3946,6 +3995,7 @@
 ||vegamoviess.cam^
 ||venom-lordfilm.cam^
 ||verhdlink.cam^
+||verity-lordfilm.cam^
 ||victorian-psycho-lordfilm.cam^
 ||victorianpsycho-lordfilm.cam^
 ||vidmoly.cam^
@@ -3982,7 +4032,9 @@
 ||xalaflix-vf.cam^
 ||xalaflixi.cam^
 ||ya-plyuyu-na-vashi-mogily-lordfilm.cam^
+||yggtorrent.cam^
 ||you-can-see-everything-lordfilm.cam^
+||youcanseeeverything-lordfilm.cam^
 ||your-name-lordfilm.cam^
 ||zero-ad-lordfilm.cam^
 ||zero-d-the-birth-of-christ-lordfilm.cam^
@@ -4027,6 +4079,7 @@
 ||streaming-community.cards^
 ||streamingcommunityz.cards^
 ||twimg.cards^
+||xalaflix.cards^
 ||yomovies.cards^
 ||bollyflix.care^
 ||filmyfly.care^
@@ -4087,6 +4140,7 @@
 ||laroza.casa^
 ||laroza1.casa^
 ||larozaa.casa^
+||libgen.casa^
 ||lordfilma.casa^
 ||lordfilms.casa^
 ||lordfilmsi.casa^
@@ -4431,6 +4485,7 @@
 ||torrentlife.cc^
 ||archive.torrentonline.cc^
 ||coeus.torrentonline.cc^
+||hidden.torrentonline.cc^
 ||node01.torrentonline.cc^
 ||obey.torrentonline.cc^
 ||whybother.torrentonline.cc^
@@ -4514,6 +4569,7 @@
 ||myflixter.center^
 ||pelisflix1.center^
 ||pelisflix200.center^
+||prmovies.center^
 ||soap2day.center^
 ||sportsurge.center^
 ||streaming-community.center^
@@ -5711,25 +5767,67 @@
 ||lookmoviefoundation.cfd^
 ||lookmovietv.cfd^
 ||lordfilm-2027.cfd^
+||lordfilm-abie.cfd^
+||lordfilm-acp.cfd^
 ||lordfilm-actor.cfd^
+||lordfilm-ad.cfd^
+||lordfilm-af.cfd^
+||lordfilm-agal.cfd^
+||lordfilm-alf.cfd^
+||lordfilm-alfy.cfd^
+||lordfilm-all.cfd^
+||lordfilm-amey.cfd^
+||lordfilm-ami.cfd^
+||lordfilm-amir.cfd^
+||lordfilm-aml.cfd^
+||lordfilm-amon.cfd^
+||lordfilm-and.cfd^
+||lordfilm-anne.cfd^
+||lordfilm-anta.cfd^
+||lordfilm-apse.cfd^
+||lordfilm-bahr.cfd^
+||lordfilm-cfdm.cfd^
 ||lordfilm-club.cfd^
 ||lordfilm-detective.cfd^
 ||lordfilm-family-2026.cfd^
 ||lordfilm-hd.cfd^
 ||lordfilm-horror-2026.cfd^
+||lordfilm-ico.cfd^
 ||lordfilm-istinaya-krasota.cfd^
 ||lordfilm-love-2026.cfd^
 ||lordfilm-master.cfd^
 ||lordfilm-movie.cfd^
+||lordfilm-moy.cfd^
 ||lordfilm-music.cfd^
 ||lordfilm-pak.cfd^
+||lordfilm-phd.cfd^
+||lordfilm-pon.cfd^
+||lordfilm-pry.cfd^
+||lordfilm-pub.cfd^
 ||lordfilm-rasplata.cfd^
+||lordfilm-ray.cfd^
+||lordfilm-rpd.cfd^
 ||lordfilm-scifi-2026.cfd^
+||lordfilm-sel.cfd^
+||lordfilm-sen.cfd^
 ||lordfilm-serialfun.cfd^
 ||lordfilm-sherlock.cfd^
 ||lordfilm-sixseven.cfd^
 ||lordfilm-smotret-2026.cfd^
+||lordfilm-sob.cfd^
 ||lordfilm-tachki.cfd^
+||lordfilm-tam.cfd^
+||lordfilm-thy.cfd^
+||lordfilm-wat.cfd^
+||lordfilm-wed.cfd^
+||lordfilm-wee.cfd^
+||lordfilm-why.cfd^
+||lordfilm-yaw.cfd^
+||lordfilm-yeh.cfd^
+||lordfilm-yet.cfd^
+||lordfilm-zed.cfd^
+||lordfilm-zst.cfd^
+||lordfilm-zuz.cfd^
 ||lordfilm1.cfd^
 ||lordfilm2.cfd^
 ||lordfilm2027.cfd^
@@ -5780,6 +5878,7 @@
 ||lordfilmguiding.cfd^
 ||lordfilmhdcola.cfd^
 ||lordfilmhdzall.cfd^
+||lordfilmherring.cfd^
 ||lordfilmhuff.cfd^
 ||lordfilmignition.cfd^
 ||lordfilmivk.cfd^
@@ -7859,6 +7958,7 @@
 ||movierulz.charity^
 ||soap2day.charity^
 ||streaming-community.charity^
+||streamingcommunityz.charity^
 ||0123movies.chat^
 ||cineby.chat^
 ||coflix.chat^
@@ -7868,6 +7968,7 @@
 ||multicanaishd.chat^
 ||mycima.chat^
 ||putlocker.chat^
+||skymovieshd.chat^
 ||streaming-community.chat^
 ||streamingcommunity.chat^
 ||streamingcommunityz.chat^
@@ -7908,6 +8009,7 @@
 ||xalaflix.christmas^
 ||yesmovies.christmas^
 ||futemax.church^
+||hdmoviehub.church^
 ||multicanaishd.church^
 ||streamingcommunityz.church^
 ||vegamovies.church^
@@ -7999,6 +8101,7 @@
 ||altadefinizionex.click^
 ||amc-serials-lordfilm.click^
 ||animex.click^
+||bollyflixmovie.click^
 ||burningseries.click^
 ||cakmadizipal.click^
 ||calcio-streaming.click^
@@ -8057,6 +8160,7 @@
 ||fox-serials-lordfilm.click^
 ||frenchstream.click^
 ||frenchstream2.click^
+||frenchstreams.click^
 ||fullmovie.click^
 ||garri-potter-lordfilm.click^
 ||gomovies.click^
@@ -8195,6 +8299,7 @@
 ||lordfilmjourney.click^
 ||lordfilmjunction.click^
 ||lordfilmkeep.click^
+||lordfilmkil.click^
 ||lordfilmkis.click^
 ||lordfilmlane.click^
 ||lordfilmlegend.click^
@@ -8325,8 +8430,10 @@
 ||mobildizipal.click^
 ||moflix-stream.click^
 ||moneyhub-iwarezoxuba.click^
+||motchillj.click^
 ||motchillq.click^
 ||motchillv.click^
+||motchilly.click^
 ||motchillzz.click^
 ||movie2ks.click^
 ||movie4kto.click^
@@ -8339,6 +8446,7 @@
 ||mycima1.click^
 ||mycimaa1.click^
 ||myflix.click^
+||myflixers.click^
 ||myflixertv.click^
 ||mymovierulz.click^
 ||mypiratebay.click^
@@ -8536,6 +8644,7 @@
 ||123movieshub.club^
 ||123movieshubb.club^
 ||123moviesis.club^
+||123moviesl.club^
 ||123moviesreddit.club^
 ||123moviessite.club^
 ||123moviestar.club^
@@ -8713,6 +8822,7 @@
 ||lordfilm-yelloustoun.club^
 ||lordfilm-zaklyatie.club^
 ||lordfilm1.club^
+||lordfilmec.club^
 ||lordfilmobox.club^
 ||lordfilmonlinetv.club^
 ||lordfilmovie.club^
@@ -9174,6 +9284,7 @@
 ||streamingcommunityz.codes^
 ||vegamovies.codes^
 ||yesmovies.codes^
+||yomovies.codes^
 ||zone-telechargement.codes^
 ||fmovies.coffee^
 ||futemax.coffee^
@@ -9206,6 +9317,7 @@
 ||0123movies.com^
 ||0123movies-tv.com^
 ||0123movies123.com^
+||0123movies4.com^
 ||0123moviesfree4u.com^
 ||0123moviesgo.com^
 ||0123movieshub.com^
@@ -9318,6 +9430,7 @@
 ||123moviescafe.com^
 ||123moviescfree.com^
 ||123movieschat.com^
+||123moviescine.com^
 ||123moviescines.com^
 ||123moviesclips.com^
 ||123moviesco.com^
@@ -9479,6 +9592,7 @@
 ||123moviestola.com^
 ||123moviestowatch.com^
 ||123moviestox.com^
+||123moviestrailer.com^
 ||123moviestrailers.com^
 ||123moviestvs.com^
 ||123moviesub.com^
@@ -10163,6 +10277,7 @@
 ||breedsoft.com^
 ||brittneystandardwestern.com^
 ||brocoflix.com^
+||brodownload9s.com^
 ||brothersitbd.com^
 ||brrip720p.com^
 ||brwarez.com^
@@ -10441,6 +10556,7 @@
 ||cuevana3-hd.com^
 ||cuevana3-tv.com^
 ||cuevana3ai.com^
+||cuevana3online.com^
 ||cuevana3vip.com^
 ||cuevanagt.com^
 ||cuevanahd3.com^
@@ -10759,6 +10875,16 @@
 ||dizipal1613.com^
 ||dizipal1614.com^
 ||dizipal1615.com^
+||dizipal1616.com^
+||dizipal1617.com^
+||dizipal1618.com^
+||dizipal1619.com^
+||dizipal1620.com^
+||dizipal1621.com^
+||dizipal1622.com^
+||dizipal1623.com^
+||dizipal1624.com^
+||dizipal1625.com^
 ||dizipal1706.com^
 ||dizipal1711.com^
 ||dizipal1712.com^
@@ -10892,6 +11018,7 @@
 ||dizipal2166.com^
 ||dizipal2167.com^
 ||dizipal2168.com^
+||dizipal2170.com^
 ||dizipal21800.com^
 ||dizipal22.com^
 ||dizipal2200.com^
@@ -10930,6 +11057,7 @@
 ||dizipal2334.com^
 ||dizipal2335.com^
 ||dizipal2336.com^
+||dizipal2337.com^
 ||dizipal2338.com^
 ||dizipal2400.com^
 ||dizipal2424.com^
@@ -11056,6 +11184,7 @@
 ||dizipalorjinal33.com^
 ||dizipalorjinal34.com^
 ||dizipalorjinal35.com^
+||dizipalorjinal36.com^
 ||dizipalorjinal4.com^
 ||dizipalorjinal5.com^
 ||dizipalorjinal6.com^
@@ -11664,6 +11793,7 @@
 ||fullmovierulzs.com^
 ||fullmovies2day.com^
 ||fullmovies2u.com^
+||fullmovies4u.com^
 ||fullmoviesaf.com^
 ||fullmoviesb.com^
 ||fullmoviescenter.com^
@@ -11975,6 +12105,7 @@
 ||hdfilmhayati.com^
 ||hdfilmhit.com^
 ||hdfilmifullizlesene.com^
+||hdfilmilla.com^
 ||hdfilmim.com^
 ||hdfilmin.com^
 ||hdfilmizle-cehennemfullhd.com^
@@ -12053,6 +12184,7 @@
 ||hdmoviedaily.com^
 ||hdmoviedrive.com^
 ||hdmovieebox.com^
+||hdmoviees.com^
 ||hdmoviefacts.com^
 ||hdmoviefull.com^
 ||hdmoviefun.com^
@@ -12310,6 +12442,7 @@
 ||immortalseed.com^
 ||imost.com^
 ||imovie24hd.com^
+||imoviesmod.com^
 ||imovietube.com^
 ||imperiofilmes.com^
 ||imtorrents.com^
@@ -14738,6 +14871,7 @@
 ||todaum.com^
 ||todaytvseries6.com^
 ||todayvisionbd.com^
+||todoanimeflv.com^
 ||todotorrents.com^
 ||todowarez.com^
 ||toffeeboba.com^
@@ -15592,6 +15726,7 @@
 ||vegasdpa.com^
 ||veidtr.com^
 ||veoble.com^
+||veranimeninja.com^
 ||verpelianimes.com^
 ||verpeliculasultra.com^
 ||vertexsoftwarez.com^
@@ -16278,6 +16413,7 @@
 ||hdmovie2.cymru^
 ||multicanais.cymru^
 ||soap2day.cymru^
+||streamingcommunityz.cymru^
 ||wookafr.cymru^
 ||0123movies.cyou^
 ||0123moviestv.cyou^
@@ -17034,6 +17170,7 @@
 ||vedmy-serialy-lordfilm.cyou^
 ||vegamovies-offcial.cyou^
 ||vegamovies0.cyou^
+||vegamovies3.cyou^
 ||vegamovies4.cyou^
 ||vegamoviesi.cyou^
 ||vegamoviesnl.cyou^
@@ -17302,6 +17439,7 @@
 ||cineblog001.delivery^
 ||cineblog01.delivery^
 ||coflix.delivery^
+||french-stream.delivery^
 ||fzmovies.delivery^
 ||gomovies.delivery^
 ||kinox.delivery^
@@ -17566,6 +17704,7 @@
 ||mycima.diy^
 ||myflixer.diy^
 ||pelisflix.diy^
+||pelisflix1.diy^
 ||prmovies.diy^
 ||sdmoviespoint.diy^
 ||skymovieshd.diy^
@@ -17804,6 +17943,7 @@
 ||tracker.nexusstream.eu^
 ||nod32key.eu^
 ||nyaa.eu^
+||torrent.opiums.eu^
 ||tpb.patatje.eu^
 ||piratebaymirror.eu^
 ||pitbulltorrent.eu^
@@ -17843,6 +17983,7 @@
 ||sportsurge.events^
 ||streamingcommunityz.events^
 ||altadefinizione.exchange^
+||cineblog01.exchange^
 ||movierulz.exchange^
 ||prmovies.exchange^
 ||streamingcommunityz.exchange^
@@ -17932,6 +18073,7 @@
 ||tele-libre.fans^
 ||vegamovies.fans^
 ||xalaflix.fans^
+||yomovies.fans^
 ||123movies9.farm^
 ||123moviesfree.farm^
 ||cineblog01.farm^
@@ -18085,6 +18227,7 @@
 ||seriesflixhd.fit^
 ||soap2day.fit^
 ||soap2day-to.fit^
+||soap2dayhd.fit^
 ||soap2days.fit^
 ||solarmovie.fit^
 ||solarmovies.fit^
@@ -18187,6 +18330,7 @@
 ||9kmovies.food^
 ||altadefinizione.food^
 ||altadefinizione01.food^
+||altadefinizionex.food^
 ||cb01one.food^
 ||coflix.food^
 ||eurostreaming.food^
@@ -18227,6 +18371,7 @@
 ||vegamovies.forsale^
 ||123movies.forum^
 ||123moviesfree.forum^
+||1jour1film.forum^
 ||1jour1film1226b.forum^
 ||5movierulz.forum^
 ||9kmovies.forum^
@@ -18259,7 +18404,9 @@
 ||fmovies.forum^
 ||french-stream.forum^
 ||french-streamy.forum^
+||frenchstreamvf.forum^
 ||gomovies.forum^
+||gomovies24.forum^
 ||gomovies3.forum^
 ||gomovieshd.forum^
 ||guardaserie.forum^
@@ -18361,7 +18508,6 @@
 ||dark-warez.new.fr^
 ||warezland.new.fr^
 ||pirlotv.fr^
-||planetgames.fr^
 ||psyco.fr^
 ||radego.fr^
 ||rlsbb.fr^
@@ -18468,7 +18614,6 @@
 ||kickass2.fun^
 ||kinoger.fun^
 ||kinoxa.fun^
-||klubsports.fun^
 ||kooratv.fun^
 ||layarmovies.fun^
 ||limetorrents.fun^
@@ -18709,6 +18854,7 @@
 ||yesmoviess.garden^
 ||devops.gay^
 ||lordfilms.gay^
+||movie4k.gay^
 ||movierulz.gay^
 ||multicanais.gay^
 ||multicanaishd.gay^
@@ -18720,6 +18866,7 @@
 ||torrent-dragon-is-evil.gay^
 ||vegamovies3.gay^
 ||vegamoviese.gay^
+||yesmovies.gay^
 ||yomovies.gay^
 ||annas-archive.gd^
 ||braflix.gd^
@@ -18772,9 +18919,11 @@
 ||gomovies.gives^
 ||mycima.gives^
 ||soap2day.gives^
+||streaming-community.gives^
 ||thepiratebay.gives^
 ||vegamovies.gives^
 ||soap2day.giving^
+||streamingcommunityz.giving^
 ||vegamovies.giving^
 ||annas-archive.gl^
 ||mixdrop.gl^
@@ -18873,7 +19022,6 @@
 ||altadefinizionez.group^
 ||cineby.group^
 ||coflix.group^
-||filmpertutti.group^
 ||fmovies.group^
 ||sportsinjection.group^
 ||streamingcommunityz.group^
@@ -21198,6 +21346,7 @@
 ||xmovies.im^
 ||yesmovies.im^
 ||multicanais.immo^
+||streamingcommunityz.immo^
 ||hdmovie2.immobilien^
 ||vegamovies.immobilien^
 ||0123movies.in^
@@ -21415,6 +21564,7 @@
 ||123moviesflix.info^
 ||123moviesfreez.info^
 ||123movieshd1.info^
+||123movieshto.info^
 ||123moviesok.info^
 ||123moviespro.info^
 ||123moviess.info^
@@ -21608,7 +21758,6 @@
 ||movierulz.info^
 ||movierulzhd.info^
 ||movierulztvv.info^
-||movierulzx.info^
 ||movierulzz.info^
 ||moviesmode.info^
 ||moviespur.info^
@@ -21725,6 +21874,7 @@
 ||torrentpos.info^
 ||torrentsnipe.info^
 ||torrentsoftruth.info^
+||torrentz2.info^
 ||turbowebs.info^
 ||tvtorrent.info^
 ||ultracine.info^
@@ -21837,6 +21987,7 @@
 ||mkvcinemas.ink^
 ||motchill.ink^
 ||motchill68.ink^
+||motchillhd.ink^
 ||motchillmx.ink^
 ||motchillv.ink^
 ||motchillvn.ink^
@@ -22315,6 +22466,7 @@
 ||watch-series.la^
 ||watchwrestling.la^
 ||yts.la^
+||123moviesfree.land^
 ||7movierulz.land^
 ||cineblog01.land^
 ||flemmix.land^
@@ -22455,6 +22607,7 @@
 ||film-lordfilms.lat^
 ||film-pertutti.lat^
 ||filmapik21.lat^
+||filmesmp4.lat^
 ||filmoflix.lat^
 ||filmoflix9.lat^
 ||filmoflixi.lat^
@@ -22550,7 +22703,6 @@
 ||lookmovie2to.lat^
 ||lookmovie2tv.lat^
 ||lord-lordfilm.lat^
-||lordfilm-0-9.lat^
 ||lordfilm-0f-r.lat^
 ||lordfilm-0py.lat^
 ||lordfilm-19p.lat^
@@ -26782,6 +26934,7 @@
 ||123moviesfree9.life^
 ||123movieshd.life^
 ||123movieshub.life^
+||123moviesunblocked.life^
 ||1movies.life^
 ||321movies.life^
 ||5movies.life^
@@ -26797,6 +26950,7 @@
 ||changhong.life^
 ||cima-free.life^
 ||cineblog001.life^
+||cineby.life^
 ||cmovieshd.life^
 ||coflix.life^
 ||dizi44.life^
@@ -26933,6 +27087,7 @@
 ||lordfilmcns.life^
 ||lordfilmcnv.life^
 ||lordfilmcoa.life^
+||lordfilmcom.life^
 ||lordfilmcor.life^
 ||lordfilmcpq.life^
 ||lordfilmcps.life^
@@ -27275,6 +27430,7 @@
 ||lordfilmmfw.life^
 ||lordfilmmhi.life^
 ||lordfilmmiez.life^
+||lordfilmmiss.life^
 ||lordfilmmjz.life^
 ||lordfilmmkr.life^
 ||lordfilmmmg.life^
@@ -27656,6 +27812,9 @@
 ||lordfilmx17.life^
 ||lordfilmx18.life^
 ||lordfilmx20.life^
+||lordfilmx7.life^
+||lordfilmx8.life^
+||lordfilmx9.life^
 ||lordfilmxbp.life^
 ||lordfilmxbu.life^
 ||lordfilmxcf.life^
@@ -27757,8 +27916,10 @@
 ||maloi-lordfilm.life^
 ||marik-lordfilm.life^
 ||movie4k.life^
+||movierulzz.life^
 ||moviesjoy.life^
 ||movieuniverse.life^
+||multicanais.life^
 ||mycima.life^
 ||myflix.life^
 ||myflixertv.life^
@@ -27827,8 +27988,10 @@
 ||yesmovies.lifestyle^
 ||yomovies.lifestyle^
 ||zone-telechargement.lifestyle^
+||5movierulz.lighting^
 ||dontorrent.lighting^
 ||futemax.lighting^
+||streamingcommunityz.lighting^
 ||5movierulz.limited^
 ||futemax.limited^
 ||lordfilm.limited^
@@ -27869,6 +28032,7 @@
 ||kinovod1.link^
 ||kinovod2.link^
 ||kinovod26.link^
+||kinovod27.link^
 ||kinovod4.link^
 ||kinovodd.link^
 ||kinovodd26.link^
@@ -27878,6 +28042,7 @@
 ||lordfilm-003.link^
 ||lordfilm-24tv.link^
 ||lordfilm-26hd.link^
+||lordfilm-27.link^
 ||lordfilm-film.link^
 ||lordfilm-gg.link^
 ||lordfilm-hd.link^
@@ -27953,6 +28118,7 @@
 ||123movies4m.live^
 ||123movies9.live^
 ||123moviesarena.live^
+||123moviesbox.live^
 ||123moviesc.live^
 ||123moviescom.live^
 ||123moviesflix.live^
@@ -27966,6 +28132,7 @@
 ||123moviesmania.live^
 ||123movieson.live^
 ||123moviesonline.live^
+||123moviesonlinefree.live^
 ||123moviess.live^
 ||123moviestv.live^
 ||123moviesunblocked.live^
@@ -28118,12 +28285,14 @@
 ||dizipalorj3.live^
 ||dizipalorj4.live^
 ||dizipalorj5.live^
+||dizipalorj6.live^
 ||dizipalorjinals.live^
 ||dizipalsov.live^
 ||dizipalsov1.live^
 ||dizipalsov2.live^
 ||dizipalsov3.live^
 ||dizipalsov4.live^
+||dizipalsov5.live^
 ||dizipalstrm.live^
 ||dizipaltv.live^
 ||dood.live^
@@ -28187,6 +28356,7 @@
 ||goal2.live^
 ||golkoralive.live^
 ||gomovies.live^
+||gomovies2.live^
 ||gomoviesfree.live^
 ||gomoviestream.live^
 ||gostreamit.live^
@@ -28548,7 +28718,6 @@
 ||lordfilmw6d.live^
 ||lordfilmwave.live^
 ||lordfilmwdq.live^
-||lordfilmweb.live^
 ||lordfilmwgi.live^
 ||lordfilmwhb.live^
 ||lordfilmwkh.live^
@@ -28698,6 +28867,7 @@
 ||soap2dayy.live^
 ||soaper.live^
 ||soccerstreamer.live^
+||solarmovie-to.live^
 ||solarmovie24.live^
 ||solarmoviefree.live^
 ||solarmovies.live^
@@ -28757,6 +28927,7 @@
 ||vidoy.live^
 ||vidsync.live^
 ||vipbox.live^
+||watch123movies.live^
 ||wearechecking.live^
 ||web-123movies.live^
 ||winsgoal.live^
@@ -28980,7 +29151,6 @@
 ||belekeskort1.lol^
 ||berlinskaya-zhara-lordfilm.lol^
 ||bestwish.lol^
-||bezmolvnyy-dom-lordfilm.lol^
 ||binge.lol^
 ||blestyashchie-umy-lordfilm.lol^
 ||bollyflix.lol^
@@ -29007,7 +29177,6 @@
 ||chelovek-pauk-lordfilm.lol^
 ||chernoye-oblako-lordfilm.lol^
 ||chornyy-spisok-lordfilm.lol^
-||chuzhestranka-lordfilm.lol^
 ||cineblog01new.lol^
 ||cineby-movies.lol^
 ||cineby1.lol^
@@ -30956,7 +31125,6 @@
 ||lordfilmjng.lol^
 ||lordfilmjnh.lol^
 ||lordfilmjnq.lol^
-||lordfilmjobmj.lol^
 ||lordfilmjoed.lol^
 ||lordfilmjois.lol^
 ||lordfilmjoj.lol^
@@ -31162,7 +31330,6 @@
 ||lordfilmlaq.lol^
 ||lordfilmlarl.lol^
 ||lordfilmlatf.lol^
-||lordfilmlaughter.lol^
 ||lordfilmlax.lol^
 ||lordfilmlayb.lol^
 ||lordfilmlaz.lol^
@@ -31744,7 +31911,6 @@
 ||lordfilmoulg.lol^
 ||lordfilmouqyx.lol^
 ||lordfilmout.lol^
-||lordfilmoutlive.lol^
 ||lordfilmoveractive.lol^
 ||lordfilmovia.lol^
 ||lordfilmovn.lol^
@@ -32897,6 +33063,7 @@
 ||lordfilmwhimsy.lol^
 ||lordfilmwhke.lol^
 ||lordfilmwhla.lol^
+||lordfilmwhodunit.lol^
 ||lordfilmwhsx.lol^
 ||lordfilmwhx.lol^
 ||lordfilmwidi.lol^
@@ -32929,7 +33096,6 @@
 ||lordfilmwoq.lol^
 ||lordfilmworks.lol^
 ||lordfilmworld.lol^
-||lordfilmworship.lol^
 ||lordfilmwow.lol^
 ||lordfilmwpav.lol^
 ||lordfilmwpl.lol^
@@ -33379,6 +33545,7 @@
 ||malchishnic-v-vegase-lordfilm.lol^
 ||marik-lordfilm.lol^
 ||mdrive.lol^
+||megakino.lol^
 ||megakino-aktuell.lol^
 ||megakino-de.lol^
 ||mer-kingstauna-lordfilm.lol^
@@ -33500,6 +33667,7 @@
 ||skitaltsy-lordfilm.lol^
 ||skvoz-sneg-lordfilm.lol^
 ||skymovieshd-official.lol^
+||skymovieshdin.lol^
 ||skytorrents.lol^
 ||smena-peredach-lordfilm.lol^
 ||soap2day-hd.lol^
@@ -33741,6 +33909,7 @@
 ||multicanaishd.makeup^
 ||multimovies.makeup^
 ||soap2day.makeup^
+||streaming-communityz.makeup^
 ||tanti-film.makeup^
 ||tantifilm.makeup^
 ||tvlordfilm777.makeup^
@@ -33834,6 +34003,7 @@
 ||bollyflix.me^
 ||brokenstones.me^
 ||buffsports.me^
+||bvq.me^
 ||cb01.me^
 ||chia-anime.me^
 ||cineblog01.me^
@@ -33854,13 +34024,12 @@
 ||e123movies.me^
 ||ee3.me^
 ||emuparadise.me^
-||epider.me^
 ||hshop.erista.me^
 ||euromovies.me^
 ||eurostreaming.me^
 ||fbdown.me^
 ||fiberx.me^
-||filmsenzalimiti.me^
+||hds.filmsenzalimiti.me^
 ||filmstreaminghd.me^
 ||fishtank.me^
 ||flemmix.me^
@@ -34177,6 +34346,7 @@
 ||moviesmod.meme^
 ||mycima.meme^
 ||sdmoviespoint.meme^
+||streaming-community.meme^
 ||streamingcommunityz.meme^
 ||z-library.meme^
 ||123moviesfree.men^
@@ -34229,6 +34399,7 @@
 ||watchseries.mn^
 ||yesmovies.mn^
 ||00soap2day.mobi^
+||123moviescc.mobi^
 ||123moviesfree.mobi^
 ||123movieshd.mobi^
 ||123moviess.mobi^
@@ -34304,6 +34475,7 @@
 ||crichd.mobile^
 ||hdfilmcehennemi.mobile^
 ||sportsurge.mobile^
+||streamingcommunityz.mobile^
 ||vegamoviess.mobile^
 ||fmovies.moda^
 ||multicanais.moda^
@@ -34461,6 +34633,7 @@
 ||motchilll.mom^
 ||motchillm.mom^
 ||motchilln.mom^
+||motchillna.mom^
 ||motchillne.mom^
 ||motchillp.mom^
 ||motchillr.mom^
@@ -34569,6 +34742,7 @@
 ||coflix.monster^
 ||community.monster^
 ||dnevniki-vampira-lordfilm.monster^
+||dom-kletka-spusk-k-dyavolu-lordfilm.monster^
 ||dune-lordfilm.monster^
 ||dzhon-uik-lordfilm.monster^
 ||eshref-tek-lordfilm.monster^
@@ -34594,6 +34768,7 @@
 ||kayigerda-lordfilm.monster^
 ||kung-fu-panda-lordfilm.monster^
 ||laroza.monster^
+||laroza-tv.monster^
 ||laroza1.monster^
 ||larozaa.monster^
 ||lookmovie.monster^
@@ -34693,6 +34868,7 @@
 ||piraty-karibskogo-morya-lordfilm.monster^
 ||podnyatie-urovnya-lordfilm.monster^
 ||prmovies.monster^
+||punkt-naznacheniya-semeynoe-lordfilm.monster^
 ||recepivedik-lordfilm.monster^
 ||russkiy-shef-lordfilm.monster^
 ||sdmoviespoint.monster^
@@ -34702,6 +34878,7 @@
 ||soap2dayhd.monster^
 ||sozdannyy-v-bezdne-lordfilm.monster^
 ||sportsurge.monster^
+||streaming-communityz.monster^
 ||sumerki-lordfilm.monster^
 ||superflixapi.monster^
 ||supernatural-lordfilm.monster^
@@ -34815,6 +34992,7 @@
 ||movie4k.movie^
 ||netmirror.movie^
 ||torrent.movie^
+||ullumaal.movie^
 ||vegamovies.movie^
 ||watchseries.movie^
 ||yesmovies.movie^
@@ -34858,6 +35036,7 @@
 ||123moviest.my^
 ||1bollyflix.my^
 ||1flex.my^
+||tracker.2550505.my^
 ||9kmovies.my^
 ||aida-lordfilm.my^
 ||altadefinizionegratis.my^
@@ -35163,6 +35342,7 @@
 ||123moviesss.net^
 ||123moviessss.net^
 ||123moviesstv.net^
+||123moviestar.net^
 ||123moviestoday.net^
 ||123moviestofree.net^
 ||123moviesttv.net^
@@ -36693,6 +36873,7 @@
 ||xenialbb.net^
 ||xmovies.net^
 ||xmoviesforyou.net^
+||xmoviesxx.net^
 ||xthor.net^
 ||xtremespeeds.net^
 ||xtremewrestlingtorrents.net^
@@ -36781,6 +36962,7 @@
 ||coflix.nexus^
 ||fmovies.nexus^
 ||hdmovie2r.nexus^
+||lordfilm.nexus^
 ||multicanais.nexus^
 ||primewire.nexus^
 ||streamingcommunityz.nexus^
@@ -36793,6 +36975,7 @@
 ||seriezloaded.com.ng^
 ||vidnaija.com.ng^
 ||futemax.ngo^
+||vegamovies.ngo^
 ||z-library.ngo^
 ||bollyflix.ninja^
 ||booter.ninja^
@@ -36972,6 +37155,7 @@
 ||cinebytv.one^
 ||cmovies.one^
 ||crichd.one^
+||cuevana3y.one^
 ||cuevanahd.one^
 ||dizipalizm.one^
 ||dood.one^
@@ -37843,7 +38027,6 @@
 ||piratv.online^
 ||pirlotvhd.online^
 ||pkuedu.online^
-||plaksa-lordfilm.online^
 ||politsejskij-s-rublevki-lordfilm.online^
 ||poljarnyj-lordfilm.online^
 ||popular-novinki-lordfilm.online^
@@ -38069,6 +38252,7 @@
 ||0123movieshub.org^
 ||0123moviess.org^
 ||0soap2day.org^
+||1-123movies.org^
 ||1-thepiratebay.org^
 ||1123movies.org^
 ||123movierulz.org^
@@ -38870,6 +39054,7 @@
 ||motchilluy.org^
 ||motchillv.org^
 ||motchillvc.org^
+||motchillvd.org^
 ||motchillve.org^
 ||motchillvf.org^
 ||motchillvg.org^
@@ -39055,6 +39240,7 @@
 ||putlocker3.org^
 ||putlocker5.org^
 ||putlockerproxy.org^
+||putlockersfree.org^
 ||putlockerss.org^
 ||putlockerus.org^
 ||putlockerwatchfree.org^
@@ -39337,6 +39523,7 @@
 ||torrentleech.org^
 ||torrentlive.org^
 ||torrentmaniacs.org^
+||torrentpeer.org^
 ||torrentpelis.org^
 ||torrentplus.org^
 ||torrentproject2.org^
@@ -39460,7 +39647,7 @@
 ||win7dl.org^
 ||windows8iso.org^
 ||wmovies.org^
-||wolfbits.org^
+||www.wolfbits.org^
 ||worldsrc.org^
 ||wow-movies.org^
 ||wowebook.org^
@@ -39507,6 +39694,8 @@
 ||tr.zukizuki.org^
 ||5movierulz.organic^
 ||hdmovie2.organic^
+||multicanais.organic^
+||streamingcommunity.organic^
 ||streamingcommunityz.organic^
 ||vegamovies.organic^
 ||hdmovie2.osaka^
@@ -39533,7 +39722,6 @@
 ||skymovieshd.page^
 ||soap2day.page^
 ||streaming-community.page^
-||streamingcommunityz.page^
 ||unblockit.page^
 ||vegamovie.page^
 ||hdmovie2.paris^
@@ -39581,7 +39769,6 @@
 ||hdmovies4u.pet^
 ||lordfilm.pet^
 ||motchillv.pet^
-||mycima.pet^
 ||streaming-community.pet^
 ||streamingcommunityz.pet^
 ||vegamovies.pet^
@@ -39594,6 +39781,7 @@
 ||pahe.ph^
 ||streameast.ph^
 ||torrent9.ph^
+||streamingcommunityz.phd^
 ||vegamovies.phd^
 ||futemax.photo^
 ||streaming-community.photography^
@@ -39728,6 +39916,7 @@
 ||multicanais.pink^
 ||mycima.pink^
 ||myflixer.pink^
+||streaming-community.pink^
 ||streamingcommunity.pink^
 ||streamingcommunityz.pink^
 ||uhdmovies.pink^
@@ -39900,6 +40089,7 @@
 ||lookmovie.pn^
 ||9kmovies.poker^
 ||hdmovie2.poker^
+||hdmoviehub.poker^
 ||multicanais.poker^
 ||mycima.poker^
 ||soap2day.poker^
@@ -40067,6 +40257,7 @@
 ||gomovies123.pro^
 ||gomovies21.pro^
 ||gomovies4k.pro^
+||gomovies4u.pro^
 ||gomoviesapp.pro^
 ||gomovieshd.pro^
 ||gomoviess.pro^
@@ -40221,6 +40412,7 @@
 ||movierulz.pro^
 ||movierulzhd.pro^
 ||movierulzhs.pro^
+||movierulzmx.pro^
 ||moviesmods.pro^
 ||movieuniversemx.pro^
 ||mp3db.pro^
@@ -40317,6 +40509,7 @@
 ||taraftarium24kral1.pro^
 ||the-piratebay.pro^
 ||themfire.pro^
+||thepiratebay.pro^
 ||torrent-anime.pro^
 ||torrent-games.pro^
 ||torrent-igruha.pro^
@@ -40369,6 +40562,8 @@
 ||flemmix.prof^
 ||mkvcinemas.prof^
 ||streamingcommunity.prof^
+||streamingcommunityz.prof^
+||bollyflix.promo^
 ||cineblog01.promo^
 ||dontorrent.promo^
 ||lordfilm.promo^
@@ -40387,7 +40582,6 @@
 ||cineblog.pt^
 ||ufs.pt^
 ||warez.pt^
-||dokumen.pub^
 ||fmovies.pub^
 ||mkvcinemas.pub^
 ||zona.pub^
@@ -40467,6 +40661,7 @@
 ||dood.qpon^
 ||eurostreamings.qpon^
 ||futemax.qpon^
+||kinox.qpon^
 ||mkvcinemas.qpon^
 ||movie4k.qpon^
 ||multicanais.qpon^
@@ -40513,6 +40708,7 @@
 ||laroza.quest^
 ||laroza-tv.quest^
 ||laroza1.quest^
+||libgen.quest^
 ||lookmovie.quest^
 ||lookmovie2.quest^
 ||lookmovies.quest^
@@ -40548,6 +40744,7 @@
 ||superflixapi.quest^
 ||tanti-film.quest^
 ||torrent.quest^
+||vegamovies3.quest^
 ||xalaflix.quest^
 ||yesmovies.quest^
 ||yomovies.quest^
@@ -40719,6 +40916,7 @@
 ||fmovies24.rest^
 ||fmovieshd.rest^
 ||fmoviess.rest^
+||fmoviesto.rest^
 ||frembed.rest^
 ||frenchstream.rest^
 ||frenchstreams.rest^
@@ -41038,9 +41236,11 @@
 ||thagoat.rocks^
 ||thepiratebay.rocks^
 ||torrent9.rocks^
+||torrent911.rocks^
 ||vegamovies.rocks^
 ||watchseries.rocks^
 ||yesmovies.rocks^
+||yggtorrent.rocks^
 ||yomovies.rocks^
 ||123movies.rodeo^
 ||coflix.rodeo^
@@ -41209,6 +41409,7 @@
 ||3-percentaq-lordfilm.ru^
 ||3-percents-lordfilm.ru^
 ||30-days-of-nightq-lordfilm.ru^
+||30-days-of-nightw-lordfilm.ru^
 ||30-dnei-nochi-lordfilm.ru^
 ||30-dneiy-nochi-lordfilm.ru^
 ||30-dneiy-nochie-lordfilm.ru^
@@ -44026,6 +44227,7 @@
 ||dostat-nozhi-lordfilme.ru^
 ||dostat-nozhi-lordfilms.ru^
 ||dostat-nozhi-smotret-lordfilm.ru^
+||dostat-nozhiq-lordfilm.ru^
 ||dostat-nozhis-lordfilm.ru^
 ||dostatj-nozhi-lordfilme.ru^
 ||dostuchatsya-do-nebes-film-lordfilm.ru^
@@ -44383,7 +44585,6 @@
 ||ekstrasens-smotret-lordfilm.ru^
 ||ekstrasensi-lordfilme.ru^
 ||ekstrasensy-bitva-silneyshikh-serial-lordfilm.ru^
-||ekstrasensy-rassledowanie-lordfilme.ru^
 ||ekstrasensy-rewansh-lordfilme.ru^
 ||ekstrasensy-silneyshih-lordfilme.ru^
 ||ekstrasensy-smotret-lordfilm.ru^
@@ -45023,6 +45224,7 @@
 ||gannibal-smotret-lordfilm2.ru^
 ||gannibal-smotret-online-lordfilm.ru^
 ||ganniballf-lordfilm.ru^
+||gannibalq-lordfilm.ru^
 ||gardemariny-vpered-film-lordfilm.ru^
 ||garfield-smotret-lordfilm2.ru^
 ||garfieldl-lordfilm.ru^
@@ -45275,6 +45477,7 @@
 ||golubaya-laguna-lordfilm3.ru^
 ||golubaya-laguna-lordfilme.ru^
 ||golubaya-loguna-lordfilm.ru^
+||golubaya-logunaq-lordfilm.ru^
 ||golubaya-logunas-lordfilm.ru^
 ||golubaya-shkatulka-lordfilme.ru^
 ||goluboglazyj-samuraj-lordfilm3.ru^
@@ -45682,6 +45885,7 @@
 ||harley-quinnr-lordfilm.ru^
 ||harley-quinns-lordfilm.ru^
 ||harley-quinnu-lordfilm.ru^
+||harley-quinnw-lordfilm.ru^
 ||harli-kvinn-lordfilm3.ru^
 ||harri-poter-i-tajnaja-komnata-lordfilm.ru^
 ||harri-poter-i-tajnajja-komnata-lordfilm.ru^
@@ -45718,6 +45922,7 @@
 ||havockp-lordfilm.ru^
 ||havockq-lordfilm.ru^
 ||havockv-lordfilm.ru^
+||havockw-lordfilm.ru^
 ||hawai-five-0i-lordfilm.ru^
 ||hayao-miadzaaki-lordfilm.ru^
 ||hayao-miadzakiu-lordfilm.ru^
@@ -45755,6 +45960,7 @@
 ||hellboyt-lordfilm.ru^
 ||hellouin-smotret-lordfilm.ru^
 ||helloweenh-lordfilm.ru^
+||helloweenq-lordfilm.ru^
 ||helloweenu-lordfilm.ru^
 ||helloweenw-lordfilm.ru^
 ||helloweenz-lordfilm.ru^
@@ -45780,6 +45986,7 @@
 ||hestrankaa-lordfilms.ru^
 ||hestrankar-lordfilm.ru^
 ||hestrankard-lordfilm.ru^
+||hestrankarq-lordfilm.ru^
 ||hey-arrnold-lordfilms.ru^
 ||hey-arrnolld-lordfilms.ru^
 ||heylo-lordfilms.ru^
@@ -45983,6 +46190,7 @@
 ||hroniki-narniey-lordfilm.ru^
 ||hroniki-narnii-lordfilm3.ru^
 ||hroniki-narnii-smotret-lordfilm.ru^
+||hroniki-narniiq-lordfilm.ru^
 ||hroniki-narniis-lordfilm.ru^
 ||hroniki-narniuy-lordfilm.ru^
 ||hroniki-narniyc-lordfilm.ru^
@@ -46227,6 +46435,7 @@
 ||ip-mank-lordfilms.ru^
 ||ip-mano-lordfilm.ru^
 ||ip-manq-lordfilm.ru^
+||ip-manr-lordfilm.ru^
 ||ip-manw-lordfilm.ru^
 ||ip-manx-lordfilm.ru^
 ||ip-pirogova-serial-lordfilm.ru^
@@ -46911,6 +47120,7 @@
 ||kommando-lordfilm3.ru^
 ||kommandoe-lordfilm.ru^
 ||kommandosk-lordfilm.ru^
+||kommandosq-lordfilm.ru^
 ||kommandosz-lordfilm.ru^
 ||kommersant-lordfilm.ru^
 ||kommitet-lordfilm.ru^
@@ -47167,6 +47377,7 @@
 ||kriminal-dorramas-lordfilms.ru^
 ||kriminalniy-gorodg-lordfilm.ru^
 ||kriminalniy-gorodq-lordfilm.ru^
+||kriminalniy-gorodw-lordfilm.ru^
 ||kriminalnoe-chtiivoo-lordfilm.ru^
 ||kriminalnoe-chtivo-film-lordfilm.ru^
 ||kriminalnoe-chtivo-smotret-lordfilm.ru^
@@ -47198,6 +47409,7 @@
 ||krovavie-gornichnieq-lordfilm.ru^
 ||krovaviy-sportd-lordfilm.ru^
 ||krovaviy-sportdd-lordfilm.ru^
+||krovaviy-sportq-lordfilm.ru^
 ||krovavye-cvety-smotret-lordfilm.ru^
 ||krovavyetsvety-lordfilm.ru^
 ||krovavyj-sport-lordfilm3.ru^
@@ -48301,6 +48513,7 @@
 ||maskas-lordfilm.ru^
 ||maskasp-lordfilm.ru^
 ||maskat-lordfilm.ru^
+||maskaw-lordfilm.ru^
 ||master-i-margarita-lordfilm.ru^
 ||master-igry-lordfilme.ru^
 ||master-lordfilm.ru^
@@ -48633,7 +48846,6 @@
 ||mir-yurskogo-perioda-lordfilm3.ru^
 ||mir-yurskogo-perioda-smotret-lordfilm.ru^
 ||mir-yurskogo-perrioda-lordfilm.ru^
-||mir-zhwachka-lordfilme.ru^
 ||mira-film-lordfilm.ru^
 ||mira-lordfilme.ru^
 ||mirage-1983-lordfilm.ru^
@@ -48671,6 +48883,7 @@
 ||missiya-nevypolnima-smotret-lordfilm2.ru^
 ||missiya-samoubiyts-lordfilme.ru^
 ||mister-binnn-lordfilm.ru^
+||mister-binnq-lordfilm.ru^
 ||mister-i-missis-smit-lordfilm3.ru^
 ||mister-i-missis-smit-smotret-online-lordfilm.ru^
 ||mister-mersedes-serial-lordfilm.ru^
@@ -48885,6 +49098,7 @@
 ||moy-totoro-lordfilme.ru^
 ||moya-geroiskaya-akademiyak-lordfilm.ru^
 ||moya-geroiskaya-akademiyaq-lordfilm.ru^
+||moya-geroiskaya-akademiyaw-lordfilm.ru^
 ||moya-gerojskaya-akademiya-smotret-lordfilm.ru^
 ||moya-geroyskaya-lordfilme.ru^
 ||moya-i-tvoya-vinae-lordfilm.ru^
@@ -49077,6 +49291,7 @@
 ||mythicaq-lordfilm.ru^
 ||mythicar-lordfilm.ru^
 ||mythicasi-lordfilm.ru^
+||mythicat-lordfilm.ru^
 ||mythicaw-lordfilm.ru^
 ||mythicay-lordfilm.ru^
 ||mythicaz-lordfilm.ru^
@@ -49293,6 +49508,7 @@
 ||neobyatny-okean-lordfilm.ru^
 ||neobyatnyy-okean-lordfilme.ru^
 ||neosporimiyo-lordfilm.ru^
+||neosporimiyq-lordfilm.ru^
 ||neosporimiyr-lordfilm.ru^
 ||neosporimmiy-lordfilm.ru^
 ||neosporimmy-lordfilm.ru^
@@ -49959,6 +50175,7 @@
 ||osobo-opasen-film-lordfilm.ru^
 ||osobp-lordfilm.ru^
 ||osobq-lordfilm.ru^
+||osobr-lordfilm.ru^
 ||osobs-lordfilm.ru^
 ||osobw-lordfilm.ru^
 ||osozdaniiakh-lordfilm.ru^
@@ -50424,6 +50641,7 @@
 ||pernatik.ru^
 ||perri-meison-lordfilm.ru^
 ||persi-djeksonh-lordfilm.ru^
+||persi-djeksonq-lordfilm.ru^
 ||persi-dzhekson-i-olimpijcy-lordfilm3.ru^
 ||persi-dzhekson-lordfilm3.ru^
 ||persi-dzhekson-smotret-lordfilm.ru^
@@ -50491,6 +50709,7 @@
 ||pesochnyy-chelowek-lordfilm.ru^
 ||pet-sematart-lordfilm.ru^
 ||pet-sematarth-lordfilm.ru^
+||pet-sematartq-lordfilm.ru^
 ||pet-sematartv-lordfilm.ru^
 ||pet-sematary-film-lordfilm.ru^
 ||peter-rabbitw-lordfilm.ru^
@@ -50529,6 +50748,7 @@
 ||pinokkio-raskreposhchonnyy-lordfilm.ru^
 ||pipec-kick-ass-lordfilm.ru^
 ||pipec-kick-assd-lordfilm.ru^
+||pipec-kick-assq-lordfilm.ru^
 ||pipetz-lordfilme.ru^
 ||piranhae-lordfilm.ru^
 ||piranhai-lordfilm.ru^
@@ -50907,11 +51127,9 @@
 ||poslue-lordfilm.ru^
 ||poslye-lordfilme.ru^
 ||postuchis-dver-lordfilm.ru^
-||postuchis-dwer-lordfilm.ru^
 ||postuchis-moyu-dver-lordfilm.ru^
 ||postuchis-v-moyu-dver-smotret-lordfilm2.ru^
 ||postuchis-v-moyu-dver-smotret-online-lordfilm.ru^
-||postuchisw-dwer-lordfilme.ru^
 ||postup-haosa-smotret-lordfilm.ru^
 ||poteranna-zhizn-lordfilm.ru^
 ||poteryannaya-komnata-lordfilme.ru^
@@ -51187,7 +51405,6 @@
 ||prostokvaishino-lordfilm.ru^
 ||prostokvashino-lordfilm.ru^
 ||prostokvashino-lordfilm-online.ru^
-||prostokvasino-lordfilm.ru^
 ||prostrancctvo-lordfilm.ru^
 ||prostrancttvo-lordfilms.ru^
 ||prostranstvo-lordfilm3.ru^
@@ -54261,6 +54478,7 @@
 ||triumphs-lordfilm.ru^
 ||trixxx-lordfilm.ru^
 ||trixxx-lordfilms.ru^
+||tr2.trkb.ru^
 ||trolii-lordfilm.ru^
 ||trolii-lordfilms.ru^
 ||trolles-lordfilm.ru^
@@ -54604,7 +54822,6 @@
 ||unesennyye-prizrakami-lordfilm.ru^
 ||unesyonnye-prizrakami-smotret-lordfilm.ru^
 ||unesyonnye-vetrom-smotret-lordfilm.ru^
-||uniiver-lordfilme.ru^
 ||univer-novaya-obshchaga-lordfilm.ru^
 ||univer-serial-lordfilm.ru^
 ||universalniy-soldatq-lordfilm.ru^
@@ -54621,6 +54838,7 @@
 ||until-daunx-lordfilm.ru^
 ||until-dauny-lordfilm.ru^
 ||uollis-i-grommit-lordfilm.ru^
+||uollis-i-grommitq-lordfilm.ru^
 ||uollis-i-grommits-lordfilm.ru^
 ||uour-lordfilms.ru^
 ||uourd-lordfilm.ru^
@@ -54682,6 +54900,7 @@
 ||uzhas-amitivillya-lordfilm3.ru^
 ||uzhas-amitvillyaa-lordfilm.ru^
 ||uzhas-amitvillyad-lordfilm.ru^
+||uzhas-amitvillyaq-lordfilm.ru^
 ||uzhas-amitvillyaw-lordfilm.ru^
 ||uzhas-amitvillyax-lordfilm.ru^
 ||uzhasaushiyq-lordfilm.ru^
@@ -55323,6 +55542,7 @@
 ||warkaftr-lordfilm.ru^
 ||warkaftu-lordfilm.ru^
 ||warkafty-lordfilm.ru^
+||warriorq-lordfilm.ru^
 ||warriort-lordfilm.ru^
 ||washa-chest-lordfilm.ru^
 ||wassabio-lordfilm.ru^
@@ -55341,7 +55561,6 @@
 ||wechernyaya-shkola-lordfilme.ru^
 ||wechnaya-molodost-lordfilme.ru^
 ||wechnoe-siyanie-lordfilme.ru^
-||wechnye-lordfilme.ru^
 ||wechnyy-zow-lordfilme.ru^
 ||wedjmac-lordfilme.ru^
 ||wedma-zapada-lordfilme.ru^
@@ -55581,6 +55800,8 @@
 ||x-mens-lordfilm.ru^
 ||x-menus-lordfilm.ru^
 ||x-menuy-lordfilm.ru^
+||retracker.x2k.ru^
+||retracker2.x2k.ru^
 ||xcine.ru^
 ||xfiles-lordfilme.ru^
 ||ximepa.ru^
@@ -55691,7 +55912,6 @@
 ||yuzhnyj-park-lordfilm3.ru^
 ||yuzhnyj-park-smotret-lordfilm2.ru^
 ||yuzzz-lordfilm.ru^
-||yuzzz-lordfilme.ru^
 ||yyouu-lordfilms.ru^
 ||yzvne-lordfilm.ru^
 ||yzvvne-lordfilm.ru^
@@ -56227,6 +56447,7 @@
 ||lordfilm5.run^
 ||lordfilmdesign.run^
 ||lordfilmgo.run^
+||lordfilmhd.run^
 ||lordfilmka.run^
 ||lordfilmkd.run^
 ||lordfilmkf.run^
@@ -56238,12 +56459,15 @@
 ||myflixer.run^
 ||nbastreams.run^
 ||oxtorrent.run^
+||colibri.parrot.run^
+||wolf.parrot.run^
 ||pelisflix1.run^
 ||pelisflix200.run^
 ||soap2day.run^
 ||soap2dayhd.run^
 ||soap2dayz.run^
 ||solarmovie.run^
+||solarmovies.run^
 ||solarmoviez.run^
 ||sportsurgetv.run^
 ||streamingcommunityz.run^
@@ -56260,6 +56484,7 @@
 ||filmyfly.sale^
 ||gomovies.sale^
 ||hdmovie2.sale^
+||kinox.sale^
 ||multicanaishd.sale^
 ||mycima.sale^
 ||streamingcommunity.sale^
@@ -56324,6 +56549,7 @@
 ||altadefinizione-gratis.sbs^
 ||altadefinizionegratis.sbs^
 ||altadefinizionez.sbs^
+||alvin-and-chipmunks-lordfilm.sbs^
 ||american-beauty-lordfilm.sbs^
 ||anchorman-lordfilm.sbs^
 ||angry-birds-movie-lordfilm.sbs^
@@ -56386,6 +56612,7 @@
 ||chelovek-pauk-novyj-den-lordfilm.sbs^
 ||chelusti-lordfilms.sbs^
 ||cherepaschki-nindzya-lordfilm.sbs^
+||chernila-lordfilm.sbs^
 ||chernoe-zerkalo-lordfilm.sbs^
 ||chernyj-shar-lordfilm.sbs^
 ||chernyj-sharr-lordfilm.sbs^
@@ -56457,6 +56684,7 @@
 ||eurostreaming01.sbs^
 ||eurostreamings.sbs^
 ||eversmann-lordfilm.sbs^
+||everything-everywhere-lordfilm.sbs^
 ||evil-resident-lordfilm.sbs^
 ||exit-8-lordfilm.sbs^
 ||expandables-lordfilm.sbs^
@@ -56701,7 +56929,6 @@
 ||lordfilmon.sbs^
 ||lordfilmone.sbs^
 ||lordfilmoracle.sbs^
-||lordfilmordinary.sbs^
 ||lordfilmosmosis.sbs^
 ||lordfilmozark.sbs^
 ||lordfilmparallel.sbs^
@@ -56729,7 +56956,6 @@
 ||lordfilmscenic.sbs^
 ||lordfilmscore.sbs^
 ||lordfilmsdevice.sbs^
-||lordfilmshadowy.sbs^
 ||lordfilmsharp.sbs^
 ||lordfilmsheet.sbs^
 ||lordfilmshimmer.sbs^
@@ -56761,6 +56987,7 @@
 ||lordfilmvagontv.sbs^
 ||lordfilmvalley.sbs^
 ||lordfilmview.sbs^
+||lordfilmvision.sbs^
 ||lordfilmvns.sbs^
 ||lordfilmwmz.sbs^
 ||lordfilmwng.sbs^
@@ -56955,7 +57182,6 @@
 ||soap2days.sbs^
 ||soap2daystv.sbs^
 ||soap2dayto.sbs^
-||soap2dayy.sbs^
 ||sobt18.sbs^
 ||social-network-lordfilm.sbs^
 ||social-reckoning-lordfilm.sbs^
@@ -57103,6 +57329,7 @@
 ||amazing-news.se^
 ||anikototv.se^
 ||animebam.se^
+||animekaigo.se^
 ||audiobookbay.se^
 ||avxhm.se^
 ||bollyflixhd.se^
@@ -57220,6 +57447,7 @@
 ||123moviesfree.shop^
 ||123movieshd.shop^
 ||123moviess.shop^
+||1jour1film0127.shop^
 ||1jour1film1026b.shop^
 ||1jour1film1126.shop^
 ||1jour1film1126b.shop^
@@ -57308,6 +57536,7 @@
 ||lordfilm-h2o.shop^
 ||lordfilm-ntz.shop^
 ||lordfilm-sde.shop^
+||lordfilm69.shop^
 ||lordfilm773.shop^
 ||lordfilm776.shop^
 ||lordfilm780.shop^
@@ -57482,6 +57711,7 @@
 ||xalaflix.shop^
 ||xcinerr.shop^
 ||xmovies.shop^
+||xmoviesforyou.shop^
 ||yesmovies.shop^
 ||yesmoviestv.shop^
 ||yomovies.shop^
@@ -57571,6 +57801,7 @@
 ||123movies-to.site^
 ||123movies-uk.site^
 ||123movies1.site^
+||123movies123.site^
 ||123movies4free.site^
 ||123movies4k.site^
 ||123moviesa.site^
@@ -57636,6 +57867,7 @@
 ||bluemediafile.site^
 ||bollyflix.site^
 ||bollyflix4.site^
+||bollyflixapk.site^
 ||bollyflixmeme.site^
 ||bollyflixpet.site^
 ||bonsaiprolink.site^
@@ -57698,6 +57930,7 @@
 ||fmovies-co.site^
 ||fmovies-hd.site^
 ||fmovies-to.site^
+||fmovies0fficial.site^
 ||fmovies123.site^
 ||fmovies2.site^
 ||fmovies4.site^
@@ -57715,6 +57948,7 @@
 ||fmovieshdnew.site^
 ||fmoviesio.site^
 ||fmoviesis.site^
+||fmovieslink.site^
 ||fmoviesnet.site^
 ||fmoviesofficial.site^
 ||fmoviess.site^
@@ -57725,6 +57959,7 @@
 ||fmoviesyo.site^
 ||fmoviesz.site^
 ||fmovieszto.site^
+||free123movies.site^
 ||freeebies.site^
 ||freemovies123.site^
 ||freemoviesstreaming.site^
@@ -58094,6 +58329,7 @@
 ||warez3dworld.site^
 ||warezanine.site^
 ||warezlinkforum.site^
+||warezsklad.site^
 ||wareztv.site^
 ||watchalong.site^
 ||watchmovierulz.site^
@@ -58134,6 +58370,7 @@
 ||123movies9.skin^
 ||123moviesgo.skin^
 ||123movieshub.skin^
+||123moviess.skin^
 ||1337x.skin^
 ||1jour1film.skin^
 ||1vegamovies.skin^
@@ -58338,6 +58575,7 @@
 ||lookmovie2.social^
 ||lordfilm.social^
 ||losmovies.social^
+||m4ufree.social^
 ||motchill.social^
 ||multicanais.social^
 ||multicanaishd.social^
@@ -58359,6 +58597,7 @@
 ||gomovies.solar^
 ||hdmovie2r.solar^
 ||streaming-community.solar^
+||streamingcommunityz.solar^
 ||vegamovies.solar^
 ||7movierulz.solutions^
 ||altadefinizione.solutions^
@@ -58438,6 +58677,7 @@
 ||gabber.space^
 ||gomovies.space^
 ||gomoviestv.space^
+||guardaseriex.space^
 ||hdfilmcehennemi1.space^
 ||hdfilmcehennemi5.space^
 ||hdfilme.space^
@@ -58573,6 +58813,7 @@
 ||0123movies.store^
 ||123movies-free.store^
 ||123movies-to.store^
+||123movies7.store^
 ||123movies9.store^
 ||123moviesapp.store^
 ||123moviesfree.store^
@@ -59056,6 +59297,7 @@
 ||streaming-communityz.surf^
 ||streamingcommunityz.surf^
 ||tanti-film.surf^
+||tantifilm.surf^
 ||torrent9.surf^
 ||torrentfulkebbucks.surf^
 ||torrentfulness.surf^
@@ -59207,6 +59449,7 @@
 ||zone-telechargement.team^
 ||123moviesfree.tech^
 ||123moviesla.tech^
+||123moviess.tech^
 ||123moviestv.tech^
 ||123moviesz.tech^
 ||5movierulz.tech^
@@ -59220,6 +59463,7 @@
 ||crichd.tech^
 ||dizipal.tech^
 ||dood.tech^
+||fmovies24.tech^
 ||fmoviesx.tech^
 ||framextv.tech^
 ||french-stream.tech^
@@ -59302,6 +59546,7 @@
 ||putlockers.tf^
 ||yams.tf^
 ||tracker.exe.in.th^
+||streamingcommunityz.tienda^
 ||123movies.tips^
 ||coflix.tips^
 ||dontorrent.tips^
@@ -59736,6 +59981,7 @@
 ||eurostream.today^
 ||eurostreaming.today^
 ||filmoflixi.today^
+||filmsenzalimiti.today^
 ||fmovies.today^
 ||fmovieshd.today^
 ||fmoviesz.today^
@@ -59903,6 +60149,7 @@
 ||avatar-lordfilm.top^
 ||avengers-doomsday-lordfilm.top^
 ||avengers-lordfilm.top^
+||aviator-lordfilm.top^
 ||b123movies.top^
 ||babysitting-lordfilm.top^
 ||backrooms-lordfilm.top^
@@ -59951,6 +60198,7 @@
 ||bunker-lordfilm.top^
 ||by-any-means-lordfilm.top^
 ||c3-lordfilms.top^
+||caged-lordfilm.top^
 ||candyman-lordfilm.top^
 ||caribbean-pirates-lordfilm.top^
 ||carrie-lordfilm.top^
@@ -60070,12 +60318,14 @@
 ||dream-lordfilm.top^
 ||drive-lordfilms.top^
 ||droply.top^
+||dune-part-three-lordfilm.top^
 ||dunkirk-lordfilm.top^
 ||dzhejms-bond-lordfilm.top^
 ||dzhentlmeni-lordfilm.top^
 ||dzhentlmeny-lordfilm.top^
 ||dzhentlmeny-lordfilmtv.top^
 ||dzhumandzhi-lordfilm.top^
+||ebenezer-lordfilm.top^
 ||egydead.top^
 ||electric-state-lordfilm.top^
 ||elia-codogno-lordfilm.top^
@@ -60095,11 +60345,13 @@
 ||eversmann-lordfilm.top^
 ||everything-everywhere-lordfilm.top^
 ||evil-resident-lordfilm.top^
+||ex-machina-lordfilm.top^
 ||exorcist-lordfilms.top^
 ||expendables-lordfilm.top^
 ||tracker.expli.top^
 ||extratorrent.top^
 ||eyforiya-lordfilm.top^
+||f1-lordfilm.top^
 ||sports.f1livestream.top^
 ||f5movies.top^
 ||face-off-lordfilm.top^
@@ -60140,6 +60392,7 @@
 ||fmoviesti.top^
 ||fmoviestv.top^
 ||focker-in-law-lordfilm.top^
+||forgotten-island-lordfilm.top^
 ||forrest-gamp-lordfilm.top^
 ||forrest-gump-lordfilm.top^
 ||forrest-gump-lordfilms.top^
@@ -60263,6 +60516,7 @@
 ||honey-i-shrunk-kids-lordfilm.top^
 ||hopeu-lordfilm.top^
 ||housemaid-lordfilm.top^
+||how-to-rob-a-bank-lordfilm.top^
 ||how-to-rob-bank-lordfilm.top^
 ||howls-moving-castle-lordfilms.top^
 ||hroniki-narnii-lordfilm.top^
@@ -60305,6 +60559,7 @@
 ||invisible-man-lordfilm.top^
 ||ip-man-saga-lordfilm.top^
 ||ip-pirogova-lordfilm.top^
+||iplayrocky-lordfilm.top^
 ||iron-man-lordfilm.top^
 ||istrebitel-demonov-lordfilm.top^
 ||it-lordfilm.top^
@@ -60402,6 +60657,7 @@
 ||linkr.top^
 ||lion-king-lordfilm.top^
 ||livematchhub.top^
+||livesoccerstreamz.top^
 ||lk21movies.top^
 ||llordfilmru.top^
 ||lobster-lordfilm.top^
@@ -60433,6 +60689,7 @@
 ||lordfilm-best.top^
 ||lordfilm-boytes-hodyachih-mertvecov.top^
 ||lordfilm-break.top^
+||lordfilm-chop.top^
 ||lordfilm-chuzhestranka.top^
 ||lordfilm-chuzhoy.top^
 ||lordfilm-cinema.top^
@@ -60448,6 +60705,7 @@
 ||lordfilm-fell.top^
 ||lordfilm-film.top^
 ||lordfilm-focuss.top^
+||lordfilm-freee.top^
 ||lordfilm-freewatch.top^
 ||lordfilm-gett.top^
 ||lordfilm-ggg.top^
@@ -60459,11 +60717,13 @@
 ||lordfilm-hiide.top^
 ||lordfilm-hj.top^
 ||lordfilm-hyperr.top^
+||lordfilm-include.top^
 ||lordfilm-infiinity.top^
 ||lordfilm-j8.top^
 ||lordfilm-k26.top^
 ||lordfilm-kf68.top^
 ||lordfilm-kino.top^
+||lordfilm-kino-online.top^
 ||lordfilm-kinobay.top^
 ||lordfilm-kk.top^
 ||lordfilm-kubik.top^
@@ -60478,6 +60738,7 @@
 ||lordfilm-m-8.top^
 ||lordfilm-m95.top^
 ||lordfilm-makke.top^
+||lordfilm-maxkino.top^
 ||lordfilm-medlennye-loshadi.top^
 ||lordfilm-metlok.top^
 ||lordfilm-moli.top^
@@ -60492,6 +60753,7 @@
 ||lordfilm-online743.top^
 ||lordfilm-ono.top^
 ||lordfilm-origin.top^
+||lordfilm-parade.top^
 ||lordfilm-pesochnyy-chelovek.top^
 ||lordfilm-phoenixx.top^
 ||lordfilm-pioneer.top^
@@ -60512,6 +60774,7 @@
 ||lordfilm-rus.top^
 ||lordfilm-sam.top^
 ||lordfilm-saw.top^
+||lordfilm-seller.top^
 ||lordfilm-serialy.top^
 ||lordfilm-sherlok.top^
 ||lordfilm-shooot.top^
@@ -60676,6 +60939,7 @@
 ||lordfilmix.top^
 ||lordfilmix1.top^
 ||lordfilmixx.top^
+||lordfilmixxx.top^
 ||lordfilmj.top^
 ||lordfilmj1.top^
 ||lordfilmj2.top^
@@ -60728,7 +60992,6 @@
 ||lordfilmmhd.top^
 ||lordfilmmozaika.top^
 ||lordfilmmtv.top^
-||lordfilmmultiple.top^
 ||lordfilmmyata.top^
 ||lordfilmnapec.top^
 ||lordfilmnumb.top^
@@ -61043,6 +61306,7 @@
 ||mirrorbay.top^
 ||miss-congeniality-lordfilm.top^
 ||mission-impossible-lordfilm.top^
+||mist-lordfilm.top^
 ||mixdrop.top^
 ||mkvcinemas1.top^
 ||monstry-na-kanikulah-lordfilm.top^
@@ -61139,6 +61403,7 @@
 ||otpechatki-lordfilm.top^
 ||ovagames.top^
 ||ove-lordfilm.top^
+||overyourdeadbody-lordfilm.top^
 ||pacany-boys-lordfilm.top^
 ||paddington-bear-lordfilm.top^
 ||pans-labyrinth-lordfilm.top^
@@ -61247,6 +61512,7 @@
 ||saltburn-lordfilm.top^
 ||sashatanya-lordfilm.top^
 ||sbplordfilm.top^
+||scarface-lordfilm.top^
 ||scary-movie-comedy-lordfilm.top^
 ||schastlivy-vmeste-lordfilm.top^
 ||scorpion-king-lordfilm.top^
@@ -61349,6 +61615,7 @@
 ||terminator-saga-lordfilm.top^
 ||tess-lordfilms.top^
 ||tetrad-smerti-lordfilm.top^
+||the-avengers-lordfilms.top^
 ||the-blade-lordfilm.top^
 ||the-collector-lordfilm.top^
 ||the-covenant-lordfilm.top^
@@ -61512,6 +61779,11 @@
 ||torrenttip260.top^
 ||torrenttip261.top^
 ||torrenttip262.top^
+||torrenttop237.top^
+||torrenttop238.top^
+||torrenttop239.top^
+||torrenttop240.top^
+||torrenttop241.top^
 ||torrenttt234.top^
 ||torrenttt235.top^
 ||torrenttt236.top^
@@ -61604,6 +61876,7 @@
 ||vhd-lordfilm.top^
 ||vhs-mixtape-lordfilm.top^
 ||victorian-psycho-lordfilm.top^
+||victorianpsycho-lordfilm.top^
 ||vikingi-lordfilm.top^
 ||violent-night-2-lordfilm.top^
 ||violent-night-lordfilm.top^
@@ -61630,6 +61903,7 @@
 ||whiplash-lordfilm.top^
 ||white-chicks-lordfilm.top^
 ||wicked-lordfilm.top^
+||wicker-lordfilm.top^
 ||wideiptv.top^
 ||wife-and-dog-lordfilm.top^
 ||wildwood-lordfilm.top^
@@ -61779,6 +62053,7 @@
 ||animevibe.tv^
 ||animevostfr.tv^
 ||animeworld.tv^
+||annas-archive.tv^
 ||apebox.tv^
 ||atlas-pro.tv^
 ||attacker.tv^
@@ -62062,6 +62337,7 @@
 ||ytanime.tv^
 ||zalukaj.tv^
 ||zalukaj-pl.tv^
+||zmasti.tv^
 ||zonatorrent.tv^
 ||13377x.tw^
 ||1337x.tw^
@@ -62255,6 +62531,7 @@
 ||cinebyapp.us^
 ||cinepulse.us^
 ||deadfrog.us^
+||dizipal152.us^
 ||eurostreaming.us^
 ||piranha.excom.us^
 ||extratorrent.us^
@@ -62265,6 +62542,7 @@
 ||fmoviesto.us^
 ||french-stream.us^
 ||freshwap.us^
+||fullmovie.us^
 ||fullstream.us^
 ||gomovieshub.us^
 ||gostreams.us^
@@ -62319,6 +62597,7 @@
 ||skymovieshd.us^
 ||soap2day-hd.us^
 ||soap2day-pe.us^
+||soap2day1.us^
 ||soap2day5.us^
 ||soap2dayapk.us^
 ||soap2dayi.us^
@@ -62437,6 +62716,7 @@
 ||vegamovies.video^
 ||xmovies8.video^
 ||yesmovies.video^
+||yomovies.video^
 ||zokoanime.video^
 ||multicanais.villas^
 ||123movies.vin^
@@ -62679,7 +62959,6 @@
 ||dizipalsov1.vip^
 ||doodstream.vip^
 ||eurostreaming.vip^
-||eurostreamings.vip^
 ||fbdown.vip^
 ||film-streaming.vip^
 ||filmcomplet.vip^
@@ -63390,9 +63669,11 @@
 ||kinoxed.website^
 ||la123movies.website^
 ||laroza-tv.website^
+||laroza0.website^
 ||laroza1.website^
 ||larozaa.website^
 ||libgen.website^
+||libgenesis.website^
 ||lookmovie.website^
 ||lookmovie2.website^
 ||lookmovies.website^
@@ -63443,6 +63724,7 @@
 ||xcine.website^
 ||xmovies8.website^
 ||yesmovies.website^
+||zlib.website^
 ||zlibrary.website^
 ||zone-telechargement.website^
 ||dood.wf^
@@ -63649,6 +63931,7 @@
 ||altadefinizionegratis.work^
 ||altadefinizionex.work^
 ||casa-cinema.work^
+||cb019b494x.work^
 ||cb01one.work^
 ||cineblog001.work^
 ||cineblog01.work^
@@ -63799,6 +64082,7 @@
 ||movierulze.world^
 ||movierulzn.world^
 ||movierulzs.world^
+||movierulzu.world^
 ||movierulzz.world^
 ||movies123.world^
 ||multicanais.world^
@@ -64644,6 +64928,7 @@
 ||gomovies4u.xyz^
 ||gomovies5.xyz^
 ||gomoviesapp.xyz^
+||gomoviesflix.xyz^
 ||gomoviesfree.xyz^
 ||gomovieshd.xyz^
 ||gomovieshindi.xyz^
@@ -65227,6 +65512,7 @@
 ||softwarezombie.xyz^
 ||softwarezoo.xyz^
 ||softwarezoom.xyz^
+||solarmovie.xyz^
 ||solarmovie123.xyz^
 ||solarmovie21.xyz^
 ||solarmoviefree.xyz^
@@ -65741,6 +66027,7 @@
 ||yesmoviess.xyz^
 ||yggtorrent.xyz^
 ||yifymovies.xyz^
+||yomovies1.xyz^
 ||yomoviesz.xyz^
 ||youflixmovies.xyz^
 ||yts-yify.xyz^

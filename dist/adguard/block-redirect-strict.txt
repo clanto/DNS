@@ -62665,7 +62665,6 @@
 ||minilink.io^
 ||mttr.io^
 ||muth.io^
-||ntbk.io^
 ||oii.io^
 ||orp.io^
 ||ouo.io^
@@ -62732,7 +62731,6 @@
 ||zshort.io^
 ||1ea.ir^
 ||1o2.ir^
-||4eq.ir^
 ||7g7.ir^
 ||900r.ir^
 ||agbr.ir^
@@ -63489,7 +63487,6 @@
 ||l.md^
 ||nej.md^
 ||unblock.prink.md^
-||py.md^
 ||rsh.md^
 ||wb.md^
 ||100proxy.me^
@@ -111743,6 +111740,7 @@
 ||sterostart.win^
 ||superproxy.win^
 ||surfandgo.win^
+||tinyurl.win^
 ||tradermarocain.win^
 ||unban.win^
 ||unblockfacebook.win^

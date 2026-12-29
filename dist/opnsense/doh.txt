@@ -4,6 +4,7 @@
 1.dns.noridev.moe
 1.rdnls.ru
 1.rock-review.ru
+10.ln7371.top
 123000123.xyz
 14921004.xyz
 1735r.ru
@@ -226,7 +227,6 @@ adguard.rn.wwb1215.com
 adguard.ro0t.us
 adguard.rokian.net
 adguard.rowdyengeesje.nl
-adguard.ruby.ci
 adguard.senthil.us
 adguard.shoupperuser.com
 adguard.shutgaming.net
@@ -516,7 +516,6 @@ cdn31.myfnet.com
 cdzopi.duckdns.org
 censurfridns.dk
 cfdjb.org
-ch.shop-wiki.com
 changesmart2024.top
 chaos-system.de
 che.myasustor.com
@@ -568,7 +567,6 @@ cube.neubsi.at
 curser.dev
 cvt01.dnscry.pt
 cyliu.idv.tw
-d-personal.ddns.net
 d.adguard-dns.com
 d.apemlegit.my.id
 d.gametechnet.com
@@ -1755,6 +1753,7 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
+doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
@@ -2006,7 +2005,6 @@ homec92.dns.army
 homedns.gumeniuk.com
 homeguard.sleziona.org
 homejerem.duckdns.org
-homelab.terabit.net.id
 homita.id.vn
 hope.wozcom.ru
 horus-team.com
@@ -2229,6 +2227,10 @@ malanser.ru
 man01.dnscry.pt
 maqgie.xyz
 maradns.org
+mask-canary.icloud.com
+mask-h2.icloud.com
+mask.apple-dns.net
+mask.icloud.com
 masters-of-cloud.de
 math.netlab.my.id
 mavalleenumerique.hopto.org

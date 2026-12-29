@@ -136,7 +136,6 @@ adguard.kiboko.it
 adguard.landropunk.xyz
 adguard.lege.despagne.net
 adguard.maison.gifino.fr
-adguard.meddy94.de
 adguard.nasaud.info
 adguard.neon0404.space
 adguard.onlyfriends.info
@@ -170,9 +169,7 @@ adguard.yuki2th.xyz
 adguard.zachitect.com
 adguard.zesi.org
 adguard01.apexhost.net
-adguard1.jsanagustin.net
 adguard1.leadmon.net
-adguard1.njy.jsanagustin.net
 adguard2.546413.xyz
 adguard2.ayrespace.cc
 adguard2.eoghan-net.com
@@ -698,6 +695,7 @@ dns.jkey.in
 dns.joey01245.nl
 dns.johndave.me
 dns.joindns4.in
+dns.jsd.web.id
 dns.jstockley.com
 dns.jucker.engineering
 dns.jundev.org
@@ -1194,7 +1192,6 @@ doh.mmmalia.com
 doh.morpheion.space
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -1989,6 +1986,7 @@ zal01.dnscry.pt
 zdn.ro
 zetland.rm-ni.uk
 zhang.wenru.xyz
+zougloub.eu
 zrh01.dnscry.pt
 zrh1-ns01.monzoon.net
 zxcvb.pp.ua
