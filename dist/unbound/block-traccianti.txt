@@ -12388,6 +12388,7 @@
 *.events.centex.com
 *.promotions.centex.com
 *.smetrics.centex.com
+*.centinelanalytica.com
 *.info.centrak.com
 *.central-core-7.com
 *.centralcore7.com
@@ -15122,6 +15123,7 @@
 *.disturbedquiet.com
 *.cmtmwn.ditano.com
 *.divacro.com
+*.divadd.com
 *.link-test.divcity.com
 *.divehope.com
 *.divergentoffer.com
@@ -15486,6 +15488,7 @@
 *.tracking.dunnhumby.com
 *.tongji.duote.com
 *.info.duprelogistics.com
+*.durablepromo.com
 *.marketing.duramarktechnologies.com
 *.s.durhamregion.com
 *.go.durst-group.com
@@ -19863,6 +19866,7 @@
 *.hewhshlntbenmd.com
 *.hexagon-analytics.com
 *.hexagram.com
+*.hexcask.com
 *.hexogram.com
 *.utrack.hexun.com
 *.stats.world.hey.com
@@ -36235,6 +36239,7 @@
 *.sensorsdata.com
 *.sensorsmile.com
 *.sensortower.com
+*.sensorysurvey.com
 *.marketing.sensysgatso.com
 *.sentiance.com
 *.metrics.sentido.com
@@ -54338,6 +54343,7 @@
 *.js.px-cloud.net
 *.pxchk.net
 *.pxgdr.net
+*.pyramidarts.net
 *.trcka8net.qieto.net
 *.qlook.net
 *.app.qooxydz.net

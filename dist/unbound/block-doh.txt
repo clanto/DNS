@@ -1877,6 +1877,7 @@
 *.resolver1.absolight.net
 *.resolver2.absolight.net
 *.resolver3.absolight.net
+*.dns1.adblox.net
 *.adfilter.net
 *.ahadns.net
 *.dns.airns.net
@@ -2729,7 +2730,6 @@
 *.hkg03.dnscry.pt
 *.huv01.dnscry.pt
 *.iah01.dnscry.pt
-*.iev01.dnscry.pt
 *.iev02.dnscry.pt
 *.ind01.dnscry.pt
 *.isb01.dnscry.pt
@@ -2766,7 +2766,6 @@
 *.ott01.dnscry.pt
 *.par01.dnscry.pt
 *.pdx01.dnscry.pt
-*.ped01.dnscry.pt
 *.phx01.dnscry.pt
 *.prg01.dnscry.pt
 *.rdd01.dnscry.pt

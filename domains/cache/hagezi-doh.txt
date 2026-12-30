@@ -1800,6 +1800,7 @@ dns02.enginyring.com
 dns03.almir1904.eu
 dns1-secure.wifire.it
 dns1.13evl.com
+dns1.adblox.net
 dns1.api110.com
 dns1.blackrandcrf.ru
 dns1.conne.net
@@ -2474,7 +2475,6 @@ iah01.dnscry.pt
 ib.systems
 ibksturm.synology.me
 ibuki.cgnat.net
-iev01.dnscry.pt
 iev02.dnscry.pt
 igor.vpn.i81.ru
 ihctw.synology.me
@@ -2934,7 +2934,6 @@ pdnssrvagh.online
 pds.cfornas.casa
 pdx01.dnscry.pt
 pebdbvi58gbc.absq.ch
-ped01.dnscry.pt
 penetrator.shurakenas.ru
 pepetio.xyz
 per.adfilter.net

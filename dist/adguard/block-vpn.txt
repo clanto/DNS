@@ -1806,9 +1806,6 @@
 ||boostnet4.com^
 ||boostqz.com^
 ||boowuu.com^
-||freedih.bostoncareercounselor.com^
-||login.bostoncareercounselor.com^
-||school.bostoncareercounselor.com^
 ||studystuff.bostoncareercounselor.com^
 ||botvpntype.com^
 ||lenz.bouncers4rent.com^
@@ -3878,6 +3875,7 @@
 ||kuailianalwaysonline.com^
 ||kuailianfast.com^
 ||kuailiangf.com^
+||kuailianivpn.com^
 ||kuailianjiasu.com^
 ||kuailianlets.com^
 ||kuailianletsvpn.com^
@@ -4523,6 +4521,7 @@
 ||peadg.com^
 ||peakandshutter.com^
 ||peekproxy.com^
+||peiqiangw.com^
 ||peiqianjc.com^
 ||pendrawer.com^
 ||peoplesproxy.com^
@@ -5606,6 +5605,7 @@
 ||vpnhuat.com^
 ||vpnhub.com^
 ||vpnifyapp.com^
+||vpnimus.com^
 ||vpnincloud.com^
 ||vpnintouch.com^
 ||vpnjantit.com^
@@ -6480,7 +6480,6 @@
 ||botvpn.help^
 ||bulletvpn.help^
 ||byebyedpivpn.help^
-||byevpn.help^
 ||chromeclass.help^
 ||dpivpn.help^
 ||durevvpn.help^
@@ -11085,6 +11084,7 @@
 ||vpnteam.store^
 ||wuxx.store^
 ||teakandtwine.studio^
+||learnatschool.study^
 ||lomiktra.study^
 ||qivzanel.study^
 ||rikanvex.study^
@@ -12042,6 +12042,7 @@
 ||ntdll.xyz^
 ||offshoreview.xyz^
 ||ogonvpn.xyz^
+||ondevicevpn.xyz^
 ||oneproxy.xyz^
 ||orinexa.xyz^
 ||pandaexpert.xyz^

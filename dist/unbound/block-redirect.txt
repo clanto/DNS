@@ -23039,7 +23039,6 @@
 *.nsfwurl.com
 *.nsgfx.com
 *.nsrncs.com
-*.ntalij.com
 *.ntap.com
 *.ntreview.com
 *.ntunnel.com
@@ -69373,6 +69372,7 @@
 *.tinylink.me
 *.tinysrc.me
 *.tinyto.me
+*.tinyy.me
 *.tkpd.me
 *.tllg.me
 *.tmz.me
@@ -75798,6 +75798,7 @@
 *.proxy.arizonastatemsa.org
 *.proxy.arowe.org
 *.arqueonautis.org
+*.arwf.org
 *.asiancities.org
 *.askunix.org
 *.proxy.astepbackintime.org
@@ -78176,6 +78177,7 @@
 *.freeproxy.red
 *.gacor123.red
 *.germanwebproxy.red
+*.giv.red
 *.httpproxy.red
 *.ndlb.red
 *.proxy.red
@@ -117116,7 +117118,6 @@
 *.mdpl.tr
 *.mylinks.tr
 *.ismailyk.name.tr
-*.ntbk.tr
 *.qrcod.tr
 *.relay.tr
 *.dramask.trade
