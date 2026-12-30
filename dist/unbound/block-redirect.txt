@@ -156,6 +156,7 @@
 *.vl.am
 *.vvt.am
 *.vx.am
+*.go.amex
 *.10bt.app
 *.4shorturl.app
 *.web.a.app
@@ -10897,7 +10898,6 @@
 *.sms.club
 *.surfin.club
 *.usalbackpacking.club
-*.xuc88.club
 *.yourproxy.club
 *.blbrd.cm
 *.hide-identity.cw.cm
@@ -13356,6 +13356,7 @@
 *.glmr.co
 *.glss.co
 *.gmlft.co
+*.gn8r.co
 *.godfather-proxy.co
 *.gomomento.co
 *.gopvote.co
@@ -31036,6 +31037,7 @@
 *.sick.cervejolas.de
 *.ci8.de
 *.ciproxy.de
+*.clau.de
 *.klasse6c.cms4people.de
 *.euproxy.co.de
 *.fast.proxy.com.de
@@ -66639,6 +66641,7 @@
 *.link.hexlet.io
 *.hhbw.io
 *.ho.io
+*.hotm.io
 *.hts.io
 *.hyperlinker.io
 *.hyperlnk.io
@@ -67130,6 +67133,7 @@
 *.tibly.it
 *.tinytw.it
 *.tlrk.it
+*.tm-link.it
 *.trunc.it
 *.unblock.it
 *.unblocking.it
@@ -67779,6 +67783,7 @@
 *.myduke.life
 *.myfreesex.life
 *.myhap.life
+*.mykiemtienutet.life
 *.mylovinglife01974.life
 *.mysales.life
 *.mytbg.life
@@ -69054,6 +69059,7 @@
 *.gourl.me
 *.govhub.me
 *.gub.me
+*.gyg.me
 *.h-url.me
 *.hahaxiao.me
 *.hblab.me
@@ -79004,6 +79010,7 @@
 *.cga.social
 *.f3.social
 *.huxley.social
+*.ui.social
 *.tinyurl.software
 *.ara.solutions
 *.yourls.i2m.solutions
@@ -79144,6 +79151,7 @@
 *.freesurf.zastolie.su
 *.zhx.su
 *.tkt.support
+*.go.sv
 *.me.sv
 *.tw.sv
 *.vk.sv

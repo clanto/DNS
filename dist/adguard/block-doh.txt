@@ -262,7 +262,6 @@
 ||dns.dzkji.cn^
 ||dns.tuna.tsinghua.edu.cn^
 ||dns.foximao.cn^
-||dns.hshoe.cn^
 ||doh.hugang8.cn^
 ||dns.hujiayucc.cn^
 ||huntllcx.cn^
@@ -502,7 +501,6 @@
 ||easyhandshake.com^
 ||dns.easyhns.com^
 ||dns.edc-pws.com^
-||dns.edgeburnmedia.com^
 ||dns.efficientdocuments.com^
 ||dns.ekinao.com^
 ||adguard.elrobit.com^
@@ -3025,7 +3023,6 @@
 ||doh.xorlet.ru^
 ||dns.yandex.ru^
 ||ns6.ygy.ru^
-||doh.yspv.ru^
 ||dns.ytpom.ru^
 ||dns2.ytpom.ru^
 ||d.zhanchuraevv.ru^
@@ -3035,7 +3032,6 @@
 ||dns.sb^
 ||doh.sb^
 ||dns.butterfly87.sbs^
-||myatris.sbs^
 ||dnssecure.aluwela.se^
 ||dns1.feear.se^
 ||dns2.feear.se^

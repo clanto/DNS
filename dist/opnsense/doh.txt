@@ -88,7 +88,6 @@ addns.ovalie.ovh
 addns1.m-it.ro
 adevwatkin.com
 adf-118.neta.otrofda.nl
-adfight.ru
 adfilter.net
 adfiltro.fun
 adfree.usableprivacy.net
@@ -324,7 +323,6 @@ ag.node15.com
 ag.sithtech.net
 ag.snrka.ru
 ag.ssrahul96.xyz
-ag.stepnew.ru
 ag.wntrmute.net
 agathe.tobkar.net
 agent.frankutils.xyz
@@ -1707,6 +1705,7 @@ doh.morpheion.space
 doh.mullvad.net
 doh.ndmc.work.gd
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.ntu.ssooss.win
 doh.nudns.com
@@ -1753,12 +1752,10 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
-doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
 doh1.b-cdn.net
-doh2.b-cdn.net
 doh2.gslb2.xfinity.com
 doh3.kekew.info
 doh64.dns4all.eu
@@ -2173,7 +2170,6 @@ kronos.plan9-dns.com
 krtekvpn.duckdns.org
 kubinet.duckdns.org
 kudns.kescher.at
-kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 la-doh.stuptech.com
 lamdtl.giize.com
@@ -2845,7 +2841,6 @@ us-chi.doh.sb
 us-dal-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-ny.foxyfy.net
 us-nyc.doh.sb
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
