@@ -79,6 +79,7 @@
 ||vgn.am^
 ||viaja.am^
 ||vvt.am^
+||go.amex^
 ||4shorturl.app^
 ||acessa.app^
 ||azipurl.app^
@@ -12551,6 +12552,7 @@
 ||glblctzn.co^
 ||gldr.co^
 ||glmr.co^
+||gn8r.co^
 ||godfather-proxy.co^
 ||gomomento.co^
 ||gopvote.co^
@@ -27987,6 +27989,7 @@
 ||sick.cervejolas.de^
 ||ci8.de^
 ||ciproxy.de^
+||clau.de^
 ||klasse6c.cms4people.de^
 ||euproxy.co.de^
 ||fast.proxy.com.de^
@@ -62646,6 +62649,7 @@
 ||git.io^
 ||hhbw.io^
 ||ho.io^
+||hotm.io^
 ||hts.io^
 ||iiil.io^
 ||iln.io^
@@ -62846,6 +62850,7 @@
 ||taap.it^
 ||tecno-core.it^
 ||tlrk.it^
+||tm-link.it^
 ||unblock.it^
 ||unblocking.it^
 ||tech.undo.it^
@@ -63598,6 +63603,7 @@
 ||goodproxy.me^
 ||gourl.me^
 ||gub.me^
+||gyg.me^
 ||hahaxiao.me^
 ||hblab.me^
 ||hbs.me^
@@ -72106,7 +72112,6 @@
 ||aqrba.site^
 ||best-proxy.site^
 ||bgproxy.site^
-||biturl.site^
 ||blocklist.site^
 ||bprl.site^
 ||chocobo.site^
@@ -72181,6 +72186,7 @@
 ||tny.so^
 ||wee.so^
 ||bradley-parker.social^
+||ui.social^
 ||0proxy.space^
 ||1proxy.space^
 ||2proxy.space^
@@ -72272,6 +72278,7 @@
 ||z20.su^
 ||freesurf.zastolie.su^
 ||zhx.su^
+||go.sv^
 ||me.sv^
 ||tw.sv^
 ||vk.sv^

@@ -611,7 +611,6 @@ dns.ffnw.de
 dns.filipccz.eu
 dns.fizz.studio
 dns.flatuslifir.is
-dns.flightspace.net
 dns.floriantinney.de
 dns.flwagners.com
 dns.flymc.cc
@@ -916,6 +915,7 @@ dns.simplylinux.ch
 dns.sindominio.net
 dns.skrep.eu
 dns.skrep.in
+dns.sktr.com.tr
 dns.sledge.cc
 dns.slinkyman.net
 dns.smartguard.io

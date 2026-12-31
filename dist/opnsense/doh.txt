@@ -356,7 +356,6 @@ agh3.server.my.id
 agha.sunryu.site
 aguard.abcvoltarioltd.com
 ahcek.com
-ahoj.email
 ai-dns-235.ru
 ai.in3377.top
 ajlxwk4kedu5.absq.ch
@@ -671,7 +670,6 @@ dns-unfiltered.adguard.com
 dns-us.ibmcloud.top
 dns.0ooo.icu
 dns.12032002.xyz
-dns.13evl.com
 dns.1543364.xyz
 dns.23-4.cn
 dns.233py.com
@@ -930,7 +928,6 @@ dns.ffnw.de
 dns.fidbonteam.ru
 dns.fizz.studio
 dns.flatuslifir.is
-dns.flightspace.net
 dns.floriantinney.de
 dns.flwagners.com
 dns.flymc.cc
@@ -1883,7 +1880,6 @@ frank-web.dedyn.io
 fredic.us
 free.shecan.ir
 freedns.controld.com
-freewhitelists.privatedns.org
 friend.bedro.cloud
 frog.dns.qwer.pw
 fuchur.pentament.de
@@ -2015,7 +2011,6 @@ hr.i81.ru
 hrsm12181.duckdns.org
 hs.aldea.do
 hshh.org
-hsu.plus
 http-dns.imoim.net
 httpdns-api.aliyuncs.com
 httpdns-browser.platform.dbankcloud.cn
@@ -2462,7 +2457,6 @@ pihole.datamatter.co.za
 pihole1.hoerli.net
 pihole2.hoerli.net
 pihole3.hoerli.net
-pingbi.xyz
 pips.kpsn.org
 pitchforkwaydns.duckdns.org
 pl-waw-w-p-2.nashkan.net
@@ -3022,7 +3016,6 @@ yyc01.dnscry.pt
 yyz01.dnscry.pt
 yyz02.dnscry.pt
 z.vipit.one
-zakaria.website
 zal01.dnscry.pt
 zanty123456.myasustor.com
 zaziss.com
