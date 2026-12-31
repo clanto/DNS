@@ -11684,6 +11684,7 @@
 *.images.response.buydomains.com
 *.response2.buydomains.com
 *.buyergenomics.com
+*.buyerlogy.com
 *.buyfi.com
 *.buygoods.com
 *.piddme.buyma.com
@@ -40538,6 +40539,7 @@
 *.tvspix.com
 *.navigator-analytics.tweakwise.com
 *.tweepsmap.com
+*.tweetbuddy.com
 *.tweetriver.com
 *.app.wine.tweglobal.com
 *.twelvedawn.com
@@ -53176,6 +53178,7 @@
 *.a8cv.bb-internet-qsyu.net
 *.beastbook.net
 *.beatracing.net
+*.becksted.net
 *.yxsdgi.bedworld.net
 *.bellmetric.net
 *.marketing.beringer.net
@@ -54619,6 +54622,7 @@
 *.app.themaven.net
 *.theonlymarket.net
 *.theyseemerollin.net
+*.thrownstone.net
 *.jdgtgb.tierfans.net
 *.utiq.tierfans.net
 *.uim.tifbs.net
@@ -60377,6 +60381,7 @@
 *.akming.xyz
 *.analyticsdashboard.xyz
 *.analyticz.xyz
+*.cdn.arborai.xyz
 *.varys.asongofzandc.xyz
 *.bnc.autopass.xyz
 *.bddatabot.xyz

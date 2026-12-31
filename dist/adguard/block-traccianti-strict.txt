@@ -9676,6 +9676,7 @@
 ||sstats.buycostumes.com^
 ||images.response.buydomains.com^
 ||response2.buydomains.com^
+||buyerlogy.com^
 ||tracking.buygoods.com^
 ||piddme.buyma.com^
 ||track.buyma.com^
@@ -27840,6 +27841,7 @@
 ||ssc.tvland.com^
 ||tvpixel.com^
 ||navigator-analytics.tweakwise.com^
+||tweetbuddy.com^
 ||app.wine.tweglobal.com^
 ||twelvedawn.com^
 ||twentyerr.com^
@@ -38179,6 +38181,7 @@
 ||rum.battle.net^
 ||a8cv.bb-internet-qsyu.net^
 ||beastbook.net^
+||becksted.net^
 ||yxsdgi.bedworld.net^
 ||marketing.beringer.net^
 ||bestclimbers.net^
@@ -39199,6 +39202,7 @@
 ||tracking.thehut.net^
 ||userexperience.thehut.net^
 ||app.themaven.net^
+||thrownstone.net^
 ||jdgtgb.tierfans.net^
 ||utiq.tierfans.net^
 ||uim.tifbs.net^
@@ -43725,6 +43729,7 @@
 ||stats.how.wtf^
 ||plausible.quo.wtf^
 ||apis.4bn.xyz^
+||cdn.arborai.xyz^
 ||varys.asongofzandc.xyz^
 ||bnc.autopass.xyz^
 ||dashboardbntest.branchcustom.xyz^
