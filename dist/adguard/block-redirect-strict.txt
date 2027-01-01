@@ -26635,11 +26635,11 @@
 ||urlbrowse.com^
 ||urlbucks.com^
 ||urlburst.com^
+||urlcover.com^
 ||urlday.com^
 ||urlencoded.com^
 ||urlflea.com^
 ||urlgateway.com^
-||urlgit.com^
 ||urlhum.com^
 ||urlki.com^
 ||urlkr.com^
@@ -63162,6 +63162,7 @@
 ||301.link^
 ||4d2.link^
 ||7news.link^
+||88win.link^
 ||93.link^
 ||acer.link^
 ||acortar.link^

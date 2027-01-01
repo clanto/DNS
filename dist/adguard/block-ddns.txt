@@ -1915,6 +1915,7 @@
 ||dyn.addr.tools^
 ||myaddr.tools^
 ||now-dns.top^
+||erke.biz.tr^
 ||e-data.com.tr^
 ||pce-cihazlari.com.tr^
 ||aressco.tv^
@@ -1950,7 +1951,6 @@
 ||amurt.org.uk^
 ||d-n-s.org.uk^
 ||dynamicdns.org.uk^
-||limit.org.uk^
 ||dyndns.uno^
 ||0rg.us^
 ||4twenty.us^

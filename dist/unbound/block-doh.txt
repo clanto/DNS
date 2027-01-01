@@ -1352,6 +1352,7 @@
 *.guard.miracloud.fr
 *.blockerads.multimediaconcept.fr
 *.pdns1.n00b.fr
+*.dns.nicolas-dorriere.fr
 *.doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 *.dns.octoworld.fr
 *.nas.patrick-antoine.fr
@@ -1485,7 +1486,6 @@
 *.dns.pondokngunut.ponpes.id
 *.doh.runsel.id
 *.dns.walker.id
-*.dns6.web.id
 *.dns.engineer.web.id
 *.dns.jsd.web.id
 *.panser.web.id
@@ -3023,6 +3023,7 @@
 *.doh.xorlet.ru
 *.dns.yandex.ru
 *.ns6.ygy.ru
+*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.d.zhanchuraevv.ru

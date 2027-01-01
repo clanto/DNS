@@ -356,6 +356,7 @@ agh3.server.my.id
 agha.sunryu.site
 aguard.abcvoltarioltd.com
 ahcek.com
+ahoj.email
 ai-dns-235.ru
 ai.in3377.top
 ajlxwk4kedu5.absq.ch
@@ -670,6 +671,7 @@ dns-unfiltered.adguard.com
 dns-us.ibmcloud.top
 dns.0ooo.icu
 dns.12032002.xyz
+dns.13evl.com
 dns.1543364.xyz
 dns.23-4.cn
 dns.233py.com
@@ -1194,6 +1196,7 @@ dns.nguyendn.com
 dns.nic.in
 dns.niccoli.cc
 dns.nick-slowinski.de
+dns.nicolas-dorriere.fr
 dns.nieto.app
 dns.niffelen.com
 dns.ningkelle.id
@@ -1751,6 +1754,7 @@ doh.wewitro.net
 doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
+doh.yspv.ru
 doh.zhongbr.uk
 doh.zknt.org
 doh003.280blocker.net
@@ -1880,6 +1884,7 @@ frank-web.dedyn.io
 fredic.us
 free.shecan.ir
 freedns.controld.com
+freewhitelists.privatedns.org
 friend.bedro.cloud
 frog.dns.qwer.pw
 fuchur.pentament.de
@@ -3016,6 +3021,7 @@ yyc01.dnscry.pt
 yyz01.dnscry.pt
 yyz02.dnscry.pt
 z.vipit.one
+zakaria.website
 zal01.dnscry.pt
 zanty123456.myasustor.com
 zaziss.com

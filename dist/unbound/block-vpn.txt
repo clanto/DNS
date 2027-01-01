@@ -848,6 +848,8 @@
 *.free-vpn.cn
 *.getmalus.cn
 *.gzyabio.cn
+*.haidecihang.cn
+*.heala.cn
 *.hndaocaorenly.cn
 *.hzvpn.cn
 *.ikopiwa.cn
@@ -3629,7 +3631,6 @@
 *.justmysocksfly.com
 *.justmysockss.com
 *.justmysorks.com
-*.jutblnlp.com
 *.juzi66.com
 *.juzi69.com
 *.juziyun66.com
@@ -3887,7 +3888,6 @@
 *.kuailianvpn123.com
 *.kuailianvsvpn.com
 *.kuailianvv.com
-*.kuailianx.com
 *.kuailiian.com
 *.kuailkian.com
 *.kuaimiaojiasu.com
@@ -5700,7 +5700,6 @@
 *.vptskmzra.com
 *.vsbdgef.com
 *.vsphone.com
-*.vtbimdkh.com
 *.vthiawvu.com
 *.vundekra.com
 *.vusetc.com
@@ -6049,6 +6048,7 @@
 *.zerovpn-app.com
 *.zgcvpn.com
 *.zgproxy.com
+*.asleep.zhangmuru.com
 *.zhudedafeiji.com
 *.zhuifengdao.com
 *.zhuiyunjiasu.com
@@ -6885,6 +6885,7 @@
 *.sitesunblocked.info
 *.sitework.info
 *.skynetwork.info
+*.sova-vpn.info
 *.speedcat.info
 *.speedstream.info
 *.for-ir.speedtestcdn.info
@@ -7463,7 +7464,6 @@
 *.iproxy.lol
 *.itop-vpn.lol
 *.latiao.lol
-*.mathisawesome.lol
 *.mexi.lol
 *.myproxy.lol
 *.nashvps.lol
@@ -7562,7 +7562,6 @@
 *.iportal.me
 *.khal33.me
 *.rh.kindlytouch.me
-*.kingdomhearts.me
 *.laomaoyun.me
 *.ltlxvxjjmvhn.me
 *.mojie.me
@@ -10236,6 +10235,7 @@
 *.oldmillschool.org
 *.onestreaming.org
 *.onlineproxy.org
+*.onlinevpn.org
 *.ooicat.org
 *.openclash.org
 *.opwrt.org
@@ -10284,6 +10284,7 @@
 *.rapidproxy.org
 *.relayon.org
 *.rpttechnologies.org
+*.runvpn.org
 *.hi.ryuflowing.org
 *.backend.development.sanluix.org
 *.database.development.sanluix.org
@@ -10852,6 +10853,7 @@
 *.surfshark.sg
 *.bebra.sh
 *.frogs.sh
+*.ilikehomework.ftp.sh
 *.schoolmath.hop.sh
 *.onion.sh
 *.bashful-stretch.surge.sh
@@ -10927,13 +10929,13 @@
 *.artclass.site
 *.auronsvr.site
 *.auronvpn.site
-*.avovpn.site
 *.c7484e359297.site
 *.cdnaccelerate.site
 *.classicoo.site
 *.cloudspacecdn.site
 *.cn-accelerator.site
 *.cocoduck.site
+*.cppcoding.site
 *.customudp.site
 *.easier.site
 *.fkeynet.site

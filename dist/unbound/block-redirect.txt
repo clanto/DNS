@@ -10768,6 +10768,7 @@
 *.ee.ci
 *.kv.ci
 *.vrd.ci
+*.boob.city
 *.bypass.city
 *.rip.city
 *.proxy.cloudpro.cl
@@ -10815,7 +10816,6 @@
 *.hk6vdj4z.click
 *.isabi.click
 *.linkapp.click
-*.linksc.click
 *.lnkly.click
 *.macanplay.click
 *.myown.click
@@ -30434,7 +30434,6 @@
 *.auto.xwortal.com
 *.xwzm.com
 *.xxx24h.com
-*.xxxdwz.com
 *.xxxlimit.com
 *.xxxproxy.com
 *.xxxsitis.com
@@ -31953,7 +31952,6 @@
 *.workhost.eu
 *.workpay.eu
 *.x1a.eu
-*.x2c.eu
 *.xl8.eu
 *.xlnk.eu
 *.xn--a-4ka.eu
@@ -66782,7 +66780,6 @@
 *.shareus.io
 *.shct.io
 *.shlink.io
-*.shln.io
 *.shme.io
 *.shoort.io
 *.short.io
@@ -69041,6 +69038,7 @@
 *.gagnerargent.me
 *.gef.me
 *.geml.me
+*.genlink.me
 *.getbiolink.me
 *.getblue.me
 *.ggy.me
@@ -116551,6 +116549,7 @@
 *.qut.to
 *.readthis.to
 *.reco.to
+*.reduced.to
 *.rip.to
 *.roq.to
 *.rroll.to

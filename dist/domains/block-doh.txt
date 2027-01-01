@@ -1507,6 +1507,7 @@ dns.nhtsky.com
 dns.nic.in
 dns.niccoli.cc
 dns.nick-slowinski.de
+dns.nicolas-dorriere.fr
 dns.nicolas.vip
 dns.nieto.app
 dns.niffelen.com
@@ -1956,7 +1957,6 @@ dns4.home-albrecht.com
 dns4all.eu
 dns4me.net
 dns5.home-albrecht.com
-dns6.web.id
 dns64.cloudflare-dns.com
 dns64.dns.google
 dns64.dns.yunzheng.space
@@ -2216,6 +2216,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
