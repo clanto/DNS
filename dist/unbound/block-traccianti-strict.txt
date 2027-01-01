@@ -7795,6 +7795,7 @@
 *.learn.anthology.com
 *.trk.anthology.com
 *.go.anthonyliftgates.com
+*.s-cdn.anthropic.com
 *.statsig.anthropic.com
 *.a8cv.antiaging-eshop.com
 *.asimarketing.antonsystems.com
@@ -8980,6 +8981,7 @@
 *.t.bimvid.com
 *.binarycrest.com
 *.binarykite.com
+*.binaryshine.com
 *.eloqua.binarytree.com
 *.bat.bing.com
 *.commerce.bing.com
@@ -9824,6 +9826,7 @@
 *.app.cambolink21.com
 *.brands.cambrio.com
 *.rdfine.camelbrown.com
+*.camelean.com
 *.camelsfestival.com
 *.camelspark.com
 *.v.cameo.com
@@ -10742,6 +10745,7 @@
 *.www.clue6load.com
 *.clumsycar.com
 *.link.cluno.com
+*.clustershy.com
 *.marketinginfo.clutch.com
 *.clutchcourses.com
 *.pixel.clutter.com
@@ -12220,6 +12224,7 @@
 *.ssa.discoveryplus.com
 *.marketing.discovia.com
 *.discreetfield.com
+*.discreetmath.com
 *.discreetquarter.com
 *.discusfishinfo.com
 *.metrics.dish.com
@@ -13619,6 +13624,7 @@
 *.t.factorform.com
 *.fadedsnow.com
 *.a8cv.fafa-shop.com
+*.faileveryday.com
 *.fairfeeling.com
 *.fairiesbranch.com
 *.sstats.fairmont.com
@@ -16139,6 +16145,7 @@
 *.ad.houkei-shinjuku.com
 *.click.email.houndapp.com
 *.houseahoy.com
+*.houseinto.com
 *.metrics2.houselogic.com
 *.smetrics.houseoffraser.com
 *.ubmups.houseofindya.com
@@ -19119,6 +19126,7 @@
 *.mangamad.com
 *.aiieer.mangnut2.com
 *.qzcxtm.mango.com
+*.mangopinion.com
 *.smetrics.manheim.com
 *.manilazoo.com
 *.smetrics.mann-filter.com
@@ -22663,6 +22671,7 @@
 *.www.poiuy12.com
 *.i.pokernews.com
 *.data.comms.pokerstars.com
+*.poketrials.com
 *.cdn.polarbyte.com
 *.marketing3.polarispacific.com
 *.go.polarking.com

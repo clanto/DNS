@@ -3023,7 +3023,6 @@
 *.doh.xorlet.ru
 *.dns.yandex.ru
 *.ns6.ygy.ru
-*.doh.yspv.ru
 *.dns.ytpom.ru
 *.dns2.ytpom.ru
 *.d.zhanchuraevv.ru
@@ -3479,6 +3478,7 @@
 *.us.libost.xyz
 *.nxs.likeoo.xyz
 *.adg.lintasjrg.xyz
+*.lukscasino-479-tr.xyz
 *.lukscasino-542-tr.xyz
 *.dns.maolaohei.xyz
 *.maqgie.xyz

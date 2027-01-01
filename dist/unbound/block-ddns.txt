@@ -100,7 +100,6 @@
 *.shogun.ca
 *.surfnet.ca
 *.voyez.ca
-*.ddns.cam
 *.3n.cc
 *.cloud-ip.cc
 *.cloudns.cc
@@ -164,9 +163,7 @@
 *.changeip.co
 *.ddns.com.co
 *.dynamicdns.com.co
-*.dn3.co
 *.dynamicdns.co
-*.go2host.co
 *.goho.co
 *.imdo.co
 *.ipq.co
@@ -482,8 +479,6 @@
 *.from-wi.com
 *.from-wv.com
 *.from-wy.com
-*.fxnxs.com
-*.g2url.com
 *.garenanow.com
 *.garmanage.com
 *.garypatel.com
@@ -494,7 +489,6 @@
 *.gettrails.com
 *.gettrials.com
 *.giize.com
-*.glddns.com
 *.gleeze.com
 *.gluebank.com
 *.godrejeyetrace.com
@@ -510,7 +504,6 @@
 *.guild-site.com
 *.gurcanozturk.com
 *.gurdit.com
-*.guthriecontainers.com
 *.h1x.com
 *.hackquest.com
 *.hackx.com
@@ -628,7 +621,6 @@
 *.jetos.com
 *.jkub.com
 *.jonward.com
-*.jump2me.com
 *.jumpingcrab.com
 *.jungleheart.com
 *.justdied.com
@@ -646,7 +638,6 @@
 *.larzzons.com
 *.ldtp.com
 *.legalmusicsearch.com
-*.legitdns.com
 *.lessmiths.com
 *.lflink.com
 *.lflinkup.com
@@ -677,7 +668,6 @@
 *.medbury.com
 *.medittech.com
 *.mefound.com
-*.meicosoft.com
 *.melakaboy.com
 *.merlitec.com
 *.merseine.com
@@ -896,6 +886,7 @@
 *.thesemmels.com
 *.theworkpc.com
 *.thingsnewandused.com
+*.tintira.com
 *.tinyrealm.com
 *.topdns.com
 *.toshibanetcam.com
@@ -925,7 +916,6 @@
 *.vctel.com
 *.venusmountain.com
 *.viamisoftware.com
-*.vietnamddns.com
 *.vinaddns.com
 *.vincomlimited.com
 *.vitalwerks.com
@@ -986,7 +976,6 @@
 *.any64.de
 *.api64.de
 *.bandweite.de
-*.clickip.de
 *.dd-dns.de
 *.ddnss.de
 *.ddnssec.de
@@ -1165,7 +1154,6 @@
 *.pudim.info
 *.selfip.info
 *.shitcunt.info
-*.snap2.info
 *.squirly.info
 *.toh.info
 *.ve3.info
@@ -1241,25 +1229,16 @@
 *.ddns.me
 *.dnsd.me
 *.dnsfor.me
-*.flick2.me
-*.flyme2.me
 *.gslb.me
 *.h4ck.me
 *.hopto.me
-*.host2.me
-*.hostdns.me
-*.letsgo2.me
 *.loginto.me
 *.myddns.me
-*.net2me.me
-*.netea.me
 *.no-ip.me
 *.noip.me
 *.oray.me
 *.remoteaccess.me
-*.skipurl.me
 *.soundcast.me
-*.swoop2.me
 *.synology.me
 *.tcp4.me
 *.vicp.me
@@ -1273,7 +1252,6 @@
 *.celltrak.mobi
 *.ddns.mobi
 *.onionsallyear.mobi
-*.pride.moe
 *.ddns.ms
 *.sux.ms
 *.uk.ms
@@ -1286,8 +1264,8 @@
 *.d-n-s.name
 *.ddns.name
 *.h-o-s-t.name
-*.her.name
-*.his.name
+*.forgot.her.name
+*.forgot.his.name
 *.myftp.name
 *.n-e-t.name
 *.no-domain.name
@@ -1337,7 +1315,6 @@
 *.dark-byte.net
 *.ddns.net
 *.ddns-ip.net
-*.dive2.net
 *.dns-auth.net
 *.dns-cloud.net
 *.dns-dynamic.net
@@ -1386,8 +1363,6 @@
 *.firewall-gateway.net
 *.flashhub.net
 *.flashserv.net
-*.flick2.net
-*.flyme2.net
 *.fpr.net
 *.freedynamicdns.net
 *.from-az.net
@@ -1508,7 +1483,6 @@
 *.serveminecraft.net
 *.serveo.net
 *.server-on.net
-*.slide2.net
 *.sline.net
 *.slyip.net
 *.softether.net
@@ -1763,7 +1737,6 @@
 *.servegame.org
 *.sheatfish.org
 *.sheepindonesia.org
-*.skipurl.org
 *.solfa.org
 *.spdns.org
 *.ssl443.org
@@ -1794,7 +1767,6 @@
 *.zapto.org
 *.dynme.ovh
 *.nerdpol.ovh
-*.prvcy.page
 *.americajhon.com.pe
 *.minecraft.pe
 *.cloudns.ph
@@ -1871,7 +1843,6 @@
 *.uzhi.ru
 *.voles35.ru
 *.z86.ru
-*.dynamix.run
 *.com.se
 *.divx.se
 *.spelar.se
@@ -1925,8 +1896,6 @@
 *.kaohsiung.tv
 *.minhacasa.tv
 *.minhaempresa.tv
-*.mycompany.tv
-*.myhouse.tv
 *.on-the-web.tv
 *.worse-than.tv
 *.adagio.tw

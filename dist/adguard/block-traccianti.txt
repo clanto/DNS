@@ -9159,6 +9159,7 @@
 ||learn.anthology.com^
 ||trk.anthology.com^
 ||go.anthonyliftgates.com^
+||s-cdn.anthropic.com^
 ||statsig.anthropic.com^
 ||a8cv.antiaging-eshop.com^
 ||antigena.com^
@@ -10760,6 +10761,7 @@
 ||t.bimvid.com^
 ||binarycrest.com^
 ||binarykite.com^
+||binaryshine.com^
 ||eloqua.binarytree.com^
 ||bat.bing.com^
 ||commerce.bing.com^
@@ -11909,6 +11911,7 @@
 ||app.cambolink21.com^
 ||brands.cambrio.com^
 ||rdfine.camelbrown.com^
+||camelean.com^
 ||camelsfestival.com^
 ||camelspark.com^
 ||v.cameo.com^
@@ -13121,6 +13124,7 @@
 ||clumsyrock.com^
 ||link.cluno.com^
 ||clustercolocate.com^
+||clustershy.com^
 ||clustrmaps.com^
 ||marketinginfo.clutch.com^
 ||clutchcourses.com^
@@ -15082,6 +15086,7 @@
 ||ssa.discoveryplus.com^
 ||marketing.discovia.com^
 ||discreetfield.com^
+||discreetmath.com^
 ||discreetquarter.com^
 ||discusfishinfo.com^
 ||metrics.dish.com^
@@ -16981,6 +16986,7 @@
 ||fadewaves.com^
 ||a8cv.fafa-shop.com^
 ||fahrtraining-matomo.com^
+||faileveryday.com^
 ||faintflag.com^
 ||fairblocker.com^
 ||fairfeeling.com^
@@ -20289,6 +20295,7 @@
 ||ad.houkei-shinjuku.com^
 ||click.email.houndapp.com^
 ||houseahoy.com^
+||houseinto.com^
 ||metrics2.houselogic.com^
 ||smetrics.houseoffraser.com^
 ||ubmups.houseofindya.com^
@@ -24291,6 +24298,7 @@
 ||mangamad.com^
 ||aiieer.mangnut2.com^
 ||qzcxtm.mango.com^
+||mangopinion.com^
 ||mangotrk.com^
 ||smetrics.manheim.com^
 ||maniacalappliance.com^
@@ -33299,6 +33307,7 @@
 ||data-analytics.pokemon.com^
 ||i.pokernews.com^
 ||data.comms.pokerstars.com^
+||poketrials.com^
 ||polaranalytics.com^
 ||cdn.polarbyte.com^
 ||polarismagnet.com^
