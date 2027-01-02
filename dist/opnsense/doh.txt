@@ -1102,7 +1102,6 @@ dns.lavir.com
 dns.lcsystems.com.br
 dns.lepilleur.com
 dns.lermer.nl
-dns.lethanh.mom
 dns.levonet.sk
 dns.lexnet.cy
 dns.lgprk.com
@@ -1334,7 +1333,6 @@ dns.sinhrofazotron.de
 dns.skous.dedyn.io
 dns.skrep.eu
 dns.skrep.in
-dns.sktr.com.tr
 dns.skuy.co.id
 dns.sledge.cc
 dns.slinkyman.net
@@ -2926,7 +2924,6 @@ vserv.wkind.de
 vsrv15195.customer.xenway.de
 vst-sh-se.mooo.com
 vtcuong.site
-vte01.dnscry.pt
 wag1.vortanix.com
 walhalla.freemyip.com
 walker.mynetgear.com

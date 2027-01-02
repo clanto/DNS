@@ -264,6 +264,8 @@
 ||push.mobilefonex.com^
 ||test-client.mobilefonex.com^
 ||mobilenannylogs.com^
+||api.monimaster.com^
+||mbws.monimaster.com^
 ||monitor-ultra.com^
 ||mrec24.com^
 ||dispatcher.mrecorder.com^
@@ -298,8 +300,10 @@
 ||rcomlogin.com^
 ||realtime-spy-mobile.com^
 ||account.refog.com^
+||app.refog.com^
 ||dev2.refog.com^
 ||downloads.refog.com^
+||ovh1.refog.com^
 ||test.refog.com^
 ||remotecommands.com^
 ||rockalab.com^
